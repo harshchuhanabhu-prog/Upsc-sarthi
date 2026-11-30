@@ -1,8 +1,1155 @@
 {
-  "last_updated": "2026-11-29T07:49:34.351137+00:00",
-  "last_updated_ist": "29 November 2026, 01:19 PM IST",
+  "last_updated": "2026-11-30T08:46:45.929066+00:00",
+  "last_updated_ist": "30 November 2026, 02:16 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "ab3f2d1b7055",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:38:15+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Infant deaths in Attappady: Kerala govt cites congenital anomalies, not negligence, as cause",
+      "title_hi": "Infant deaths in Attappady: Kerala govt cites congenital anomalies, not negligence, as cause",
+      "summary_en": "Countering charges by LDF against Health dept in Assembly, Minister K. Muraleedharan says nutritional deficiency too persists in the region",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Countering charges by LDF against स्वास्थ्य dept in Assembly, Minister K. Muraleedharan says nutritional deficiency too persists in the region",
+      "analysis_hi": "संदर्भ: Countering charges by LDF against Health dept in Assembly, Minister K. Muraleedharan says nutritional deficiency too persists in the region...\n\nप्रमुख बिंदु:\n• Countering charges by LDF against Health dept in Assembly, Minister K\n• Muraleedharan says nutritional deficiency too persists in the region\n",
+      "analysis_en": "Reference: Countering charges by LDF against Health dept in Assembly, Minister K. Muraleedharan says nutritional deficiency too persists in the region...\n\nKey Points:\n• Countering charges by LDF against Health dept in Assembly, Minister K\n• Muraleedharan says nutritional deficiency too persists in the region\n",
+      "link": "https://www.thehindu.com/news/national/kerala/infant-deaths-in-attappady-kerala-govt-cites-congenital-anomalies-not-negligence-as-cause/article71760307.ece"
+    },
+    {
+      "id": "142cad31ed30",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:36:56+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Union Minister Shobha Karandlaje seeks to allay fears on delimitation, women’s reservation",
+      "title_hi": "Union Minister Shobha Karandlaje seeks to allay fears on delimitation, women’s reservation",
+      "summary_en": "Expressing concern that women’s reservation had been languishing for the last 30 years, she said Prime Minister Narendra Modi was trying to secure the passage of the Bill with noble intentions",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Expressing concern that women’s reservation had been languishing for the last 30 years, she said प्रधानमंत्री Narendra Modi was trying to secure the passage of the विधेयक with noble intentions",
+      "analysis_hi": "संदर्भ: Expressing concern that women’s reservation had been languishing for the last 30 years, she said Prime Minister Narendra Modi was trying to secure the passage of the Bill with noble intentions...\n\nप्रमुख बिंदु:\n• Expressing concern that women’s reservation had been languishing for the last 30 years, she said Prime Minister Narendra Modi was trying to secure the passage of the Bill with noble intentions\n",
+      "analysis_en": "Reference: Expressing concern that women’s reservation had been languishing for the last 30 years, she said Prime Minister Narendra Modi was trying to secure the passage of the Bill with noble intentions...\n\nKey Points:\n• Expressing concern that women’s reservation had been languishing for the last 30 years, she said Prime Minister Narendra Modi was trying to secure the passage of the Bill with noble intentions\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/shobha-karandlaje-seeks-to-allay-fears-on-delimitation-womens-reservation/article71758295.ece"
+    },
+    {
+      "id": "34b2e644b61a",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:36:45+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "High",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Special Parliamentary session on Delimitation LIVE: Lok Sabha debates Delimitation-related Bills",
+      "title_hi": "Special Parliamentary session on Delimitation LIVE: Lok Sabha debates Delimitation-related Bills",
+      "summary_en": "Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। संविधान संशोधन विधेयक, Union Territories Laws संशोधन विधेयक and Delimitation विधेयक introduced in Lok Sabha; Union Minister Amit Shah says the संविधान संशोधन विधेयक will not interfere with the free functioning of संसद",
+      "analysis_hi": "संदर्भ: Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament...\n\nप्रमुख बिंदु:\n• Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament\n",
+      "analysis_en": "Reference: Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament...\n\nKey Points:\n• Constitution Amendment Bill, Union Territories Laws Amendment Bill and Delimitation Bill introduced in Lok Sabha; Union Minister Amit Shah says the Constitution Amendment Bill will not interfere with the free functioning of Parliament\n",
+      "link": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-live-updates-november-30-2026/article71759548.ece"
+    },
+    {
+      "id": "341dbac9a9fe",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:33:41+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Arunachal publishes draft electoral rolls with 7.04 lakh voters",
+      "title_hi": "Arunachal publishes draft electoral rolls with 7.04 lakh voters",
+      "summary_en": "The draft rolls have a total of 7,04,931 electors — 3,47,982 males, 3,56,947 females and two third-gender voters, according to a statement by the State Chief Electoral Officer’s (CEO) office",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The draft rolls have a total of 7,04,931 electors — 3,47,982 males, 3,56,947 females and two third-gender voters, according to a statement by the State Chief Electoral Officer’s (CEO) office",
+      "analysis_hi": "संदर्भ: The draft rolls have a total of 7,04,931 electors — 3,47,982 males, 3,56,947 females and two third-gender voters, according to a statement by the State Chief Electoral Officer’s (CEO) office...\n\nप्रमुख बिंदु:\n• The draft rolls have a total of 7,04,931 electors — 3,47,982 males, 3,56,947 females and two third-gender voters, according to a statement by the State Chief Electoral Officer’s (CEO) office\n",
+      "analysis_en": "Reference: The draft rolls have a total of 7,04,931 electors — 3,47,982 males, 3,56,947 females and two third-gender voters, according to a statement by the State Chief Electoral Officer’s (CEO) office...\n\nKey Points:\n• The draft rolls have a total of 7,04,931 electors — 3,47,982 males, 3,56,947 females and two third-gender voters, according to a statement by the State Chief Electoral Officer’s (CEO) office\n",
+      "link": "https://www.thehindu.com/news/national/assam/arunachal-publishes-draft-electoral-rolls-with-704-lakh-voters/article71760252.ece"
+    },
+    {
+      "id": "718151e9e372",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:32:30+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Congress-DMK ties: a saga of love-hate relationship",
+      "title_hi": "Congress-DMK ties: a saga of love-hate relationship",
+      "summary_en": "This was not the first time that the Congress has reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। This was not the first time that the Congress has reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits",
+      "analysis_hi": "संदर्भ: This was not the first time that the Congress has reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits...\n\nप्रमुख बिंदु:\n• This was not the first time that the Congress has reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits\n",
+      "analysis_en": "Reference: This was not the first time that the Congress has reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits...\n\nKey Points:\n• This was not the first time that the Congress has reached out to its former ally after a round of sparring, but this time, the DMK might have already been pushed to its limits\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/congress-dmk-ties-a-saga-of-love-hate-relationship/article71759987.ece"
+    },
+    {
+      "id": "f9152715fac1",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:27:48+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
+      "title_hi": "Delimitation Bill 2026: Who’s backing the Bill and who isn’t?",
+      "summary_en": "Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Centre introduces three संविधान संशोधन bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t.",
+      "analysis_hi": "संदर्भ: Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t....\n\nप्रमुख बिंदु:\n• Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t.\n",
+      "analysis_en": "Reference: Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t....\n\nKey Points:\n• Centre introduces three Constitution Amendment bills to expand Lok Sabha seats and reserve 33% for women, while freezing delimitation figures until 2051; Know who backs the legislation and who doesn’t.\n",
+      "link": "https://www.thehindu.com/news/national/delimitation-bill-2026-who-backs-nda-and-who-does-not-lok-sabha-parliament-bill-update/article71759956.ece"
+    },
+    {
+      "id": "192ab79e7fb3",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:22:34+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+      "title_hi": "26 killed, 12 injured as dumper overturns onto bus after collision in MP's Satna",
+      "summary_en": "The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official",
+      "analysis_hi": "संदर्भ: The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official...\n\nप्रमुख बिंदु:\n• The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official\n",
+      "analysis_en": "Reference: The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official...\n\nKey Points:\n• The incident took place near Kachnar turn on National Highway-39, some 30 kilometres from the Satna district headquarters, says official\n",
+      "link": "https://www.thehindu.com/news/national/madhya-pradesh/many-killed-several-injured-as-dumper-overturns-onto-bus-after-collision-in-mps-satna/article71760284.ece"
+    },
+    {
+      "id": "6c4c06b07434",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:17:11+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Delimitation Bills: Keralam Congress MP Sudhakaran discharged from Dubai hospital, to reach Delhi",
+      "title_hi": "Delimitation Bills: Keralam Congress MP Sudhakaran discharged from Dubai hospital, to reach Delhi",
+      "summary_en": "The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Kannur MP is expected to reach Delhi on Monday morning and attend the संसद session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders",
+      "analysis_hi": "संदर्भ: The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders...\n\nप्रमुख बिंदु:\n• The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders\n",
+      "analysis_en": "Reference: The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders...\n\nKey Points:\n• The Kannur MP is expected to reach Delhi on Monday morning and attend the Parliament session, during which the delimitation Bills are scheduled to be introduced, according to Congress leaders\n",
+      "link": "https://www.thehindu.com/news/national/kerala/delimitation-bills-keralam-congress-mp-sudhakaran-discharged-from-dubai-hospital-to-reach-delhi/article71758544.ece"
+    },
+    {
+      "id": "674696310239",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:11:40+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
+      "title_hi": "Delimitation Bill: Kakoli Ghosh issues whip to Abhishek Banerjee in name of TMC Parliamentary Party",
+      "summary_en": "In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the bill",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation विधेयक concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the विधेयक",
+      "analysis_hi": "संदर्भ: In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the bill...\n\nप्रमुख बिंदु:\n• In the communication, she directed Mr\n• Banerjee to be present in the House from 11 a.m\n• on November 30 and December 1 and remain there until voting on the delimitation bill concludes\n• It also specifically asked him to vote in favour of the motions for consideration and passage of the bill\n",
+      "analysis_en": "Reference: In the communication, she directed Mr. Banerjee to be present in the House from 11 a.m. on November 30 and December 1 and remain there until voting on the delimitation bill concludes. It also specifically asked him to vote in favour of the motions for consideration and passage of the bill...\n\nKey Points:\n• In the communication, she directed Mr\n• Banerjee to be present in the House from 11 a.m\n• on November 30 and December 1 and remain there until voting on the delimitation bill concludes\n• It also specifically asked him to vote in favour of the motions for consideration and passage of the bill\n",
+      "link": "https://www.thehindu.com/news/national/west-bengal/delimitation-bill-kakoli-ghosh-issues-whip-to-abhishek-banerjee-in-name-of-tmc-parliamentary-party/article71758871.ece"
+    },
+    {
+      "id": "938b26d016b1",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:04:53+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik",
+      "title_hi": "There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik",
+      "summary_en": "There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik",
+      "analysis_hi": "संदर्भ: There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik...\n\nप्रमुख बिंदु:\n• There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik\n",
+      "analysis_en": "Reference: There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik...\n\nKey Points:\n• There should not be reduction in seats for Odisha in delimitation exercise: Naveen Patnaik\n",
+      "link": "https://www.thehindu.com/news/national/there-should-not-be-reduction-in-seats-for-odisha-in-delimitation-exercise-naveen-patnaik/article71760279.ece"
+    },
+    {
+      "id": "665407a3b4b4",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:01:56+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Bombay High Court defers verdict on Skoda Auto Volkswagen India’s $1.4 billion customs duty dispute to December 14",
+      "title_hi": "Bombay High Court defers verdict on Skoda Auto Volkswagen India’s $1.4 billion customs duty dispute to December 14",
+      "summary_en": "A Bench headed by Justice M.S. Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A Bench headed by Justice M.S. Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice",
+      "analysis_hi": "संदर्भ: A Bench headed by Justice M.S. Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice...\n\nप्रमुख बिंदु:\n• Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice\n",
+      "analysis_en": "Reference: A Bench headed by Justice M.S. Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice...\n\nKey Points:\n• Karnik postponed the judgment as the order was not ready, on a plea challenging a September 2024 customs notice\n",
+      "link": "https://www.thehindu.com/news/national/bombay-high-court-defers-verdict-on-skoda-auto-volkswagen-indias-14-billion-customs-duty-dispute-to-december-14/article71760166.ece"
+    },
+    {
+      "id": "3201defe609f",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T08:01:23+00:00",
+      "category": "social",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-1",
+        "GS-2"
+      ],
+      "subjects": [
+        "Social Issues"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-1: Population and associated issues",
+        "GS-2: Issues relating to development and management of Social Sector/Services"
+      ],
+      "title_en": "Keralam Assembly: War of words between UDF, LDF over state of health sector; K. Muraleedharan’s remarks draw flak",
+      "title_hi": "Keralam Assembly: War of words between UDF, LDF over state of health sector; K. Muraleedharan’s remarks draw flak",
+      "summary_en": "Opposition stages walkout after adjournment motion is rejected",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Opposition stages walkout after adjournment motion is rejected",
+      "analysis_hi": "संदर्भ: Opposition stages walkout after adjournment motion is rejected...\n\nप्रमुख बिंदु:\n• Opposition stages walkout after adjournment motion is rejected\n",
+      "analysis_en": "Reference: Opposition stages walkout after adjournment motion is rejected...\n\nKey Points:\n• Opposition stages walkout after adjournment motion is rejected\n",
+      "link": "https://www.thehindu.com/news/national/kerala/keralam-assembly-war-of-words-between-udf-ldf-over-state-of-health-sector-k-muraleedharans-remarks-draw-flak/article71760191.ece"
+    },
+    {
+      "id": "3434748a23e7",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:56:18+00:00",
+      "category": "social",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-1",
+        "GS-2"
+      ],
+      "subjects": [
+        "Social Issues"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-1: Population and associated issues",
+        "GS-2: Issues relating to development and management of Social Sector/Services"
+      ],
+      "title_en": "21-year-old shot dead by childhood friend over last can of beer in Noida flat",
+      "title_hi": "21-year-old shot dead by childhood friend over last can of beer in Noida flat",
+      "summary_en": "A dispute while drinking at a rented flat in Sector 143B turned fatal after the accused opened fire with his pistol; he has been arrested",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A dispute while drinking at a rented flat in Sector 143B turned fatal after the accused opened fire with his pistol; he has been arrested",
+      "analysis_hi": "संदर्भ: A dispute while drinking at a rented flat in Sector 143B turned fatal after the accused opened fire with his pistol; he has been arrested...\n\nप्रमुख बिंदु:\n• A dispute while drinking at a rented flat in Sector 143B turned fatal after the accused opened fire with his pistol; he has been arrested\n",
+      "analysis_en": "Reference: A dispute while drinking at a rented flat in Sector 143B turned fatal after the accused opened fire with his pistol; he has been arrested...\n\nKey Points:\n• A dispute while drinking at a rented flat in Sector 143B turned fatal after the accused opened fire with his pistol; he has been arrested\n",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/21-year-old-shot-dead-by-childhood-friend-over-last-can-of-beer-in-noida-flat/article71759957.ece"
+    },
+    {
+      "id": "52a9c1e73470",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:47:41+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Support for the Delimitation Bill is ‘betrayal’: Uddhav Thackeray",
+      "title_hi": "Support for the Delimitation Bill is ‘betrayal’: Uddhav Thackeray",
+      "summary_en": "Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who  joined Eknath Shinde",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who  joined Eknath Shinde",
+      "analysis_hi": "संदर्भ: Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who  joined Eknath Shinde...\n\nप्रमुख बिंदु:\n• Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who  joined Eknath Shinde\n",
+      "analysis_en": "Reference: Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who  joined Eknath Shinde...\n\nKey Points:\n• Thackeray urges DMK chief to reconsider, says he is betraying Tamil Nadu; says Sharad Pawar should consider interests of State and country, not just party; Shiv Sena (UBT) whip to MPs includes six who  joined Eknath Shinde\n",
+      "link": "https://www.thehindu.com/news/cities/mumbai/support-for-the-delimitation-bill-is-betrayal-uddhav-thackeray/article71758255.ece"
+    },
+    {
+      "id": "259c6fe47ecd",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:46:54+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+      "title_hi": "INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills",
+      "summary_en": "Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”",
+      "analysis_hi": "संदर्भ: Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”...\n\nप्रमुख बिंदु:\n• Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”\n",
+      "analysis_en": "Reference: Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”...\n\nKey Points:\n• Sharad Pawar makes no commitment; Rahul Gandhi, in a cryptic comment after the meeting, says “It’s all good”\n",
+      "link": "https://www.thehindu.com/news/national/stalin-pawar-delimitation-bills-india-bloc-outreach-dmk-ncp-sp/article71758439.ece"
+    },
+    {
+      "id": "36a176043486",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:45:59+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Why Delimitation Bill failed to pass in Parliament in April 2026",
+      "title_hi": "Why Delimitation Bill failed to pass in Parliament in April 2026",
+      "summary_en": "Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Why the Delimitation विधेयक failed in संसद in April 2026 and how the political arithmetic changed since then; here’s what to know",
+      "analysis_hi": "संदर्भ: Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know...\n\nप्रमुख बिंदु:\n• Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know\n",
+      "analysis_en": "Reference: Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know...\n\nKey Points:\n• Why the Delimitation Bill failed in Parliament in April 2026 and how the political arithmetic changed since then; here’s what to know\n",
+      "link": "https://www.thehindu.com/news/national/why-delimitation-bill-could-not-be-passed-in-parliament-in-april-2026-numbers-stakes-context/article71749674.ece"
+    },
+    {
+      "id": "ab5680cd8083",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:45:04+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
+      "title_hi": "Will support 50% reservation for women if there is sub-quota for vulnerable sections: Tejashwi",
+      "summary_en": "\"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। \"Those who are criticising us on the issue of women's reservation must first remember that the विधेयक was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam",
+      "analysis_hi": "संदर्भ: \"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam...\n\nप्रमुख बिंदु:\n• \"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam\n",
+      "analysis_en": "Reference: \"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam...\n\nKey Points:\n• \"Those who are criticising us on the issue of women's reservation must first remember that the bill was passed in 2023 itself,\" said the RJD leader, referring to the Nari Shakti Vandan Adhiniyam\n",
+      "link": "https://www.thehindu.com/news/national/will-support-50-reservation-for-women-if-there-is-sub-quota-for-vulnerable-sections-tejashwi/article71758709.ece"
+    },
+    {
+      "id": "5331fd3691d4",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:43:10+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+      "title_hi": "Naidu urges political parties to support women’s reservation, delimitation Bills",
+      "summary_en": "Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women",
+      "analysis_hi": "संदर्भ: Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women...\n\nप्रमुख बिंदु:\n• Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women\n",
+      "analysis_en": "Reference: Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women...\n\nKey Points:\n• Calling upon political parties to rise above differences, Naidu said opposing the Bills would amount to blocking greater representation for women\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/naidu-urges-political-parties-to-support-womens-reservation-delimitation-bills/article71759622.ece"
+    },
+    {
+      "id": "1c87098ddd9a",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:43:08+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Keralam Assembly: 51.98 lakh files were pending when UDF came to power, says CM",
+      "title_hi": "Keralam Assembly: 51.98 lakh files were pending when UDF came to power, says CM",
+      "summary_en": "Satheesan says study will be held to determine reasons for delay in file clearance",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Satheesan says study will be held to determine reasons for delay in file clearance",
+      "analysis_hi": "संदर्भ: Satheesan says study will be held to determine reasons for delay in file clearance...\n\nप्रमुख बिंदु:\n• Satheesan says study will be held to determine reasons for delay in file clearance\n",
+      "analysis_en": "Reference: Satheesan says study will be held to determine reasons for delay in file clearance...\n\nKey Points:\n• Satheesan says study will be held to determine reasons for delay in file clearance\n",
+      "link": "https://www.thehindu.com/news/national/kerala/keralam-assembly-5198-lakh-files-were-pending-when-udf-came-to-power-says-cm/article71760025.ece"
+    },
+    {
+      "id": "954807d37e32",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:42:33+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "DMK’s stand on delimitation against Tamil Nadu’s political tradition: Ramesh Chennithala",
+      "title_hi": "DMK’s stand on delimitation against Tamil Nadu’s political tradition: Ramesh Chennithala",
+      "summary_en": "Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chennithala says all INDIA bloc MPs from Keralam will vote against the विधेयक, which he describes as ‘a threat to the country’s federal structure and democracy’",
+      "analysis_hi": "संदर्भ: Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’...\n\nप्रमुख बिंदु:\n• Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’\n",
+      "analysis_en": "Reference: Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’...\n\nKey Points:\n• Chennithala says all INDIA bloc MPs from Keralam will vote against the Bill, which he describes as ‘a threat to the country’s federal structure and democracy’\n",
+      "link": "https://www.thehindu.com/news/national/kerala/dmks-stand-on-delimitation-against-tamil-nadus-political-tradition-ramesh-chennithala/article71759770.ece"
+    },
+    {
+      "id": "011dfd1fa607",
+      "date": "30 Nov 2026",
+      "iso_date": "2026-11-30T07:32:27+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Trade pact talks with Canada at advanced stage: Commerce Secretary",
+      "title_hi": "Trade pact talks with Canada at advanced stage: Commerce Secretary",
+      "summary_en": "On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership समझौता",
+      "analysis_hi": "संदर्भ: On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement...\n\nप्रमुख बिंदु:\n• On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement\n",
+      "analysis_en": "Reference: On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement...\n\nKey Points:\n• On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement\n",
+      "link": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece"
+    },
+    {
+      "id": "adf75bf5e71e",
+      "date": "29 Nov 2026",
+      "iso_date": "2026-11-29T05:43:03+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+      "title_hi": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
+      "summary_en": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
+      "analysis_hi": "संदर्भ: The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away...\n\nप्रमुख बिंदु:\n• The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal\n• While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away\n",
+      "analysis_en": "Reference: The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away...\n\nKey Points:\n• The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal\n• While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away\n",
+      "link": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece"
+    },
+    {
+      "id": "ae7770951e26",
+      "date": "29 Nov 2026",
+      "iso_date": "2026-11-29T02:06:11+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Fine print: Case of the ‘material fact’",
+      "title_hi": "Fine print: Case of the ‘material fact’",
+      "summary_en": "During an initiative to understand whether the common man understood the written word in an insurance policy, I had this hilarious conversation about an important and common insurance term",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। During an initiative to understand whether the common man understood the written word in an insurance नीति, I had this hilarious conversation about an important and common insurance term",
+      "analysis_hi": "संदर्भ: During an initiative to understand whether the common man understood the written word in an insurance policy, I had this hilarious conversation about an important and common insurance term...\n\nप्रमुख बिंदु:\n• During an initiative to understand whether the common man understood the written word in an insurance policy, I had this hilarious conversation about an important and common insurance term\n",
+      "analysis_en": "Reference: During an initiative to understand whether the common man understood the written word in an insurance policy, I had this hilarious conversation about an important and common insurance term...\n\nKey Points:\n• During an initiative to understand whether the common man understood the written word in an insurance policy, I had this hilarious conversation about an important and common insurance term\n",
+      "link": "https://www.thehindu.com/business/Economy/fine-print-case-of-the-material-fact/article71756782.ece"
+    },
+    {
+      "id": "e0e860ac2f27",
+      "date": "29 Nov 2026",
+      "iso_date": "2026-11-29T02:00:41+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Who foots the bill for money lost to phishers",
+      "title_hi": "Who foots the bill for money lost to phishers",
+      "summary_en": "The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank",
+      "analysis_hi": "संदर्भ: The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank...\n\nप्रमुख बिंदु:\n• The bank must resolve the complaint and determine liability within 90 days\n• The burden of establishing customer liability, however, rests with the bank\n",
+      "analysis_en": "Reference: The bank must resolve the complaint and determine liability within 90 days. The burden of establishing customer liability, however, rests with the bank...\n\nKey Points:\n• The bank must resolve the complaint and determine liability within 90 days\n• The burden of establishing customer liability, however, rests with the bank\n",
+      "link": "https://www.thehindu.com/business/Economy/who-foots-the-bill-for-money-lost-to-phishers/article71756772.ece"
+    },
+    {
+      "id": "b46478e02e4c",
+      "date": "27 Nov 2026",
+      "iso_date": "2026-11-27T16:26:42+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "The fiscal cost of cash-transfer schemes",
+      "title_hi": "The fiscal cost of cash-transfer schemes",
+      "summary_en": "A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A social नीति is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings",
+      "analysis_hi": "संदर्भ: A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring...\n\nप्रमुख बिंदु:\n• A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings\n",
+      "analysis_en": "Reference: A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring...\n\nKey Points:\n• A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings\n",
+      "link": "https://www.thehindu.com/business/Economy/the-fiscal-cost-of-cash-transfer-schemes/article71747863.ece"
+    },
+    {
+      "id": "9ba2aa98ca9f",
+      "date": "27 Nov 2026",
+      "iso_date": "2026-11-27T16:20:17+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "RBI cuts daily CRR maintenance to 90%, to unlock over ₹40,000 crore",
+      "title_hi": "RBI cuts daily CRR maintenance to 90%, to unlock over ₹40,000 crore",
+      "summary_en": "The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.",
+      "analysis_hi": "संदर्भ: The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment....\n\nप्रमुख बिंदु:\n• The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.\n",
+      "analysis_en": "Reference: The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment....\n\nKey Points:\n• The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.\n",
+      "link": "https://www.thehindu.com/business/Economy/rbi-cuts-daily-crr-maintenance-to-90-to-unlock-over-40000-crore/article71751043.ece"
+    },
+    {
+      "id": "4d157ec6a1f6",
+      "date": "26 Nov 2026",
+      "iso_date": "2026-11-26T15:43:21+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
+      "title_hi": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
+      "summary_en": "The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations",
+      "analysis_hi": "संदर्भ: The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations...\n\nप्रमुख बिंदु:\n• The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations\n",
+      "analysis_en": "Reference: The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations...\n\nKey Points:\n• The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations\n",
+      "link": "https://www.thehindu.com/business/Economy/experts-say-new-us-tariffs-do-not-pose-substantial-threat-india-should-not-rush-into-trade-deal/article71746007.ece"
+    },
+    {
+      "id": "e6238c9c53b0",
+      "date": "25 Nov 2026",
+      "iso_date": "2026-11-25T17:09:05+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Broad-based pressure on food prices continues: RBI Bulletin",
+      "title_hi": "Broad-based pressure on food prices continues: RBI Bulletin",
+      "summary_en": "CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CPI मुद्रास्फीति peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.",
+      "analysis_hi": "संदर्भ: CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024....\n\nप्रमुख बिंदु:\n• CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.\n",
+      "analysis_en": "Reference: CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024....\n\nKey Points:\n• CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.\n",
+      "link": "https://www.thehindu.com/business/Economy/broad-based-pressure-on-food-prices-continues-rbi-bulletin/article71743566.ece"
+    },
+    {
+      "id": "c4a4f330615e",
+      "date": "25 Nov 2026",
+      "iso_date": "2026-11-25T15:41:09+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Net FDI fell to more than 5.5-year low in September 2026, as outflows jumped 40%",
+      "title_hi": "Net FDI fell to more than 5.5-year low in September 2026, as outflows jumped 40%",
+      "summary_en": "Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year",
+      "analysis_hi": "संदर्भ: Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year...\n\nप्रमुख बिंदु:\n• Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year\n",
+      "analysis_en": "Reference: Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year...\n\nKey Points:\n• Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year\n",
+      "link": "https://www.thehindu.com/business/Economy/net-fdi-fell-to-more-than-55-year-low-in-september-2026-as-outflows-jumped-40/article71742778.ece"
+    },
+    {
+      "id": "8253db7ccf27",
+      "date": "25 Nov 2026",
+      "iso_date": "2026-11-25T15:13:58+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Duty-free raw sugar imports up to 10 lakh tonnes allowed till March 2027",
+      "title_hi": "Duty-free raw sugar imports up to 10 lakh tonnes allowed till March 2027",
+      "summary_en": "The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.",
+      "analysis_hi": "संदर्भ: The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season....\n\nप्रमुख बिंदु:\n• The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.\n",
+      "analysis_en": "Reference: The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season....\n\nKey Points:\n• The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.\n",
+      "link": "https://www.thehindu.com/business/Economy/duty-free-raw-sugar-imports-up-to-10-lakh-tonnes-allowed-till-march-2027/article71742301.ece"
+    },
+    {
+      "id": "ab255f0b7312",
+      "date": "25 Nov 2026",
+      "iso_date": "2026-11-25T09:51:19+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Air passenger services see 35% inflation in Q2; banking, securities transaction witness deflation",
+      "title_hi": "Air passenger services see 35% inflation in Q2; banking, securities transaction witness deflation",
+      "summary_en": "The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27",
+      "analysis_hi": "संदर्भ: The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27...\n\nप्रमुख बिंदु:\n• The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27\n",
+      "analysis_en": "Reference: The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27...\n\nKey Points:\n• The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27\n",
+      "link": "https://www.thehindu.com/business/Economy/air-passenger-services-see-35-inflation-in-q2-banking-securities-transaction-witness-deflation/article71741711.ece"
+    },
+    {
+      "id": "381bc99b53c6",
+      "date": "25 Nov 2026",
+      "iso_date": "2026-11-25T05:11:40+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "High",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Global climate talks must shut door on fossil fuel ‘clout’",
+      "title_hi": "Global climate talks must shut door on fossil fuel ‘clout’",
+      "summary_en": "The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The breakdown in the Antalya शिखर सम्मेलन has deepened the crisis of confidence in जलवायु diplomacy, making transparency and accountability in the negotiating process more urgent than ever.",
+      "analysis_hi": "संदर्भ: The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever....\n\nप्रमुख बिंदु:\n• The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever.\n",
+      "analysis_en": "Reference: The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever....\n\nKey Points:\n• The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever.\n",
+      "link": "https://www.thehindu.com/business/global-climate-talks-must-shut-the-door-on-fossil-fuel-influence/article71738093.ece"
+    },
+    {
+      "id": "a89cd1d64c6e",
+      "date": "24 Nov 2026",
+      "iso_date": "2026-11-24T06:56:40+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Wall Street roars back as Nvidia reinstates Jensen Huang as CEO",
+      "title_hi": "Wall Street roars back as Nvidia reinstates Jensen Huang as CEO",
+      "summary_en": "Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed राष्ट्रपति Donald Trump’s call for Jensen Huang’s return",
+      "analysis_hi": "संदर्भ: Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return...\n\nप्रमुख बिंदु:\n• Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return\n",
+      "analysis_en": "Reference: Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return...\n\nKey Points:\n• Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return\n",
+      "link": "https://www.thehindu.com/business/markets/wall-street-roars-back-as-nvidia-reinstates-jensen-huang-as-ceo/article71736138.ece"
+    },
+    {
+      "id": "eb12afe56804",
+      "date": "23 Nov 2026",
+      "iso_date": "2026-11-23T15:02:08+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Oil and gas production to pick up in 4-5 years as recent measures take effect, Petroleum Ministry says",
+      "title_hi": "Oil and gas production to pick up in 4-5 years as recent measures take effect, Petroleum Ministry says",
+      "summary_en": "In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now",
+      "analysis_hi": "संदर्भ: In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now...\n\nप्रमुख बिंदु:\n• In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now\n",
+      "analysis_en": "Reference: In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now...\n\nKey Points:\n• In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now\n",
+      "link": "https://www.thehindu.com/business/Economy/oil-and-gas-production-to-pick-up-in-4-5-years-as-recent-measures-take-effect-petroleum-ministry-says/article71734940.ece"
+    },
+    {
+      "id": "9e6ee28ba32a",
+      "date": "23 Nov 2026",
+      "iso_date": "2026-11-23T13:46:07+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "SBI, HDFC Bank, ICICI Bank retain D-SIB status; RBI maintains capital requirements",
+      "title_hi": "SBI, HDFC Bank, ICICI Bank retain D-SIB status; RBI maintains capital requirements",
+      "summary_en": "The additional capital requirements are  intended to enhance the resilience of these institutions.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The additional capital requirements are  intended to enhance the resilience of these institutions.",
+      "analysis_hi": "संदर्भ: The additional capital requirements are  intended to enhance the resilience of these institutions....\n\nप्रमुख बिंदु:\n• The additional capital requirements are  intended to enhance the resilience of these institutions.\n",
+      "analysis_en": "Reference: The additional capital requirements are  intended to enhance the resilience of these institutions....\n\nKey Points:\n• The additional capital requirements are  intended to enhance the resilience of these institutions.\n",
+      "link": "https://www.thehindu.com/business/Economy/sbi-hdfc-bank-icici-bank-retain-d-sib-status-rbi-maintains-capital-requirements/article71734757.ece"
+    },
+    {
+      "id": "b48856fb023d",
+      "date": "22 Nov 2026",
+      "iso_date": "2026-11-22T19:39:58+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Core accountability: On core sector performance",
+      "title_hi": "Core accountability: On core sector performance",
+      "summary_en": "Even a low base effect could not push India’s oil and gas sectors into growth",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Even a low base effect could not push India’s oil and gas sectors into growth",
+      "analysis_hi": "संदर्भ: Even a low base effect could not push India’s oil and gas sectors into growth...\n\nप्रमुख बिंदु:\n• Even a low base effect could not push India’s oil and gas sectors into growth\n",
+      "analysis_en": "Reference: Even a low base effect could not push India’s oil and gas sectors into growth...\n\nKey Points:\n• Even a low base effect could not push India’s oil and gas sectors into growth\n",
+      "link": "https://www.thehindu.com/opinion/editorial/core-accountability/article71731259.ece"
+    },
+    {
+      "id": "4dcfeaae0b73",
+      "date": "22 Nov 2026",
+      "iso_date": "2026-11-22T17:09:44+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Rampur’s Lavi Fair: Storytelling through 300 years of Himalayan trade and tradition",
+      "title_hi": "Rampur’s Lavi Fair: Storytelling through 300 years of Himalayan trade and tradition",
+      "summary_en": "Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments",
+      "analysis_hi": "संदर्भ: Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments...\n\nप्रमुख बिंदु:\n• Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments\n",
+      "analysis_en": "Reference: Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments...\n\nKey Points:\n• Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments\n",
+      "link": "https://www.thehindu.com/society/lavi-fair-rampur-himachal-pradesh-story/article71660853.ece"
+    },
+    {
+      "id": "15ca701fb6d4",
+      "date": "22 Nov 2026",
+      "iso_date": "2026-11-22T11:23:51+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Must balance ‘economic patriotism’ with cultural heritage: GJC on PM Modi’s call to stop gold purchases",
+      "title_hi": "Must balance ‘economic patriotism’ with cultural heritage: GJC on PM Modi’s call to stop gold purchases",
+      "summary_en": "The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the अर्थव्यवस्था and supports millions of livelihoods",
+      "analysis_hi": "संदर्भ: The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods...\n\nप्रमुख बिंदु:\n• The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods\n",
+      "analysis_en": "Reference: The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods...\n\nKey Points:\n• The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods\n",
+      "link": "https://www.thehindu.com/business/must-balance-economic-patriotism-with-cultural-heritage-gjc-on-pm-modis-call-to-stop-gold-purchases/article71423466.ece"
+    },
+    {
+      "id": "334497730c22",
+      "date": "21 Nov 2026",
+      "iso_date": "2026-11-21T13:09:21+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "India, Finland seek to deepen economic ties through startup cooperation: Envoy Mikko Kivikoski",
+      "title_hi": "India, Finland seek to deepen economic ties through startup cooperation: Envoy Mikko Kivikoski",
+      "summary_en": "\"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। \"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said",
+      "analysis_hi": "संदर्भ: \"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said...\n\nप्रमुख बिंदु:\n• \"We want to engage more with the Indian startup actors\n• And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said\n",
+      "analysis_en": "Reference: \"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said...\n\nKey Points:\n• \"We want to engage more with the Indian startup actors\n• And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said\n",
+      "link": "https://www.thehindu.com/news/national/india-finland-seek-to-deepen-economic-ties-through-startup-cooperation-envoy-mikko-kivikoski/article71728251.ece"
+    },
+    {
+      "id": "f6cb83eb4344",
+      "date": "21 Nov 2026",
+      "iso_date": "2026-11-21T07:39:47+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "What does EPFO’s Systematic Withdrawal Plan entail for retirees | Explained",
+      "title_hi": "What does EPFO’s Systematic Withdrawal Plan entail for retirees | Explained",
+      "summary_en": "As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal",
+      "analysis_hi": "संदर्भ: As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal...\n\nप्रमुख बिंदु:\n• As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal\n",
+      "analysis_en": "Reference: As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal...\n\nKey Points:\n• As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal\n",
+      "link": "https://www.thehindu.com/business/Economy/what-does-epfos-systematic-withdrawal-plan-for-entail-for-retirees-explained/article71727225.ece"
+    },
     {
       "id": "bca111696708",
       "date": "29 Nov 2026",
@@ -573,462 +1720,6 @@
       "analysis_hi": "संदर्भ: Abhishek Banerjee showed video clips of police allegedly being used to file forged affidavits inside police stations to benefit a particular political party...\n\nप्रमुख बिंदु:\n• Abhishek Banerjee showed video clips of police allegedly being used to file forged affidavits inside police stations to benefit a particular political party\n",
       "analysis_en": "Reference: Abhishek Banerjee showed video clips of police allegedly being used to file forged affidavits inside police stations to benefit a particular political party...\n\nKey Points:\n• Abhishek Banerjee showed video clips of police allegedly being used to file forged affidavits inside police stations to benefit a particular political party\n",
       "link": "https://www.thehindu.com/news/national/west-bengal/case-filedagainst-abhishek-banerjee-for-allegedlypublishingfake-videos-of-west-bengalpolice/article71756962.ece"
-    },
-    {
-      "id": "9ba2aa98ca9f",
-      "date": "27 Nov 2026",
-      "iso_date": "2026-11-27T16:20:17+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "RBI cuts daily CRR maintenance to 90%, to unlock over ₹40,000 crore",
-      "title_hi": "RBI cuts daily CRR maintenance to 90%, to unlock over ₹40,000 crore",
-      "summary_en": "The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.",
-      "analysis_hi": "संदर्भ: The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment....\n\nप्रमुख बिंदु:\n• The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.\n",
-      "analysis_en": "Reference: The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment....\n\nKey Points:\n• The latest relaxation is expected to improve banks’ liquidity flexibility and support credit deployment.\n",
-      "link": "https://www.thehindu.com/business/Economy/rbi-cuts-daily-crr-maintenance-to-90-to-unlock-over-40000-crore/article71751043.ece"
-    },
-    {
-      "id": "b46478e02e4c",
-      "date": "27 Nov 2026",
-      "iso_date": "2026-11-27T10:04:27+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "The fiscal cost of cash-transfer schemes",
-      "title_hi": "The fiscal cost of cash-transfer schemes",
-      "summary_en": "A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A social नीति is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings",
-      "analysis_hi": "संदर्भ: A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring...\n\nप्रमुख बिंदु:\n• A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings\n",
-      "analysis_en": "Reference: A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring...\n\nKey Points:\n• A social policy is often based on expected electoral gain, and is implemented without any ex ante appraisal; since cash transfers and subsidies are perpetual in nature and politically hard to reverse, such continuous commitment of financial resources demands prior evaluation and real-time monitoring to address potential shortcomings\n",
-      "link": "https://www.thehindu.com/business/Economy/the-fiscal-cost-of-cash-transfer-schemes/article71747863.ece"
-    },
-    {
-      "id": "4d157ec6a1f6",
-      "date": "26 Nov 2026",
-      "iso_date": "2026-11-26T15:43:21+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
-      "title_hi": "Experts say new U.S. tariffs do not pose substantial threat, India should not rush into trade deal",
-      "summary_en": "The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations",
-      "analysis_hi": "संदर्भ: The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations...\n\nप्रमुख बिंदु:\n• The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations\n",
-      "analysis_en": "Reference: The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations...\n\nKey Points:\n• The latest proposal by the USTR takes the tariff framework on India back to what it was at the start of trade deal negotiations\n",
-      "link": "https://www.thehindu.com/business/Economy/experts-say-new-us-tariffs-do-not-pose-substantial-threat-india-should-not-rush-into-trade-deal/article71746007.ece"
-    },
-    {
-      "id": "e6238c9c53b0",
-      "date": "25 Nov 2026",
-      "iso_date": "2026-11-25T17:09:05+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Broad-based pressure on food prices continues: RBI Bulletin",
-      "title_hi": "Broad-based pressure on food prices continues: RBI Bulletin",
-      "summary_en": "CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CPI मुद्रास्फीति peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.",
-      "analysis_hi": "संदर्भ: CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024....\n\nप्रमुख बिंदु:\n• CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.\n",
-      "analysis_en": "Reference: CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024....\n\nKey Points:\n• CPI inflation peaked to 6.1 % (y-o-y) in October 2026 from 5.5% in September 2026, slightly above the upper tolerance level of 6%–last observed in October 2024.\n",
-      "link": "https://www.thehindu.com/business/Economy/broad-based-pressure-on-food-prices-continues-rbi-bulletin/article71743566.ece"
-    },
-    {
-      "id": "c4a4f330615e",
-      "date": "25 Nov 2026",
-      "iso_date": "2026-11-25T15:41:09+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Net FDI fell to more than 5.5-year low in September 2026, as outflows jumped 40%",
-      "title_hi": "Net FDI fell to more than 5.5-year low in September 2026, as outflows jumped 40%",
-      "summary_en": "Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year",
-      "analysis_hi": "संदर्भ: Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year...\n\nप्रमुख बिंदु:\n• Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year\n",
-      "analysis_en": "Reference: Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year...\n\nKey Points:\n• Despite September’s performance, net FDI in the first half of the financial year was more than 20% higher than in the same period last year\n",
-      "link": "https://www.thehindu.com/business/Economy/net-fdi-fell-to-more-than-55-year-low-in-september-2026-as-outflows-jumped-40/article71742778.ece"
-    },
-    {
-      "id": "8253db7ccf27",
-      "date": "25 Nov 2026",
-      "iso_date": "2026-11-25T15:13:58+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Duty-free raw sugar imports up to 10 lakh tonnes allowed till March 2027",
-      "title_hi": "Duty-free raw sugar imports up to 10 lakh tonnes allowed till March 2027",
-      "summary_en": "The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.",
-      "analysis_hi": "संदर्भ: The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season....\n\nप्रमुख बिंदु:\n• The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.\n",
-      "analysis_en": "Reference: The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season....\n\nKey Points:\n• The industry expects more imports in the coming days and this will ensure supply of adequate quantity of sugar in the domestic market throughout the sugar season.\n",
-      "link": "https://www.thehindu.com/business/Economy/duty-free-raw-sugar-imports-up-to-10-lakh-tonnes-allowed-till-march-2027/article71742301.ece"
-    },
-    {
-      "id": "ab255f0b7312",
-      "date": "25 Nov 2026",
-      "iso_date": "2026-11-25T09:51:19+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Air passenger services see 35% inflation in Q2; banking, securities transaction witness deflation",
-      "title_hi": "Air passenger services see 35% inflation in Q2; banking, securities transaction witness deflation",
-      "summary_en": "The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27",
-      "analysis_hi": "संदर्भ: The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27...\n\nप्रमुख बिंदु:\n• The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27\n",
-      "analysis_en": "Reference: The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27...\n\nKey Points:\n• The Commerce and Industry Ministry released the provisional Service Producer Price Indices (PPI) for the second quarter of 2026-27\n",
-      "link": "https://www.thehindu.com/business/Economy/air-passenger-services-see-35-inflation-in-q2-banking-securities-transaction-witness-deflation/article71741711.ece"
-    },
-    {
-      "id": "381bc99b53c6",
-      "date": "25 Nov 2026",
-      "iso_date": "2026-11-25T05:11:40+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "High",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Global climate talks must shut door on fossil fuel ‘clout’",
-      "title_hi": "Global climate talks must shut door on fossil fuel ‘clout’",
-      "summary_en": "The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The breakdown in the Antalya शिखर सम्मेलन has deepened the crisis of confidence in जलवायु diplomacy, making transparency and accountability in the negotiating process more urgent than ever.",
-      "analysis_hi": "संदर्भ: The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever....\n\nप्रमुख बिंदु:\n• The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever.\n",
-      "analysis_en": "Reference: The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever....\n\nKey Points:\n• The breakdown in the Antalya summit has deepened the crisis of confidence in climate diplomacy, making transparency and accountability in the negotiating process more urgent than ever.\n",
-      "link": "https://www.thehindu.com/business/global-climate-talks-must-shut-the-door-on-fossil-fuel-influence/article71738093.ece"
-    },
-    {
-      "id": "a89cd1d64c6e",
-      "date": "24 Nov 2026",
-      "iso_date": "2026-11-24T06:56:40+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Wall Street roars back as Nvidia reinstates Jensen Huang as CEO",
-      "title_hi": "Wall Street roars back as Nvidia reinstates Jensen Huang as CEO",
-      "summary_en": "Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed राष्ट्रपति Donald Trump’s call for Jensen Huang’s return",
-      "analysis_hi": "संदर्भ: Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return...\n\nप्रमुख बिंदु:\n• Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return\n",
-      "analysis_en": "Reference: Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return...\n\nKey Points:\n• Nvidia shares surged 32.2%, on track for their biggest one-day jump in more than two decades after an extraordinary reversal, which followed President Donald Trump’s call for Jensen Huang’s return\n",
-      "link": "https://www.thehindu.com/business/markets/wall-street-roars-back-as-nvidia-reinstates-jensen-huang-as-ceo/article71736138.ece"
-    },
-    {
-      "id": "eb12afe56804",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T15:02:08+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Oil and gas production to pick up in 4-5 years as recent measures take effect, Petroleum Ministry says",
-      "title_hi": "Oil and gas production to pick up in 4-5 years as recent measures take effect, Petroleum Ministry says",
-      "summary_en": "In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now",
-      "analysis_hi": "संदर्भ: In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now...\n\nप्रमुख बिंदु:\n• In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now\n",
-      "analysis_en": "Reference: In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now...\n\nKey Points:\n• In a note accessed by The Hindu, the Ministry has said that the oil and gas industry has a long gestation period and so exploration and finance decisions taken more than a decade ago are affecting the industry now\n",
-      "link": "https://www.thehindu.com/business/Economy/oil-and-gas-production-to-pick-up-in-4-5-years-as-recent-measures-take-effect-petroleum-ministry-says/article71734940.ece"
-    },
-    {
-      "id": "9e6ee28ba32a",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T13:46:07+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "SBI, HDFC Bank, ICICI Bank retain D-SIB status; RBI maintains capital requirements",
-      "title_hi": "SBI, HDFC Bank, ICICI Bank retain D-SIB status; RBI maintains capital requirements",
-      "summary_en": "The additional capital requirements are  intended to enhance the resilience of these institutions.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The additional capital requirements are  intended to enhance the resilience of these institutions.",
-      "analysis_hi": "संदर्भ: The additional capital requirements are  intended to enhance the resilience of these institutions....\n\nप्रमुख बिंदु:\n• The additional capital requirements are  intended to enhance the resilience of these institutions.\n",
-      "analysis_en": "Reference: The additional capital requirements are  intended to enhance the resilience of these institutions....\n\nKey Points:\n• The additional capital requirements are  intended to enhance the resilience of these institutions.\n",
-      "link": "https://www.thehindu.com/business/Economy/sbi-hdfc-bank-icici-bank-retain-d-sib-status-rbi-maintains-capital-requirements/article71734757.ece"
-    },
-    {
-      "id": "b48856fb023d",
-      "date": "22 Nov 2026",
-      "iso_date": "2026-11-22T19:39:58+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Core accountability: On core sector performance",
-      "title_hi": "Core accountability: On core sector performance",
-      "summary_en": "Even a low base effect could not push India’s oil and gas sectors into growth",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Even a low base effect could not push India’s oil and gas sectors into growth",
-      "analysis_hi": "संदर्भ: Even a low base effect could not push India’s oil and gas sectors into growth...\n\nप्रमुख बिंदु:\n• Even a low base effect could not push India’s oil and gas sectors into growth\n",
-      "analysis_en": "Reference: Even a low base effect could not push India’s oil and gas sectors into growth...\n\nKey Points:\n• Even a low base effect could not push India’s oil and gas sectors into growth\n",
-      "link": "https://www.thehindu.com/opinion/editorial/core-accountability/article71731259.ece"
-    },
-    {
-      "id": "4dcfeaae0b73",
-      "date": "22 Nov 2026",
-      "iso_date": "2026-11-22T17:09:44+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Rampur’s Lavi Fair: Storytelling through 300 years of Himalayan trade and tradition",
-      "title_hi": "Rampur’s Lavi Fair: Storytelling through 300 years of Himalayan trade and tradition",
-      "summary_en": "Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments",
-      "analysis_hi": "संदर्भ: Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments...\n\nप्रमुख बिंदु:\n• Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments\n",
-      "analysis_en": "Reference: Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments...\n\nKey Points:\n• Rampur Bushahr’s Lavi Fair in Himachal Pradesh traces a Himalayan journey from wool and barter to women entrepreneurs and digital payments\n",
-      "link": "https://www.thehindu.com/society/lavi-fair-rampur-himachal-pradesh-story/article71660853.ece"
-    },
-    {
-      "id": "15ca701fb6d4",
-      "date": "22 Nov 2026",
-      "iso_date": "2026-11-22T11:23:51+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Must balance ‘economic patriotism’ with cultural heritage: GJC on PM Modi’s call to stop gold purchases",
-      "title_hi": "Must balance ‘economic patriotism’ with cultural heritage: GJC on PM Modi’s call to stop gold purchases",
-      "summary_en": "The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the अर्थव्यवस्था and supports millions of livelihoods",
-      "analysis_hi": "संदर्भ: The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods...\n\nप्रमुख बिंदु:\n• The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods\n",
-      "analysis_en": "Reference: The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods...\n\nKey Points:\n• The All India Gem & Jewellery Domestic Council (GJC) argued that the gold jewellery sector contributes nearly 7-8% to the economy and supports millions of livelihoods\n",
-      "link": "https://www.thehindu.com/business/must-balance-economic-patriotism-with-cultural-heritage-gjc-on-pm-modis-call-to-stop-gold-purchases/article71423466.ece"
-    },
-    {
-      "id": "334497730c22",
-      "date": "21 Nov 2026",
-      "iso_date": "2026-11-21T13:09:21+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "India, Finland seek to deepen economic ties through startup cooperation: Envoy Mikko Kivikoski",
-      "title_hi": "India, Finland seek to deepen economic ties through startup cooperation: Envoy Mikko Kivikoski",
-      "summary_en": "\"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। \"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said",
-      "analysis_hi": "संदर्भ: \"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said...\n\nप्रमुख बिंदु:\n• \"We want to engage more with the Indian startup actors\n• And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said\n",
-      "analysis_en": "Reference: \"We want to engage more with the Indian startup actors. And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said...\n\nKey Points:\n• \"We want to engage more with the Indian startup actors\n• And here we see the startup sector, startup ecosystems, as an important part of that cooperation,\" Mikki Kivikoski said\n",
-      "link": "https://www.thehindu.com/news/national/india-finland-seek-to-deepen-economic-ties-through-startup-cooperation-envoy-mikko-kivikoski/article71728251.ece"
-    },
-    {
-      "id": "f6cb83eb4344",
-      "date": "21 Nov 2026",
-      "iso_date": "2026-11-21T07:39:47+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "What does EPFO’s Systematic Withdrawal Plan entail for retirees | Explained",
-      "title_hi": "What does EPFO’s Systematic Withdrawal Plan entail for retirees | Explained",
-      "summary_en": "As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal",
-      "analysis_hi": "संदर्भ: As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal...\n\nप्रमुख बिंदु:\n• As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal\n",
-      "analysis_en": "Reference: As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal...\n\nKey Points:\n• As per the proposed SWP, upon retirement or superannuation, a member will have several options to receive the accumulated PF corpus or a part through periodic withdrawals instead of a lump-sum withdrawal\n",
-      "link": "https://www.thehindu.com/business/Economy/what-does-epfos-systematic-withdrawal-plan-for-entail-for-retirees-explained/article71727225.ece"
     },
     {
       "id": "1eb26239b35c",
@@ -5020,685 +5711,6 @@
       "analysis_hi": "संदर्भ: Both the parties, the Punjab Congress chief claimed, lacked any development agenda or roadmap for taking the border state on the path of progress and prosperity...\n\nप्रमुख बिंदु:\n• Both the parties, the Punjab Congress chief claimed, lacked any development agenda or roadmap for taking the border state on the path of progress and prosperity\n",
       "analysis_en": "Reference: Both the parties, the Punjab Congress chief claimed, lacked any development agenda or roadmap for taking the border state on the path of progress and prosperity...\n\nKey Points:\n• Both the parties, the Punjab Congress chief claimed, lacked any development agenda or roadmap for taking the border state on the path of progress and prosperity\n",
       "link": "https://www.thehindu.com/news/national/punjab/directionless-alliance-punjab-congress-chief-slams-bjp-sad-pact-for-state-polls/article71737836.ece"
-    },
-    {
-      "id": "e3c97e3d5d3f",
-      "date": "24 Nov 2026",
-      "iso_date": "2026-11-24T09:24:51+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Chlorine gas leaks from tanker abandoned for a decade in Andhra’s NTR district",
-      "title_hi": "Chlorine gas leaks from tanker abandoned for a decade in Andhra’s NTR district",
-      "summary_en": "The tankers were brought for a water treatment plant about 10 years ago and left at the site, the Collector says",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The tankers were brought for a water treatment plant about 10 years ago and left at the site, the Collector says",
-      "analysis_hi": "संदर्भ: The tankers were brought for a water treatment plant about 10 years ago and left at the site, the Collector says...\n\nप्रमुख बिंदु:\n• The tankers were brought for a water treatment plant about 10 years ago and left at the site, the Collector says\n",
-      "analysis_en": "Reference: The tankers were brought for a water treatment plant about 10 years ago and left at the site, the Collector says...\n\nKey Points:\n• The tankers were brought for a water treatment plant about 10 years ago and left at the site, the Collector says\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/chlorine-gas-leaks-from-tanker-abandoned-for-a-decade-in-andhras-ntr-district/article71737730.ece"
-    },
-    {
-      "id": "aacc3fee8580",
-      "date": "17 Nov 2026",
-      "iso_date": "2026-11-17T17:03:28+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Rising prices reflect government’s economic mismanagement: Congress",
-      "title_hi": "Rising prices reflect government’s economic mismanagement: Congress",
-      "summary_en": "Monthly costs up by over 20% for 61% of families, according to a survey cited by Congress leader Jairam Ramesh; claims PM is more pre-occupied with politics than tackling the inflation crisis",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Monthly costs up by over 20% for 61% of families, according to a survey cited by Congress leader Jairam Ramesh; claims PM is more pre-occupied with politics than tackling the मुद्रास्फीति crisis",
-      "analysis_hi": "संदर्भ: Monthly costs up by over 20% for 61% of families, according to a survey cited by Congress leader Jairam Ramesh; claims PM is more pre-occupied with politics than tackling the inflation crisis...\n\nप्रमुख बिंदु:\n• Monthly costs up by over 20% for 61% of families, according to a survey cited by Congress leader Jairam Ramesh; claims PM is more pre-occupied with politics than tackling the inflation crisis\n",
-      "analysis_en": "Reference: Monthly costs up by over 20% for 61% of families, according to a survey cited by Congress leader Jairam Ramesh; claims PM is more pre-occupied with politics than tackling the inflation crisis...\n\nKey Points:\n• Monthly costs up by over 20% for 61% of families, according to a survey cited by Congress leader Jairam Ramesh; claims PM is more pre-occupied with politics than tackling the inflation crisis\n",
-      "link": "https://www.thehindu.com/news/national/rising-prices-reflect-governments-economic-mismanagement-congress/article71712503.ece"
-    },
-    {
-      "id": "5530227ec291",
-      "date": "24 Nov 2026",
-      "iso_date": "2026-11-24T09:09:38+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Factional feuding in Congress in Keralam escalates, this time over Oommen Chandy’s political legacy",
-      "title_hi": "Factional feuding in Congress in Keralam escalates, this time over Oommen Chandy’s political legacy",
-      "summary_en": "AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister",
-      "analysis_hi": "संदर्भ: AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister...\n\nप्रमुख बिंदु:\n• AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister\n",
-      "analysis_en": "Reference: AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister...\n\nKey Points:\n• AICC member and Kasaragod MP Rajmohan Unnithan has emerged as the public face of what appears to be a bitter struggle for the ‘A group’ mantle, a faction associated with the late former Chief Minister\n",
-      "link": "https://www.thehindu.com/news/national/kerala/factional-feuding-in-congress-in-keralam-escalates-this-time-over-oommen-chandys-political-legacy/article71737658.ece"
-    },
-    {
-      "id": "d2393f94d996",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:50:27+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Supreme Court asks petitioner to move Allahabad High Court over ‘demolition’ of 100-year-old mosque at Saharanpur",
-      "title_hi": "Supreme Court asks petitioner to move Allahabad High Court over ‘demolition’ of 100-year-old mosque at Saharanpur",
-      "summary_en": "Declining to directly examine the allegations, the Supreme Court asked the petitioner to approach the jurisdictional High Court, saying that every alleged violation of a Supreme Court judgment cannot be brought directly before the apex court",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Declining to directly examine the allegations, the सुप्रीम कोर्ट asked the petitioner to approach the jurisdictional High Court, saying that every alleged violation of a सुप्रीम कोर्ट judgment cannot be brought directly before the apex court",
-      "analysis_hi": "संदर्भ: Declining to directly examine the allegations, the Supreme Court asked the petitioner to approach the jurisdictional High Court, saying that every alleged violation of a Supreme Court judgment cannot be brought directly before the apex court...\n\nप्रमुख बिंदु:\n• Declining to directly examine the allegations, the Supreme Court asked the petitioner to approach the jurisdictional High Court, saying that every alleged violation of a Supreme Court judgment cannot be brought directly before the apex court\n",
-      "analysis_en": "Reference: Declining to directly examine the allegations, the Supreme Court asked the petitioner to approach the jurisdictional High Court, saying that every alleged violation of a Supreme Court judgment cannot be brought directly before the apex court...\n\nKey Points:\n• Declining to directly examine the allegations, the Supreme Court asked the petitioner to approach the jurisdictional High Court, saying that every alleged violation of a Supreme Court judgment cannot be brought directly before the apex court\n",
-      "link": "https://www.thehindu.com/news/national/supreme-court-asks-petitioner-to-move-allahabad-high-court-over-demolition-of-100-year-old-mosque-at-saharanpur/article71733843.ece"
-    },
-    {
-      "id": "8daba826ed6d",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:47:32+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Earthmover at Amarnath Yatra stopover Sheshnag lake draws outrage from parties and locals",
-      "title_hi": "Earthmover at Amarnath Yatra stopover Sheshnag lake draws outrage from parties and locals",
-      "summary_en": "Demands are growing to stop such heavy machines in the ecologically fragile region",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Demands are growing to stop such heavy machines in the ecologically fragile region",
-      "analysis_hi": "संदर्भ: Demands are growing to stop such heavy machines in the ecologically fragile region...\n\nप्रमुख बिंदु:\n• Demands are growing to stop such heavy machines in the ecologically fragile region\n",
-      "analysis_en": "Reference: Demands are growing to stop such heavy machines in the ecologically fragile region...\n\nKey Points:\n• Demands are growing to stop such heavy machines in the ecologically fragile region\n",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/earthmover-at-amarnath-yatra-stopover-sheshnag-lake-draws-outrage-from-parties-and-locals/article71733818.ece"
-    },
-    {
-      "id": "a6cc035b70f9",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:45:47+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Rahul Gandhi’s Gaza remarks expose old fault lines between Congress and Left",
-      "title_hi": "Rahul Gandhi’s Gaza remarks expose old fault lines between Congress and Left",
-      "summary_en": "The backlash from Left parties to the Congress leader’s comments on Israel and Gaza underscores enduring ideological differences within the Opposition alliance",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The backlash from Left parties to the Congress leader’s comments on Israel and Gaza underscores enduring ideological differences within the Opposition alliance",
-      "analysis_hi": "संदर्भ: The backlash from Left parties to the Congress leader’s comments on Israel and Gaza underscores enduring ideological differences within the Opposition alliance...\n\nप्रमुख बिंदु:\n• The backlash from Left parties to the Congress leader’s comments on Israel and Gaza underscores enduring ideological differences within the Opposition alliance\n",
-      "analysis_en": "Reference: The backlash from Left parties to the Congress leader’s comments on Israel and Gaza underscores enduring ideological differences within the Opposition alliance...\n\nKey Points:\n• The backlash from Left parties to the Congress leader’s comments on Israel and Gaza underscores enduring ideological differences within the Opposition alliance\n",
-      "link": "https://www.thehindu.com/news/national/rahul-gandhis-gaza-remarks-expose-old-fault-lines-between-congress-and-left/article71733761.ece"
-    },
-    {
-      "id": "daf706af77f0",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:44:35+00:00",
-      "category": "ir",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "International Relations"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: India and its neighborhood- relations",
-        "GS-2: Important International institutions, agencies and fora"
-      ],
-      "title_en": "Nepal PM India visit LIVE: Balen Shah begins bilateral visit; energy, connectivity on agenda",
-      "title_hi": "Nepal PM India visit LIVE: Balen Shah begins bilateral visit; energy, connectivity on agenda",
-      "summary_en": "This is Balen Shah's first official bilateral foreign visit since taking office in March. He travelled to the U.S. in September to attend the United Nations General Assembly",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। This is Balen Shah's first official द्विपक्षीय foreign visit since taking office in March. He travelled to the U.S. in September to attend the United Nations General Assembly",
-      "analysis_hi": "संदर्भ: This is Balen Shah's first official bilateral foreign visit since taking office in March. He travelled to the U.S. in September to attend the United Nations General Assembly...\n\nप्रमुख बिंदु:\n• This is Balen Shah's first official bilateral foreign visit since taking office in March\n• in September to attend the United Nations General Assembly\n",
-      "analysis_en": "Reference: This is Balen Shah's first official bilateral foreign visit since taking office in March. He travelled to the U.S. in September to attend the United Nations General Assembly...\n\nKey Points:\n• This is Balen Shah's first official bilateral foreign visit since taking office in March\n• in September to attend the United Nations General Assembly\n",
-      "link": "https://www.thehindu.com/news/national/nepal-pm-india-visit-balen-shah-begins-bilateral-trip-energy-connectivity-on-agenda-live-updates-november-23-2026/article71733252.ece"
-    },
-    {
-      "id": "b285aa93907e",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:44:18+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Supreme Court says, right to seek correction of electoral roll entry is personal, can't be pursued in PIL",
-      "title_hi": "Supreme Court says, right to seek correction of electoral roll entry is personal, can't be pursued in PIL",
-      "summary_en": "A Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana said it was not inclined to entertain the plea",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana said it was not inclined to entertain the plea",
-      "analysis_hi": "संदर्भ: A Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana said it was not inclined to entertain the plea...\n\nप्रमुख बिंदु:\n• A Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V\n• Mohana said it was not inclined to entertain the plea\n",
-      "analysis_en": "Reference: A Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V. Mohana said it was not inclined to entertain the plea...\n\nKey Points:\n• A Bench comprising CJI Surya Kant and Justices Joymalya Bagchi and V\n• Mohana said it was not inclined to entertain the plea\n",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/supreme-court-says-right-to-seek-correction-of-electoral-roll-entry-is-personal-cant-be-pursued-in-pil/article71733841.ece"
-    },
-    {
-      "id": "d57131567249",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:42:24+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Medicos warn against craze for fairness after 17-year-old Keralam girl diagnosed with kidney disorder",
-      "title_hi": "Medicos warn against craze for fairness after 17-year-old Keralam girl diagnosed with kidney disorder",
-      "summary_en": "Medical experts say that the use of fairness creams containing heavy metals such as mercury to lighten the skin is emerging as a major health hazard that can lead to serious conditions such as kidney failure if not diagnosed early",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Medical experts say that the use of fairness creams containing heavy metals such as mercury to lighten the skin is emerging as a major स्वास्थ्य hazard that can lead to serious conditions such as kidney failure if not diagnosed early",
-      "analysis_hi": "संदर्भ: Medical experts say that the use of fairness creams containing heavy metals such as mercury to lighten the skin is emerging as a major health hazard that can lead to serious conditions such as kidney failure if not diagnosed early...\n\nप्रमुख बिंदु:\n• Medical experts say that the use of fairness creams containing heavy metals such as mercury to lighten the skin is emerging as a major health hazard that can lead to serious conditions such as kidney failure if not diagnosed early\n",
-      "analysis_en": "Reference: Medical experts say that the use of fairness creams containing heavy metals such as mercury to lighten the skin is emerging as a major health hazard that can lead to serious conditions such as kidney failure if not diagnosed early...\n\nKey Points:\n• Medical experts say that the use of fairness creams containing heavy metals such as mercury to lighten the skin is emerging as a major health hazard that can lead to serious conditions such as kidney failure if not diagnosed early\n",
-      "link": "https://www.thehindu.com/news/national/kerala/medicos-warn-against-craze-for-fairness-after-17-year-old-keralam-girl-diagnosed-with-kidney-disorder/article71728705.ece"
-    },
-    {
-      "id": "cfa7296b9c86",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:40:45+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Adityanath hails Ayodhya-Janakpur rail link as new chapter in India-Nepal cultural ties",
-      "title_hi": "Adityanath hails Ayodhya-Janakpur rail link as new chapter in India-Nepal cultural ties",
-      "summary_en": "‘The centuries-old, unbroken emotional and cultural relationship between India and Nepal will now be further strengthened through modern rail connectivity,’ Yogi Adityanath said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ‘The centuries-old, unbroken emotional and cultural relationship between India and Nepal will now be further strengthened through modern rail connectivity,’ Yogi Adityanath said",
-      "analysis_hi": "संदर्भ: ‘The centuries-old, unbroken emotional and cultural relationship between India and Nepal will now be further strengthened through modern rail connectivity,’ Yogi Adityanath said...\n\nप्रमुख बिंदु:\n• ‘The centuries-old, unbroken emotional and cultural relationship between India and Nepal will now be further strengthened through modern rail connectivity,’ Yogi Adityanath said\n",
-      "analysis_en": "Reference: ‘The centuries-old, unbroken emotional and cultural relationship between India and Nepal will now be further strengthened through modern rail connectivity,’ Yogi Adityanath said...\n\nKey Points:\n• ‘The centuries-old, unbroken emotional and cultural relationship between India and Nepal will now be further strengthened through modern rail connectivity,’ Yogi Adityanath said\n",
-      "link": "https://www.thehindu.com/news/national/adityanath-hails-ayodhya-janakpur-rail-link-as-new-chapter-in-india-nepal-cultural-ties/article71733711.ece"
-    },
-    {
-      "id": "99f184cf453c",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:37:43+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "CJI Surya Kant recuses himself from hearing plea related to Supertech projects",
-      "title_hi": "CJI Surya Kant recuses himself from hearing plea related to Supertech projects",
-      "summary_en": "\"One of the applicants was incidentally known to me. I will have to constitute a special bench... He is remotely known to me, not my client or my relative, but known to me. Somebody should have been conscious of this fact. Why unnecessarily become a party? says CJI",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। \"One of the applicants was incidentally known to me. I will have to constitute a special bench... He is remotely known to me, not my client or my relative, but known to me. Somebody should have been conscious of this fact. Why unnecessarily become a party? says CJI",
-      "analysis_hi": "संदर्भ: \"One of the applicants was incidentally known to me. I will have to constitute a special bench... He is remotely known to me, not my client or my relative, but known to me. Somebody should have been conscious of this fact. Why unnecessarily become a party? says CJI...\n\nप्रमुख बिंदु:\n• \"One of the applicants was incidentally known to me\n• I will have to constitute a special bench..\n• He is remotely known to me, not my client or my relative, but known to me\n• Somebody should have been conscious of this fact\n• Why unnecessarily become a party? says CJI\n",
-      "analysis_en": "Reference: \"One of the applicants was incidentally known to me. I will have to constitute a special bench... He is remotely known to me, not my client or my relative, but known to me. Somebody should have been conscious of this fact. Why unnecessarily become a party? says CJI...\n\nKey Points:\n• \"One of the applicants was incidentally known to me\n• I will have to constitute a special bench..\n• He is remotely known to me, not my client or my relative, but known to me\n• Somebody should have been conscious of this fact\n• Why unnecessarily become a party? says CJI\n",
-      "link": "https://www.thehindu.com/news/national/cji-surya-kant-recuses-himself-from-hearing-plea-related-to-supertech-projects/article71733720.ece"
-    },
-    {
-      "id": "0b191e468051",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:37:40+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Two youths killed as bike crashes into footpath in Kochi",
-      "title_hi": "Two youths killed as bike crashes into footpath in Kochi",
-      "summary_en": "The accident happened around 3 a.m. as the riders, allegedly overspeeding, lost control of the bike",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The accident happened around 3 a.m. as the riders, allegedly overspeeding, lost control of the bike",
-      "analysis_hi": "संदर्भ: The accident happened around 3 a.m. as the riders, allegedly overspeeding, lost control of the bike...\n\nप्रमुख बिंदु:\n• The accident happened around 3 a.m\n• as the riders, allegedly overspeeding, lost control of the bike\n",
-      "analysis_en": "Reference: The accident happened around 3 a.m. as the riders, allegedly overspeeding, lost control of the bike...\n\nKey Points:\n• The accident happened around 3 a.m\n• as the riders, allegedly overspeeding, lost control of the bike\n",
-      "link": "https://www.thehindu.com/news/cities/Kochi/two-youths-killed-as-bike-crashes-into-footpath-in-kochi/article71733534.ece"
-    },
-    {
-      "id": "a378013ae8ed",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:37:02+00:00",
-      "category": "social",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-1",
-        "GS-2"
-      ],
-      "subjects": [
-        "Social Issues"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-1: Population and associated issues",
-        "GS-2: Issues relating to development and management of Social Sector/Services"
-      ],
-      "title_en": "17.21 lakh children receive polio drops in Telangana’s five district; house-to-house drive in GHMC from November 23 to 25",
-      "title_hi": "17.21 lakh children receive polio drops in Telangana’s five district; house-to-house drive in GHMC from November 23 to 25",
-      "summary_en": "The Pulse Polio immunisation drive was conducted in Hyderabad, Rangareddy, Medchal Malkajgiri, Sangareddy and Hanamkonda districts",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Pulse Polio immunisation drive was conducted in Hyderabad, Rangareddy, Medchal Malkajgiri, Sangareddy and Hanamkonda districts",
-      "analysis_hi": "संदर्भ: The Pulse Polio immunisation drive was conducted in Hyderabad, Rangareddy, Medchal Malkajgiri, Sangareddy and Hanamkonda districts...\n\nप्रमुख बिंदु:\n• The Pulse Polio immunisation drive was conducted in Hyderabad, Rangareddy, Medchal Malkajgiri, Sangareddy and Hanamkonda districts\n",
-      "analysis_en": "Reference: The Pulse Polio immunisation drive was conducted in Hyderabad, Rangareddy, Medchal Malkajgiri, Sangareddy and Hanamkonda districts...\n\nKey Points:\n• The Pulse Polio immunisation drive was conducted in Hyderabad, Rangareddy, Medchal Malkajgiri, Sangareddy and Hanamkonda districts\n",
-      "link": "https://www.thehindu.com/news/national/telangana/1721-lakh-children-receive-polio-drops-in-telanganas-five-district-house-to-house-drive-in-ghmc-from-november-23-to-25/article71732205.ece"
-    },
-    {
-      "id": "a06cd2e1a8cc",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:36:17+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Tamil Nadu Minister Vanni Arasu faces flak for pursuing tiger in Mudumalai Tiger Reserve",
-      "title_hi": "Tamil Nadu Minister Vanni Arasu faces flak for pursuing tiger in Mudumalai Tiger Reserve",
-      "summary_en": "The Minister is also seen getting close to a wild elephant, but this apparently happened in the Bandipur Tiger Reserve in Karnataka.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Minister is also seen getting close to a wild elephant, but this apparently happened in the Bandipur Tiger Reserve in Karnataka.",
-      "analysis_hi": "संदर्भ: The Minister is also seen getting close to a wild elephant, but this apparently happened in the Bandipur Tiger Reserve in Karnataka....\n\nप्रमुख बिंदु:\n• The Minister is also seen getting close to a wild elephant, but this apparently happened in the Bandipur Tiger Reserve in Karnataka.\n",
-      "analysis_en": "Reference: The Minister is also seen getting close to a wild elephant, but this apparently happened in the Bandipur Tiger Reserve in Karnataka....\n\nKey Points:\n• The Minister is also seen getting close to a wild elephant, but this apparently happened in the Bandipur Tiger Reserve in Karnataka.\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/minister-vanni-arasu-faces-flak-for-pursuing-tiger-in-mudumalai-tiger-reserve/article71704393.ece"
-    },
-    {
-      "id": "12babef91dd4",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:35:32+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Followed tiger out of curiosity, says Tamil Nadu Minister",
-      "title_hi": "Followed tiger out of curiosity, says Tamil Nadu Minister",
-      "summary_en": "A campaign is being unleashed against me for political reasons, said Social Justice Minister Vanni Arasu",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A campaign is being unleashed against me for political reasons, said Social Justice Minister Vanni Arasu",
-      "analysis_hi": "संदर्भ: A campaign is being unleashed against me for political reasons, said Social Justice Minister Vanni Arasu...\n\nप्रमुख बिंदु:\n• A campaign is being unleashed against me for political reasons, said Social Justice Minister Vanni Arasu\n",
-      "analysis_en": "Reference: A campaign is being unleashed against me for political reasons, said Social Justice Minister Vanni Arasu...\n\nKey Points:\n• A campaign is being unleashed against me for political reasons, said Social Justice Minister Vanni Arasu\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/followed-tiger-out-of-curiosity-says-tamil-nadu-minister/article71709317.ece"
-    },
-    {
-      "id": "4b903ca82021",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:33:03+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Bisleri says it’s water ‘safe for consumption’ after FSSAI sanctions prosecution, says it has received no notice",
-      "title_hi": "Bisleri says it’s water ‘safe for consumption’ after FSSAI sanctions prosecution, says it has received no notice",
-      "summary_en": "The company said five of six samples collected from its Goa facility in September 2025 met applicable standards, while an independent test found the bromate level in the disputed sample within the prescribed limit",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The company said five of six samples collected from its Goa facility in September 2025 met applicable standards, while an independent test found the bromate level in the disputed sample within the prescribed limit",
-      "analysis_hi": "संदर्भ: The company said five of six samples collected from its Goa facility in September 2025 met applicable standards, while an independent test found the bromate level in the disputed sample within the prescribed limit...\n\nप्रमुख बिंदु:\n• The company said five of six samples collected from its Goa facility in September 2025 met applicable standards, while an independent test found the bromate level in the disputed sample within the prescribed limit\n",
-      "analysis_en": "Reference: The company said five of six samples collected from its Goa facility in September 2025 met applicable standards, while an independent test found the bromate level in the disputed sample within the prescribed limit...\n\nKey Points:\n• The company said five of six samples collected from its Goa facility in September 2025 met applicable standards, while an independent test found the bromate level in the disputed sample within the prescribed limit\n",
-      "link": "https://www.thehindu.com/sci-tech/health/bisleri-says-its-water-safe-for-consumption-after-fssai-sanctions-prosecution-says-it-has-received-no-notice/article71733517.ece"
-    },
-    {
-      "id": "f504a58a99d2",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:31:40+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Complaint to National Tiger Conservation Authority seeks probe into T.N. Minister Vanni Arasu’s visit to Mudumalai Tiger Reserve",
-      "title_hi": "Complaint to National Tiger Conservation Authority seeks probe into T.N. Minister Vanni Arasu’s visit to Mudumalai Tiger Reserve",
-      "summary_en": "The complaint said that the Minister’s or his family members’ entry without valid authorisation warrants an immediate investigation into how such access was granted",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The complaint said that the Minister’s or his family members’ entry without valid authorisation warrants an immediate investigation into how such access was granted",
-      "analysis_hi": "संदर्भ: The complaint said that the Minister’s or his family members’ entry without valid authorisation warrants an immediate investigation into how such access was granted...\n\nप्रमुख बिंदु:\n• The complaint said that the Minister’s or his family members’ entry without valid authorisation warrants an immediate investigation into how such access was granted\n",
-      "analysis_en": "Reference: The complaint said that the Minister’s or his family members’ entry without valid authorisation warrants an immediate investigation into how such access was granted...\n\nKey Points:\n• The complaint said that the Minister’s or his family members’ entry without valid authorisation warrants an immediate investigation into how such access was granted\n",
-      "link": "https://www.thehindu.com/news/cities/Coimbatore/complaint-to-national-tiger-conservation-authority-seeks-probe-into-minister-vanni-arasus-mtr-visit/article71707137.ece"
-    },
-    {
-      "id": "9f4613bd12a6",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:31:01+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Digvijaya Singh marches for religion and relevance",
-      "title_hi": "Digvijaya Singh marches for religion and relevance",
-      "summary_en": "Congress veteran Digvijaya Singh is currently taking part in a nearly 1,000-kilometre march on foot from Ujjain in Madhya Pradesh to Ayodhya in Uttar Pradesh, against the alleged embezzlement of donations at the Ram Temple. The yatra comes at a time when 79-year-old Singh, Madhya Pradesh’s former Chief Minister, finds himself on the sidelines of the Congress’ politics in the State",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Congress veteran Digvijaya Singh is currently taking part in a nearly 1,000-kilometre march on foot from Ujjain in Madhya Pradesh to Ayodhya in Uttar Pradesh, against the alleged embezzlement of donations at the Ram Temple. The yatra comes at a time when 79-year-old Singh, Madhya Pradesh’s former Chief Minister, finds himself on the sidelines of the Congress’ politics in the State",
-      "analysis_hi": "संदर्भ: Congress veteran Digvijaya Singh is currently taking part in a nearly 1,000-kilometre march on foot from Ujjain in Madhya Pradesh to Ayodhya in Uttar Pradesh, against the alleged embezzlement of donations at the Ram Temple. The yatra comes at a time when 79-year-old Singh, Madhya Pradesh’s former Ch...\n\nप्रमुख बिंदु:\n• Congress veteran Digvijaya Singh is currently taking part in a nearly 1,000-kilometre march on foot from Ujjain in Madhya Pradesh to Ayodhya in Uttar Pradesh, against the alleged embezzlement of donations at the Ram Temple\n• The yatra comes at a time when 79-year-old Singh, Madhya Pradesh’s former Chief Minister, finds himself on the sidelines of the Congress’ politics in the State\n",
-      "analysis_en": "Reference: Congress veteran Digvijaya Singh is currently taking part in a nearly 1,000-kilometre march on foot from Ujjain in Madhya Pradesh to Ayodhya in Uttar Pradesh, against the alleged embezzlement of donations at the Ram Temple. The yatra comes at a time when 79-year-old Singh, Madhya Pradesh’s former Ch...\n\nKey Points:\n• Congress veteran Digvijaya Singh is currently taking part in a nearly 1,000-kilometre march on foot from Ujjain in Madhya Pradesh to Ayodhya in Uttar Pradesh, against the alleged embezzlement of donations at the Ram Temple\n• The yatra comes at a time when 79-year-old Singh, Madhya Pradesh’s former Chief Minister, finds himself on the sidelines of the Congress’ politics in the State\n",
-      "link": "https://www.thehindu.com/news/national/madhya-pradesh/digvijaya-singh-marches-for-religion-and-relevance/article71731202.ece"
-    },
-    {
-      "id": "74f398eddc3a",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:29:44+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Karnataka CM’s Japan visit: D.K. Shivakumar promises support for Toyota’s vehicle manufacturing expansion plans in State",
-      "title_hi": "Karnataka CM’s Japan visit: D.K. Shivakumar promises support for Toyota’s vehicle manufacturing expansion plans in State",
-      "summary_en": "Toyota looks at scaling its vehicle production capacity to one million in the near future; D.K. Shivakumar and M.B. Patil invite company leadership to Global Investors’ Meet in Karnataka in 2027",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Toyota looks at scaling its vehicle production capacity to one million in the near future; D.K. Shivakumar and M.B. Patil invite company leadership to Global Investors’ Meet in Karnataka in 2027",
-      "analysis_hi": "संदर्भ: Toyota looks at scaling its vehicle production capacity to one million in the near future; D.K. Shivakumar and M.B. Patil invite company leadership to Global Investors’ Meet in Karnataka in 2027...\n\nप्रमुख बिंदु:\n• Toyota looks at scaling its vehicle production capacity to one million in the near future; D.K\n• Patil invite company leadership to Global Investors’ Meet in Karnataka in 2027\n",
-      "analysis_en": "Reference: Toyota looks at scaling its vehicle production capacity to one million in the near future; D.K. Shivakumar and M.B. Patil invite company leadership to Global Investors’ Meet in Karnataka in 2027...\n\nKey Points:\n• Toyota looks at scaling its vehicle production capacity to one million in the near future; D.K\n• Patil invite company leadership to Global Investors’ Meet in Karnataka in 2027\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-cms-japan-visit-dk-shivakumar-promises-support-for-toyotas-vehicle-manufacturing-expansion-plans-in-state/article71733691.ece"
-    },
-    {
-      "id": "e244d6fe0706",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:28:26+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Skin specialists in Keralam issue alert against fairness creams that promise instant action",
-      "title_hi": "Skin specialists in Keralam issue alert against fairness creams that promise instant action",
-      "summary_en": "It is important to ensure that the beauty products being used do not have any harmful effects on the body, say functionaries of the Indian Association of Dermatologists, Venereologists, and Leprologists",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। It is important to ensure that the beauty products being used do not have any harmful effects on the body, say functionaries of the Indian Association of Dermatologists, Venereologists, and Leprologists",
-      "analysis_hi": "संदर्भ: It is important to ensure that the beauty products being used do not have any harmful effects on the body, say functionaries of the Indian Association of Dermatologists, Venereologists, and Leprologists...\n\nप्रमुख बिंदु:\n• It is important to ensure that the beauty products being used do not have any harmful effects on the body, say functionaries of the Indian Association of Dermatologists, Venereologists, and Leprologists\n",
-      "analysis_en": "Reference: It is important to ensure that the beauty products being used do not have any harmful effects on the body, say functionaries of the Indian Association of Dermatologists, Venereologists, and Leprologists...\n\nKey Points:\n• It is important to ensure that the beauty products being used do not have any harmful effects on the body, say functionaries of the Indian Association of Dermatologists, Venereologists, and Leprologists\n",
-      "link": "https://www.thehindu.com/news/national/kerala/skin-specialists-in-keralam-issue-alert-against-fairness-creams-that-promise-instant-action/article71733700.ece"
-    },
-    {
-      "id": "04a722f481e3",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:22:12+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Yamuna 60% clean, water safe to drink; entire river to be cleaned by 2030: Delhi Minister Sirsa",
-      "title_hi": "Yamuna 60% clean, water safe to drink; entire river to be cleaned by 2030: Delhi Minister Sirsa",
-      "summary_en": "“60% of Yamuna jii is totally clean… Clean means so clean that even you can drink that water,” Delhi Minister Sirsa said, urging people to visit the river and see for themselves",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। “60% of Yamuna jii is totally clean… Clean means so clean that even you can drink that water,” Delhi Minister Sirsa said, urging people to visit the river and see for themselves",
-      "analysis_hi": "संदर्भ: “60% of Yamuna jii is totally clean… Clean means so clean that even you can drink that water,” Delhi Minister Sirsa said, urging people to visit the river and see for themselves...\n\nप्रमुख बिंदु:\n• “60% of Yamuna jii is totally clean… Clean means so clean that even you can drink that water,” Delhi Minister Sirsa said, urging people to visit the river and see for themselves\n",
-      "analysis_en": "Reference: “60% of Yamuna jii is totally clean… Clean means so clean that even you can drink that water,” Delhi Minister Sirsa said, urging people to visit the river and see for themselves...\n\nKey Points:\n• “60% of Yamuna jii is totally clean… Clean means so clean that even you can drink that water,” Delhi Minister Sirsa said, urging people to visit the river and see for themselves\n",
-      "link": "https://www.thehindu.com/news/cities/Delhi/yamuna-60-clean-water-safe-to-drink-entire-river-to-be-cleaned-by-2030-delhi-minister-sirsa/article71733785.ece"
-    },
-    {
-      "id": "de05432c1d2c",
-      "date": "23 Nov 2026",
-      "iso_date": "2026-11-23T07:21:24+00:00",
-      "category": "security",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Security"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Linkages between development and spread of extremism",
-        "GS-3: Basics of cyber security",
-        "GS-3: Role of external state and non-state actors"
-      ],
-      "title_en": "DRDO scientist P.C. Jain receives Murli Manohar Joshi Award",
-      "title_hi": "DRDO scientist P.C. Jain receives Murli Manohar Joshi Award",
-      "summary_en": "An alumnus of IIT Roorkee and IIT Bombay, Prakash Chand Jain’s work resulted in substantial weight reductions in missile airframes",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। An alumnus of IIT Roorkee and IIT Bombay, Prakash Chand Jain’s work resulted in substantial weight reductions in missile airframes",
-      "analysis_hi": "संदर्भ: An alumnus of IIT Roorkee and IIT Bombay, Prakash Chand Jain’s work resulted in substantial weight reductions in missile airframes...\n\nप्रमुख बिंदु:\n• An alumnus of IIT Roorkee and IIT Bombay, Prakash Chand Jain’s work resulted in substantial weight reductions in missile airframes\n",
-      "analysis_en": "Reference: An alumnus of IIT Roorkee and IIT Bombay, Prakash Chand Jain’s work resulted in substantial weight reductions in missile airframes...\n\nKey Points:\n• An alumnus of IIT Roorkee and IIT Bombay, Prakash Chand Jain’s work resulted in substantial weight reductions in missile airframes\n",
-      "link": "https://www.thehindu.com/news/national/telangana/drdo-scientist-pc-jain-receives-murli-manohar-joshi-award/article71731302.ece"
-    },
-    {
-      "id": "c19ac65e353d",
-      "date": "17 Nov 2026",
-      "iso_date": "2026-11-17T05:14:30+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "What’s behind the record ₹89,856-crore FPI surge into Indian equities? | Explained",
-      "title_hi": "What’s behind the record ₹89,856-crore FPI surge into Indian equities? | Explained",
-      "summary_en": "The recent slowdown in AI stocks and concerns about their growth prospects have brought investors seeking a safer bet back to India",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The recent slowdown in AI stocks and concerns about their growth prospects have brought investors seeking a safer bet back to India",
-      "analysis_hi": "संदर्भ: The recent slowdown in AI stocks and concerns about their growth prospects have brought investors seeking a safer bet back to India...\n\nप्रमुख बिंदु:\n• The recent slowdown in AI stocks and concerns about their growth prospects have brought investors seeking a safer bet back to India\n",
-      "analysis_en": "Reference: The recent slowdown in AI stocks and concerns about their growth prospects have brought investors seeking a safer bet back to India...\n\nKey Points:\n• The recent slowdown in AI stocks and concerns about their growth prospects have brought investors seeking a safer bet back to India\n",
-      "link": "https://www.thehindu.com/business/Economy/whats-behind-the-record-89856-crore-fpi-surge-into-indian-equities-explained/article71710393.ece"
-    },
-    {
-      "id": "95199908e6bf",
-      "date": "17 Nov 2026",
-      "iso_date": "2026-11-17T04:59:13+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "A poverty line that falls short",
-      "title_hi": "A poverty line that falls short",
-      "summary_en": "Reliable poverty estimates are not just for academic purposes. India has made real progress, but without a credible benchmark, it is hard to say how much, or how much remains to be done",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Reliable poverty estimates are not just for academic purposes. India has made real progress, but without a credible benchmark, it is hard to say how much, or how much remains to be done",
-      "analysis_hi": "संदर्भ: Reliable poverty estimates are not just for academic purposes. India has made real progress, but without a credible benchmark, it is hard to say how much, or how much remains to be done...\n\nप्रमुख बिंदु:\n• Reliable poverty estimates are not just for academic purposes\n• India has made real progress, but without a credible benchmark, it is hard to say how much, or how much remains to be done\n",
-      "analysis_en": "Reference: Reliable poverty estimates are not just for academic purposes. India has made real progress, but without a credible benchmark, it is hard to say how much, or how much remains to be done...\n\nKey Points:\n• Reliable poverty estimates are not just for academic purposes\n• India has made real progress, but without a credible benchmark, it is hard to say how much, or how much remains to be done\n",
-      "link": "https://www.thehindu.com/opinion/op-ed/a-poverty-line-that-falls-short/article71707981.ece"
     }
   ]
 }
