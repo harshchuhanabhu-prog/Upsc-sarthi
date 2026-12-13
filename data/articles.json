@@ -1,153 +1,70 @@
 {
-  "last_updated": "2026-12-12T14:58:55.691827+00:00",
-  "last_updated_ist": "12 December 2026, 08:28 PM IST",
+  "last_updated": "2026-12-13T13:40:18.479212+00:00",
+  "last_updated_ist": "13 December 2026, 07:10 PM IST",
   "total_articles": 200,
   "articles": [
     {
-      "id": "1752853d80af",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:54:35+00:00",
-      "category": "environment",
+      "id": "9d899e762ce8",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:33:00+00:00",
+      "category": "polity",
       "source": "The Hindu",
       "importance": "Medium",
       "gs_papers": [
-        "GS-3",
-        "GS-1"
+        "GS-2"
       ],
       "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Vahana Seva offers visual treat to devotees at Tiruchanur",
-      "title_hi": "Vahana Seva offers visual treat to devotees at Tiruchanur",
-      "summary_en": "Vahana Seva offers visual treat to devotees at Tiruchanur",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Vahana Seva offers visual treat to devotees at Tiruchanur",
-      "analysis_hi": "संदर्भ: Vahana Seva offers visual treat to devotees at Tiruchanur...\n\nप्रमुख बिंदु:\n• Vahana Seva offers visual treat to devotees at Tiruchanur\n",
-      "analysis_en": "Reference: Vahana Seva offers visual treat to devotees at Tiruchanur...\n\nKey Points:\n• Vahana Seva offers visual treat to devotees at Tiruchanur\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/vahana-seva-offers-visual-treat-to-devotees-at-tiruchanur/article71808204.ece"
-    },
-    {
-      "id": "4ae6835943be",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:51:04+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "History-sheeter held for hurling petrol bomb in Vellore",
-      "title_hi": "History-sheeter held for hurling petrol bomb in Vellore",
-      "summary_en": "The initial inquiry revealed that previous enmity was the motive.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The initial inquiry revealed that previous enmity was the motive.",
-      "analysis_hi": "संदर्भ: The initial inquiry revealed that previous enmity was the motive....\n\nप्रमुख बिंदु:\n• The initial inquiry revealed that previous enmity was the motive.\n",
-      "analysis_en": "Reference: The initial inquiry revealed that previous enmity was the motive....\n\nKey Points:\n• The initial inquiry revealed that previous enmity was the motive.\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-held-for-hurling-petrol-bomb-in-vellore/article71807845.ece"
-    },
-    {
-      "id": "68ce54d348f1",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:49:49+00:00",
-      "category": "schemes",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2",
-        "GS-3"
-      ],
-      "subjects": [
-        "Schemes",
+        "Polity",
         "Governance"
       ],
       "prelims": true,
       "mains": true,
       "syllabus": [
-        "GS-2: Welfare schemes for vulnerable sections",
-        "GS-3: Government policies and interventions"
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
       ],
-      "title_en": "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
-      "title_hi": "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
-      "summary_en": "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Cheating case filed against officials in योजना to provide subsidy for milch cows and goats in U.T.",
-      "analysis_hi": "संदर्भ: Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T....\n\nप्रमुख बिंदु:\n• Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.\n",
-      "analysis_en": "Reference: Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T....\n\nKey Points:\n• Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/cheating-case-filed-against-officials-in-scheme-to-provide-subsidy-for-milch-cows-and-goats-in-ut/article71808309.ece"
+      "title_en": "Police, MVD yet to take action over reel stunt in CM’s convoy",
+      "title_hi": "Police, MVD yet to take action over reel stunt in CM’s convoy",
+      "summary_en": "Police, MVD yet to take action over reel stunt in CM’s convoy",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Police, MVD yet to take action over reel stunt in CM’s convoy",
+      "analysis_hi": "संदर्भ: Police, MVD yet to take action over reel stunt in CM’s convoy...\n\nप्रमुख बिंदु:\n• Police, MVD yet to take action over reel stunt in CM’s convoy\n",
+      "analysis_en": "Reference: Police, MVD yet to take action over reel stunt in CM’s convoy...\n\nKey Points:\n• Police, MVD yet to take action over reel stunt in CM’s convoy\n",
+      "link": "https://www.thehindu.com/news/national/kerala/police-mvd-yet-to-take-action-over-reel-stunt-in-cms-convoy/article71810703.ece"
     },
     {
-      "id": "ebe61cbc0cb9",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:45:03+00:00",
-      "category": "social",
+      "id": "b4de76b64cbc",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:32:44+00:00",
+      "category": "polity",
       "source": "The Hindu",
       "importance": "Medium",
       "gs_papers": [
-        "GS-1",
         "GS-2"
       ],
       "subjects": [
-        "Social Issues"
+        "Polity",
+        "Governance"
       ],
       "prelims": true,
       "mains": true,
       "syllabus": [
-        "GS-1: Population and associated issues",
-        "GS-2: Issues relating to development and management of Social Sector/Services"
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
       ],
-      "title_en": "Sanitation workers deserve attention and access to healthcare: Mayor",
-      "title_hi": "Sanitation workers deserve attention and access to healthcare: Mayor",
-      "summary_en": "Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office",
-      "analysis_hi": "संदर्भ: Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office...\n\nप्रमुख बिंदु:\n• Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office\n",
-      "analysis_en": "Reference: Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office...\n\nKey Points:\n• Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanitation-workers-deserve-attention-and-access-to-healthcare-mayor/article71807582.ece"
+      "title_en": "Rahul Gandhi calls DMK’s support for delimitation Bill ‘biggest betrayal’ of Tamils; Stalin hits back",
+      "title_hi": "Rahul Gandhi calls DMK’s support for delimitation Bill ‘biggest betrayal’ of Tamils; Stalin hits back",
+      "summary_en": "In an article for the Tamil daily Dina Thanthi, the Leader of the Opposition alleged an RSS-BJP plan to “steal the electoral system”, while the DMK chief called him a “scratched record”",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In an article for the Tamil daily Dina Thanthi, the Leader of the Opposition alleged an RSS-BJP plan to “steal the electoral system”, while the DMK chief called him a “scratched record”",
+      "analysis_hi": "संदर्भ: In an article for the Tamil daily Dina Thanthi, the Leader of the Opposition alleged an RSS-BJP plan to “steal the electoral system”, while the DMK chief called him a “scratched record”...\n\nप्रमुख बिंदु:\n• In an article for the Tamil daily Dina Thanthi, the Leader of the Opposition alleged an RSS-BJP plan to “steal the electoral system”, while the DMK chief called him a “scratched record”\n",
+      "analysis_en": "Reference: In an article for the Tamil daily Dina Thanthi, the Leader of the Opposition alleged an RSS-BJP plan to “steal the electoral system”, while the DMK chief called him a “scratched record”...\n\nKey Points:\n• In an article for the Tamil daily Dina Thanthi, the Leader of the Opposition alleged an RSS-BJP plan to “steal the electoral system”, while the DMK chief called him a “scratched record”\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/rahul-gandhi-calls-dmks-support-for-delimitation-bill-biggest-betrayal-of-tamils-stalin-hits-back/article71810584.ece"
     },
     {
-      "id": "79a6fc24cf80",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:44:47+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Mountaineer feted on International Mountain Day in Mysuru",
-      "title_hi": "Mountaineer feted on International Mountain Day in Mysuru",
-      "summary_en": "Mountaineer feted on International Mountain Day in Mysuru",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Mountaineer feted on International Mountain Day in Mysuru",
-      "analysis_hi": "संदर्भ: Mountaineer feted on International Mountain Day in Mysuru...\n\nप्रमुख बिंदु:\n• Mountaineer feted on International Mountain Day in Mysuru\n",
-      "analysis_en": "Reference: Mountaineer feted on International Mountain Day in Mysuru...\n\nKey Points:\n• Mountaineer feted on International Mountain Day in Mysuru\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/mountaineer-feted-on-international-mountain-day-in-mysuru/article71807721.ece"
-    },
-    {
-      "id": "1f2f7408a90e",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:44:18+00:00",
+      "id": "62caee97f46d",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:32:44+00:00",
       "category": "environment",
       "source": "The Hindu",
       "importance": "Medium",
@@ -164,18 +81,18 @@
         "GS-3: Conservation, environmental pollution and degradation",
         "GS-3: Environmental impact assessment"
       ],
-      "title_en": "State to take over MG Road widening project in Thrissur",
-      "title_hi": "State to take over MG Road widening project in Thrissur",
-      "summary_en": "Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Four-lane विकास from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA",
-      "analysis_hi": "संदर्भ: Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA...\n\nप्रमुख बिंदु:\n• Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA\n",
-      "analysis_en": "Reference: Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA...\n\nKey Points:\n• Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA\n",
-      "link": "https://www.thehindu.com/news/national/kerala/state-to-take-over-mg-road-widening-project-in-thrissur/article71808179.ece"
+      "title_en": "Lives and sacrifices of leaders who fought for Karnataka unification must reach next generation: Basavalinga Pattaddevaru",
+      "title_hi": "Lives and sacrifices of leaders who fought for Karnataka unification must reach next generation: Basavalinga Pattaddevaru",
+      "summary_en": "Five biographical books on Karnataka unification activists have been released on the occasion",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Five biographical books on Karnataka unification activists have been released on the occasion",
+      "analysis_hi": "संदर्भ: Five biographical books on Karnataka unification activists have been released on the occasion...\n\nप्रमुख बिंदु:\n• Five biographical books on Karnataka unification activists have been released on the occasion\n",
+      "analysis_en": "Reference: Five biographical books on Karnataka unification activists have been released on the occasion...\n\nKey Points:\n• Five biographical books on Karnataka unification activists have been released on the occasion\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/lives-and-sacrifices-of-leaders-who-fought-for-karnataka-unification-must-reach-next-generation-basavalinga-pattaddevaru/article71810701.ece"
     },
     {
-      "id": "d6e7d6d9a28a",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:43:48+00:00",
+      "id": "5422e7462f3a",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:32:03+00:00",
       "category": "scitech",
       "source": "The Hindu",
       "importance": "Medium",
@@ -192,18 +109,190 @@
         "GS-3: Science and Technology- developments and their applications",
         "GS-3: Achievements of Indians in science & technology"
       ],
-      "title_en": "Activist Daya Bai hospitalised in Aluva",
-      "title_hi": "Activist Daya Bai hospitalised in Aluva",
-      "summary_en": "Activist Daya Bai hospitalised in Aluva",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Activist Daya Bai hospitalised in Aluva",
-      "analysis_hi": "संदर्भ: Activist Daya Bai hospitalised in Aluva...\n\nप्रमुख बिंदु:\n• Activist Daya Bai hospitalised in Aluva\n",
-      "analysis_en": "Reference: Activist Daya Bai hospitalised in Aluva...\n\nKey Points:\n• Activist Daya Bai hospitalised in Aluva\n",
-      "link": "https://www.thehindu.com/news/national/kerala/activist-daya-bai-hospitalised-in-aluva/article71807933.ece"
+      "title_en": "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth ₹15 lakh recovered",
+      "title_hi": "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth ₹15 lakh recovered",
+      "summary_en": "The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru",
+      "analysis_hi": "संदर्भ: The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru...\n\nप्रमुख बिंदु:\n• The case was registered following a complaint by D\n• Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru\n",
+      "analysis_en": "Reference: The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru...\n\nKey Points:\n• The case was registered following a complaint by D\n• Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/three-members-of-inter-state-gang-arrested-for-car-break-ins-in-tumakuru-gold-ornaments-worth-15-lakh-recovered/article71810395.ece"
     },
     {
-      "id": "12673b335b4d",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:43:11+00:00",
+      "id": "2d89f24b2a4b",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:30:00+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "High",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Supreme Court to hear church group’s plea against Madras HC judgment that ‘borders on hate speech’",
+      "title_hi": "Supreme Court to hear church group’s plea against Madras HC judgment that ‘borders on hate speech’",
+      "summary_en": "Constitutional functionaries are expected to maintain sobriety… Personal prejudice has no place in the judicial process, the petition said",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Constitutional functionaries are expected to maintain sobriety… Personal prejudice has no place in the judicial process, the petition said",
+      "analysis_hi": "संदर्भ: Constitutional functionaries are expected to maintain sobriety… Personal prejudice has no place in the judicial process, the petition said...\n\nप्रमुख बिंदु:\n• Constitutional functionaries are expected to maintain sobriety… Personal prejudice has no place in the judicial process, the petition said\n",
+      "analysis_en": "Reference: Constitutional functionaries are expected to maintain sobriety… Personal prejudice has no place in the judicial process, the petition said...\n\nKey Points:\n• Constitutional functionaries are expected to maintain sobriety… Personal prejudice has no place in the judicial process, the petition said\n",
+      "link": "https://www.thehindu.com/news/national/sc-to-hear-church-groups-plea-against-madras-hc-judgment-that-borders-on-hate-speech/article71810612.ece"
+    },
+    {
+      "id": "c74500c85480",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:27:41+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Pawan Kalyan calls for intensified vigil after 75-year-old farmer killed in elephant attack in Kuppam",
+      "title_hi": "Pawan Kalyan calls for intensified vigil after 75-year-old farmer killed in elephant attack in Kuppam",
+      "summary_en": "Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family",
+      "analysis_hi": "संदर्भ: Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family...\n\nप्रमुख बिंदु:\n• Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family\n",
+      "analysis_en": "Reference: Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family...\n\nKey Points:\n• Forest officials asked to step up surveillance in forest-fringe villages and alert residents to elephant movement; CM assures assistance to bereaved family\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/pawan-kalyan-calls-for-intensified-vigil-after-75-year-old-farmer-killed-in-elephant-attack-in-kuppam/article71810456.ece"
+    },
+    {
+      "id": "2c89cc78a901",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:27:37+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "BJP delegation to meet Karnataka Governor Sudha Yadav on December 14",
+      "title_hi": "BJP delegation to meet Karnataka Governor Sudha Yadav on December 14",
+      "summary_en": "N. Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, that the Bill that mandates organisations to seek permission to conduct activities in public places and another that mandates registration are ostensibly aimed at the RSS, though the government has ‘cleverly avoided’ mentioning the name of the Sangh.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। N. Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, that the विधेयक that mandates organisations to seek permission to conduct activities in public places and another that mandates registration are ostensibly aimed at the RSS, though the सरकार has ‘cleverly avoided’ mentioning the name of the Sangh.",
+      "analysis_hi": "संदर्भ: N. Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, that the Bill that mandates organisations to seek permission to conduct activities in public places and another that mandates registration are ostensibly aimed at the RSS, though the government has ‘cleverly avoided’ mentioning ...\n\nप्रमुख बिंदु:\n• Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, that the Bill that mandates organisations to seek permission to conduct activities in public places and another that mandates registration are ostensibly aimed at the RSS, though the government has ‘cleverly avoided’ mentioning the name of the Sangh.\n",
+      "analysis_en": "Reference: N. Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, that the Bill that mandates organisations to seek permission to conduct activities in public places and another that mandates registration are ostensibly aimed at the RSS, though the government has ‘cleverly avoided’ mentioning ...\n\nKey Points:\n• Ravi Kumar, Chief Whip of the Opposition in the Legislative Council, that the Bill that mandates organisations to seek permission to conduct activities in public places and another that mandates registration are ostensibly aimed at the RSS, though the government has ‘cleverly avoided’ mentioning the name of the Sangh.\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/bjp-delegation-to-meet-karnataka-governor-sudha-yadav-on-december-14/article71810614.ece"
+    },
+    {
+      "id": "af5951423b25",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:23:58+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "The escape of Vandalur tiger GFD-22 on the outskirts of Chennai",
+      "title_hi": "The escape of Vandalur tiger GFD-22 on the outskirts of Chennai",
+      "summary_en": "A tiger in conflict with humans was brought from The Nilgiris to the rescue and rehabilitation centre at Vandalur on the Chennai suburbs in September 2026. On December 5, it escaped owing to a human error. For eight days, the areas abutting the centre remained tense after it jumped over the compound wall and walked on a State Highway. This report explains why it was so difficult to capture an aggressive tiger, living in a small patch of forest in a metropolis, and what next",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A tiger in conflict with humans was brought from The Nilgiris to the rescue and rehabilitation centre at Vandalur on the Chennai suburbs in September 2026. On December 5, it escaped owing to a human error. For eight days, the areas abutting the centre remained tense after it jumped over the compound wall and walked on a State Highway. This report explains why it was so difficult to capture an aggressive tiger, living in a small patch of forest in a metropolis, and what next",
+      "analysis_hi": "संदर्भ: A tiger in conflict with humans was brought from The Nilgiris to the rescue and rehabilitation centre at Vandalur on the Chennai suburbs in September 2026. On December 5, it escaped owing to a human error. For eight days, the areas abutting the centre remained tense after it jumped over the compound...\n\nप्रमुख बिंदु:\n• A tiger in conflict with humans was brought from The Nilgiris to the rescue and rehabilitation centre at Vandalur on the Chennai suburbs in September 2026\n• On December 5, it escaped owing to a human error\n• For eight days, the areas abutting the centre remained tense after it jumped over the compound wall and walked on a State Highway\n• This report explains why it was so difficult to capture an aggressive tiger, living in a small patch of forest in a metropolis, and what next\n",
+      "analysis_en": "Reference: A tiger in conflict with humans was brought from The Nilgiris to the rescue and rehabilitation centre at Vandalur on the Chennai suburbs in September 2026. On December 5, it escaped owing to a human error. For eight days, the areas abutting the centre remained tense after it jumped over the compound...\n\nKey Points:\n• A tiger in conflict with humans was brought from The Nilgiris to the rescue and rehabilitation centre at Vandalur on the Chennai suburbs in September 2026\n• On December 5, it escaped owing to a human error\n• For eight days, the areas abutting the centre remained tense after it jumped over the compound wall and walked on a State Highway\n• This report explains why it was so difficult to capture an aggressive tiger, living in a small patch of forest in a metropolis, and what next\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/the-escape-of-vandalur-tiger-gfd-22-and-the-search-recapture-operations-in-the-outskirts-of-chennai/article71808807.ece"
+    },
+    {
+      "id": "f357b7287bc9",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:22:25+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Rigorous academic intervention vital to counter fabricated history: Keralam Minister P.C. Vishnunadh",
+      "title_hi": "Rigorous academic intervention vital to counter fabricated history: Keralam Minister P.C. Vishnunadh",
+      "summary_en": "He warns that modern technology can be exploited to propagate fabricated historical narratives",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। He warns that modern प्रौद्योगिकी can be exploited to propagate fabricated historical narratives",
+      "analysis_hi": "संदर्भ: He warns that modern technology can be exploited to propagate fabricated historical narratives...\n\nप्रमुख बिंदु:\n• He warns that modern technology can be exploited to propagate fabricated historical narratives\n",
+      "analysis_en": "Reference: He warns that modern technology can be exploited to propagate fabricated historical narratives...\n\nKey Points:\n• He warns that modern technology can be exploited to propagate fabricated historical narratives\n",
+      "link": "https://www.thehindu.com/news/national/kerala/rigorous-academic-intervention-vital-to-counter-fabricated-history-keralam-minister-pc-vishnunadh/article71810855.ece"
+    },
+    {
+      "id": "34c73612b662",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:20:43+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Congress-SP alliance remains strong, to contest all 403 seats in Uttar Pradesh together: Imran Pratapgarhi",
+      "title_hi": "Congress-SP alliance remains strong, to contest all 403 seats in Uttar Pradesh together: Imran Pratapgarhi",
+      "summary_en": "He also said that the Samajwadi Party (AP) has not declared candidates for the upcoming elections, but only named “praharis” to strengthen the party organisation.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। He also said that the Samajwadi Party (AP) has not declared candidates for the upcoming elections, but only named “praharis” to strengthen the party organisation.",
+      "analysis_hi": "संदर्भ: He also said that the Samajwadi Party (AP) has not declared candidates for the upcoming elections, but only named “praharis” to strengthen the party organisation....\n\nप्रमुख बिंदु:\n• He also said that the Samajwadi Party (AP) has not declared candidates for the upcoming elections, but only named “praharis” to strengthen the party organisation.\n",
+      "analysis_en": "Reference: He also said that the Samajwadi Party (AP) has not declared candidates for the upcoming elections, but only named “praharis” to strengthen the party organisation....\n\nKey Points:\n• He also said that the Samajwadi Party (AP) has not declared candidates for the upcoming elections, but only named “praharis” to strengthen the party organisation.\n",
+      "link": "https://www.thehindu.com/elections/uttar-pradesh-assembly/congress-sp-alliance-remains-strong-to-contest-all-403-seats-in-uttar-pradesh-together-imran-pratapgarhi/article71810516.ece"
+    },
+    {
+      "id": "0632b99cfe42",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:18:46+00:00",
       "category": "economy",
       "source": "The Hindu",
       "importance": "Medium",
@@ -220,18 +309,18 @@
         "GS-3: Inclusive growth and issues arising from it",
         "GS-3: Government budgeting"
       ],
-      "title_en": "Vijayawada gears up for 37th edition of book festival from January 1",
-      "title_hi": "Vijayawada gears up for 37th edition of book festival from January 1",
-      "summary_en": "Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public",
-      "analysis_hi": "संदर्भ: Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public...\n\nप्रमुख बिंदु:\n• Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public\n",
-      "analysis_en": "Reference: Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public...\n\nKey Points:\n• Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/vijayawada-gears-up-for-37th-edition-of-book-festival-from-january-1/article71808053.ece"
+      "title_en": "Shabbir urges minorities to utilise government schemes for self-employment",
+      "title_hi": "Shabbir urges minorities to utilise government schemes for self-employment",
+      "summary_en": "Shabbir said the teachings of Jesus Christ continued to inspire millions through their message of universal love, forgiveness, compassion, and service to the marginalised",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Shabbir said the teachings of Jesus Christ continued to inspire millions through their message of universal love, forgiveness, compassion, and service to the marginalised",
+      "analysis_hi": "संदर्भ: Shabbir said the teachings of Jesus Christ continued to inspire millions through their message of universal love, forgiveness, compassion, and service to the marginalised...\n\nप्रमुख बिंदु:\n• Shabbir said the teachings of Jesus Christ continued to inspire millions through their message of universal love, forgiveness, compassion, and service to the marginalised\n",
+      "analysis_en": "Reference: Shabbir said the teachings of Jesus Christ continued to inspire millions through their message of universal love, forgiveness, compassion, and service to the marginalised...\n\nKey Points:\n• Shabbir said the teachings of Jesus Christ continued to inspire millions through their message of universal love, forgiveness, compassion, and service to the marginalised\n",
+      "link": "https://www.thehindu.com/news/national/telangana/shabbir-urges-minorities-to-utilise-government-schemes-for-self-employment/article71810273.ece"
     },
     {
-      "id": "91e083b965c1",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:43:03+00:00",
+      "id": "904c440902c0",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:18:13+00:00",
       "category": "environment",
       "source": "The Hindu",
       "importance": "Medium",
@@ -248,18 +337,18 @@
         "GS-3: Conservation, environmental pollution and degradation",
         "GS-3: Environmental impact assessment"
       ],
-      "title_en": "India and Canada share dream and way forward: Modi in Toronto",
-      "title_hi": "India and Canada share dream and way forward: Modi in Toronto",
-      "summary_en": "Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”",
-      "analysis_hi": "संदर्भ: Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”...\n\nप्रमुख बिंदु:\n• Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr\n• Modi lauds his counterpart: “When PM Carney speaks, the world listens”\n",
-      "analysis_en": "Reference: Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”...\n\nKey Points:\n• Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr\n• Modi lauds his counterpart: “When PM Carney speaks, the world listens”\n",
-      "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece"
+      "title_en": "Five killed as car on wrong side of highway collides with RTC bus near Anakapalli in A.P.",
+      "title_hi": "Five killed as car on wrong side of highway collides with RTC bus near Anakapalli in A.P.",
+      "summary_en": "The bus, belonging to the Srikakulam depot, was carrying Ayyappa devotees from Karlam village in Vizianagaram district to Sabarimala",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The bus, belonging to the Srikakulam depot, was carrying Ayyappa devotees from Karlam village in Vizianagaram district to Sabarimala",
+      "analysis_hi": "संदर्भ: The bus, belonging to the Srikakulam depot, was carrying Ayyappa devotees from Karlam village in Vizianagaram district to Sabarimala...\n\nप्रमुख बिंदु:\n• The bus, belonging to the Srikakulam depot, was carrying Ayyappa devotees from Karlam village in Vizianagaram district to Sabarimala\n",
+      "analysis_en": "Reference: The bus, belonging to the Srikakulam depot, was carrying Ayyappa devotees from Karlam village in Vizianagaram district to Sabarimala...\n\nKey Points:\n• The bus, belonging to the Srikakulam depot, was carrying Ayyappa devotees from Karlam village in Vizianagaram district to Sabarimala\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/five-killed-as-car-on-wrong-side-of-highway-collides-with-rtc-bus-near-anakapalli-in-ap/article71809954.ece"
     },
     {
-      "id": "750564784780",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:39:36+00:00",
+      "id": "c7f150d4552d",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:17:53+00:00",
       "category": "scitech",
       "source": "The Hindu",
       "importance": "Medium",
@@ -276,46 +365,45 @@
         "GS-3: Science and Technology- developments and their applications",
         "GS-3: Achievements of Indians in science & technology"
       ],
-      "title_en": "A decade since Juvenile Justice Act, civil society report flags gaps in its implementation",
-      "title_hi": "A decade since Juvenile Justice Act, civil society report flags gaps in its implementation",
-      "summary_en": "The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation",
-      "analysis_hi": "संदर्भ: The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation...\n\nप्रमुख बिंदु:\n• The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation\n",
-      "analysis_en": "Reference: The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation...\n\nKey Points:\n• The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation\n",
-      "link": "https://www.thehindu.com/news/national/a-decade-since-juvenile-justice-act-civil-society-report-flags-gaps-in-its-implementation/article71807872.ece"
+      "title_en": "Student organisations flay government over education policies, seek more DSC posts",
+      "title_hi": "Student organisations flay government over education policies, seek more DSC posts",
+      "summary_en": "AISF leaders, allege that the government was pursuing policies aimed at privatising the education sector and denying higher education opportunities to poor and middle-class students",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। AISF leaders, allege that the सरकार was pursuing policies aimed at privatising the शिक्षा sector and denying higher शिक्षा opportunities to poor and middle-class students",
+      "analysis_hi": "संदर्भ: AISF leaders, allege that the government was pursuing policies aimed at privatising the education sector and denying higher education opportunities to poor and middle-class students...\n\nप्रमुख बिंदु:\n• AISF leaders, allege that the government was pursuing policies aimed at privatising the education sector and denying higher education opportunities to poor and middle-class students\n",
+      "analysis_en": "Reference: AISF leaders, allege that the government was pursuing policies aimed at privatising the education sector and denying higher education opportunities to poor and middle-class students...\n\nKey Points:\n• AISF leaders, allege that the government was pursuing policies aimed at privatising the education sector and denying higher education opportunities to poor and middle-class students\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/student-organisations-flay-government-over-education-policies-seek-more-dsc-posts/article71810369.ece"
     },
     {
-      "id": "2d2f15266b25",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:37:29+00:00",
-      "category": "scitech",
+      "id": "aa6d036f8fe5",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:16:27+00:00",
+      "category": "ir",
       "source": "The Hindu",
       "importance": "Medium",
       "gs_papers": [
-        "GS-3",
-        "GS-1"
+        "GS-2"
       ],
       "subjects": [
-        "Science & Tech"
+        "International Relations"
       ],
       "prelims": true,
       "mains": true,
       "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
+        "GS-2: India and its neighborhood- relations",
+        "GS-2: Important International institutions, agencies and fora"
       ],
-      "title_en": "IMA questions AYUSH Ministry’s authority to chair joint meeting of medical regulators",
-      "title_hi": "IMA questions AYUSH Ministry’s authority to chair joint meeting of medical regulators",
-      "summary_en": "A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies",
-      "analysis_hi": "संदर्भ: A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies...\n\nप्रमुख बिंदु:\n• A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH\n• IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies\n",
-      "analysis_en": "Reference: A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies...\n\nKey Points:\n• A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH\n• IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies\n",
-      "link": "https://www.thehindu.com/news/national/ima-questions-ayush-ministrys-authority-to-chair-joint-meeting-of-medical-regulators/article71808088.ece"
+      "title_en": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+      "title_hi": "PM Modi four-nation tour LIVE: PM to meet Trump, attend G20 leaders’ meeting in U.S.",
+      "summary_en": "Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney",
+      "analysis_hi": "संदर्भ: Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney...\n\nप्रमुख बिंदु:\n• Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney\n",
+      "analysis_en": "Reference: Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney...\n\nKey Points:\n• Narendra Modi said India and Canada will work together to counter terrorism, extremism and radicalisation, after holding talks with Canadian PM Mark Carney\n",
+      "link": "https://www.thehindu.com/news/national/pm-narendra-modi-four-nation-tour-canada-mark-carney-usa-g20-meet-trump-bilateral-talks-live-updates-december-13-2026/article71809879.ece"
     },
     {
-      "id": "efd249d012ea",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:37:13+00:00",
+      "id": "68c4dbb47a91",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:12:23+00:00",
       "category": "polity",
       "source": "The Hindu",
       "importance": "Medium",
@@ -333,18 +421,129 @@
         "GS-2: Parliament and State legislatures",
         "GS-2: Separation of powers between various organs"
       ],
-      "title_en": "Mamata cries foul as police install CCTVs outside her house",
-      "title_hi": "Mamata cries foul as police install CCTVs outside her house",
-      "summary_en": "Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance",
-      "analysis_hi": "संदर्भ: Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance...\n\nप्रमुख बिंदु:\n• Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance\n",
-      "analysis_en": "Reference: Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance...\n\nKey Points:\n• Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance\n",
-      "link": "https://www.thehindu.com/news/national/west-bengal/mamatasayssuvenduadhikari-conspiracy-behind-party-internal-clash-at-her-residence/article71807434.ece"
+      "title_en": "Three students held for ragging, assaulting junior engineering student in Bengaluru",
+      "title_hi": "Three students held for ragging, assaulting junior engineering student in Bengaluru",
+      "summary_en": "Three students held for ragging, assaulting junior engineering student in Bengaluru",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Three students held for ragging, assaulting junior engineering student in Bengaluru",
+      "analysis_hi": "संदर्भ: Three students held for ragging, assaulting junior engineering student in Bengaluru...\n\nप्रमुख बिंदु:\n• Three students held for ragging, assaulting junior engineering student in Bengaluru\n",
+      "analysis_en": "Reference: Three students held for ragging, assaulting junior engineering student in Bengaluru...\n\nKey Points:\n• Three students held for ragging, assaulting junior engineering student in Bengaluru\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/three-students-held-for-ragging-assaulting-junior-engineering-student-in-bengaluru/article71810389.ece"
     },
     {
-      "id": "78af63b0f498",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:34:33+00:00",
+      "id": "e73e01024378",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:08:11+00:00",
+      "category": "ir",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "International Relations"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: India and its neighborhood- relations",
+        "GS-2: Important International institutions, agencies and fora"
+      ],
+      "title_en": "India, Canada announce task force on transnational crime, annual summit meeting",
+      "title_hi": "India, Canada announce task force on transnational crime, annual summit meeting",
+      "summary_en": "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+      "analysis_hi": "संदर्भ: India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country...\n\nप्रमुख बिंदु:\n• India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country\n",
+      "analysis_en": "Reference: India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country...\n\nKey Points:\n• India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country\n",
+      "link": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece"
+    },
+    {
+      "id": "b69d8e570808",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:07:13+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Government extends prohibition on Thrissur PNG facility for lapses in odorant system, IOAGPL begins safety awareness campaign",
+      "title_hi": "Government extends prohibition on Thrissur PNG facility for lapses in odorant system, IOAGPL begins safety awareness campaign",
+      "summary_en": "The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station",
+      "analysis_hi": "संदर्भ: The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station...\n\nप्रमुख बिंदु:\n• The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station\n",
+      "analysis_en": "Reference: The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station...\n\nKey Points:\n• The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station\n",
+      "link": "https://www.thehindu.com/news/national/kerala/government-extends-prohibition-on-thrissur-png-facility-for-lapses-in-odorant-system-ioagpl-begins-safety-awareness-campaign/article71810384.ece"
+    },
+    {
+      "id": "afde7113e032",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:06:53+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Two held for blackmailing astrologer over Income Tax complaint in Bengaluru",
+      "title_hi": "Two held for blackmailing astrologer over Income Tax complaint in Bengaluru",
+      "summary_en": "The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said",
+      "analysis_hi": "संदर्भ: The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said...\n\nप्रमुख बिंदु:\n• The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said\n",
+      "analysis_en": "Reference: The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said...\n\nKey Points:\n• The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/two-held-for-blackmailing-astrologer-over-income-tax-complaint-in-bengaluru/article71810420.ece"
+    },
+    {
+      "id": "3fc2ce5639b8",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:03:12+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "title_hi": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "summary_en": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+      "analysis_hi": "संदर्भ: Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife...\n\nप्रमुख बिंदु:\n• Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife\n",
+      "analysis_en": "Reference: Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife...\n\nKey Points:\n• Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife\n",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece"
+    },
+    {
+      "id": "00eb895e21ef",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T05:16:50+00:00",
       "category": "polity",
       "source": "The Hindu",
       "importance": "Medium",
@@ -362,18 +561,18 @@
         "GS-2: Parliament and State legislatures",
         "GS-2: Separation of powers between various organs"
       ],
-      "title_en": "Leopard found dead in Chamarajanagar district",
-      "title_hi": "Leopard found dead in Chamarajanagar district",
-      "summary_en": "Leopard found dead in Chamarajanagar district",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Leopard found dead in Chamarajanagar district",
-      "analysis_hi": "संदर्भ: Leopard found dead in Chamarajanagar district...\n\nप्रमुख बिंदु:\n• Leopard found dead in Chamarajanagar district\n",
-      "analysis_en": "Reference: Leopard found dead in Chamarajanagar district...\n\nKey Points:\n• Leopard found dead in Chamarajanagar district\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/leopard-found-dead-in-chamarajanagar-district/article71807125.ece"
+      "title_en": "Russian crude imports plunge 41% in value; Jamnagar's fuel exports to Europe hit post-ban high",
+      "title_hi": "Russian crude imports plunge 41% in value; Jamnagar's fuel exports to Europe hit post-ban high",
+      "summary_en": "The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports",
+      "analysis_hi": "संदर्भ: The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports...\n\nप्रमुख बिंदु:\n• The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports\n",
+      "analysis_en": "Reference: The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports...\n\nKey Points:\n• The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports\n",
+      "link": "https://www.thehindu.com/business/Economy/russian-crude-imports-plunge-41-in-value-jamnagars-fuel-exports-to-europe-hit-post-ban-high/article71810038.ece"
     },
     {
-      "id": "8133a9fbcec0",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:33:39+00:00",
+      "id": "4c458f1c1be3",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T02:36:33+00:00",
       "category": "scitech",
       "source": "The Hindu",
       "importance": "Medium",
@@ -390,41 +589,13 @@
         "GS-3: Science and Technology- developments and their applications",
         "GS-3: Achievements of Indians in science & technology"
       ],
-      "title_en": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
-      "title_hi": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
-      "summary_en": "Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability",
-      "analysis_hi": "संदर्भ: Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability...\n\nप्रमुख बिंदु:\n• Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P\n• Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability\n",
-      "analysis_en": "Reference: Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability...\n\nKey Points:\n• Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P\n• Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aiming-to-generate-20-lakh-job-opportunities-across-ap-says-minister/article71807687.ece"
-    },
-    {
-      "id": "4cd8c16baade",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:31:47+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Krishnankutty accuses UDF govt. of failing to protect State’s river water rights",
-      "title_hi": "Krishnankutty accuses UDF govt. of failing to protect State’s river water rights",
-      "summary_en": "Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share",
-      "analysis_hi": "संदर्भ: Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share...\n\nप्रमुख बिंदु:\n• Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share\n",
-      "analysis_en": "Reference: Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share...\n\nKey Points:\n• Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share\n",
-      "link": "https://www.thehindu.com/news/national/kerala/krishnankutty-accuses-udf-govt-of-failing-to-protect-states-river-water-rights/article71808091.ece"
+      "title_en": "Hospitalisation cover expands, but routine healthcare remains unaffordable for many",
+      "title_hi": "Hospitalisation cover expands, but routine healthcare remains unaffordable for many",
+      "summary_en": "The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment",
+      "analysis_hi": "संदर्भ: The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment...\n\nप्रमुख बिंदु:\n• The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment\n",
+      "analysis_en": "Reference: The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment...\n\nKey Points:\n• The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment\n",
+      "link": "https://www.thehindu.com/news/national/hospitalisation-cover-expands-but-routine-healthcare-remains-unaffordable-for-many/article71807804.ece"
     },
     {
       "id": "1938969869f7",
@@ -929,6 +1100,429 @@
       "analysis_hi": "संदर्भ: The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year....\n\nप्रमुख बिंदु:\n• The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.\n",
       "analysis_en": "Reference: The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year....\n\nKey Points:\n• The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.\n",
       "link": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece"
+    },
+    {
+      "id": "1752853d80af",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:54:35+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Vahana Seva offers visual treat to devotees at Tiruchanur",
+      "title_hi": "Vahana Seva offers visual treat to devotees at Tiruchanur",
+      "summary_en": "Vahana Seva offers visual treat to devotees at Tiruchanur",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Vahana Seva offers visual treat to devotees at Tiruchanur",
+      "analysis_hi": "संदर्भ: Vahana Seva offers visual treat to devotees at Tiruchanur...\n\nप्रमुख बिंदु:\n• Vahana Seva offers visual treat to devotees at Tiruchanur\n",
+      "analysis_en": "Reference: Vahana Seva offers visual treat to devotees at Tiruchanur...\n\nKey Points:\n• Vahana Seva offers visual treat to devotees at Tiruchanur\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/vahana-seva-offers-visual-treat-to-devotees-at-tiruchanur/article71808204.ece"
+    },
+    {
+      "id": "4ae6835943be",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:51:04+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "History-sheeter held for hurling petrol bomb in Vellore",
+      "title_hi": "History-sheeter held for hurling petrol bomb in Vellore",
+      "summary_en": "The initial inquiry revealed that previous enmity was the motive.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The initial inquiry revealed that previous enmity was the motive.",
+      "analysis_hi": "संदर्भ: The initial inquiry revealed that previous enmity was the motive....\n\nप्रमुख बिंदु:\n• The initial inquiry revealed that previous enmity was the motive.\n",
+      "analysis_en": "Reference: The initial inquiry revealed that previous enmity was the motive....\n\nKey Points:\n• The initial inquiry revealed that previous enmity was the motive.\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/history-sheeter-held-for-hurling-petrol-bomb-in-vellore/article71807845.ece"
+    },
+    {
+      "id": "68ce54d348f1",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:49:49+00:00",
+      "category": "schemes",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2",
+        "GS-3"
+      ],
+      "subjects": [
+        "Schemes",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Welfare schemes for vulnerable sections",
+        "GS-3: Government policies and interventions"
+      ],
+      "title_en": "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
+      "title_hi": "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
+      "summary_en": "Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Cheating case filed against officials in योजना to provide subsidy for milch cows and goats in U.T.",
+      "analysis_hi": "संदर्भ: Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T....\n\nप्रमुख बिंदु:\n• Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.\n",
+      "analysis_en": "Reference: Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T....\n\nKey Points:\n• Cheating case filed against officials in scheme to provide subsidy for milch cows and goats in U.T.\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/cheating-case-filed-against-officials-in-scheme-to-provide-subsidy-for-milch-cows-and-goats-in-ut/article71808309.ece"
+    },
+    {
+      "id": "ebe61cbc0cb9",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:45:03+00:00",
+      "category": "social",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-1",
+        "GS-2"
+      ],
+      "subjects": [
+        "Social Issues"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-1: Population and associated issues",
+        "GS-2: Issues relating to development and management of Social Sector/Services"
+      ],
+      "title_en": "Sanitation workers deserve attention and access to healthcare: Mayor",
+      "title_hi": "Sanitation workers deserve attention and access to healthcare: Mayor",
+      "summary_en": "Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office",
+      "analysis_hi": "संदर्भ: Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office...\n\nप्रमुख बिंदु:\n• Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office\n",
+      "analysis_en": "Reference: Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office...\n\nKey Points:\n• Medicines, spectacles distributed to sanitation workers during a medical camp at the VMC office\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/sanitation-workers-deserve-attention-and-access-to-healthcare-mayor/article71807582.ece"
+    },
+    {
+      "id": "79a6fc24cf80",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:44:47+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Mountaineer feted on International Mountain Day in Mysuru",
+      "title_hi": "Mountaineer feted on International Mountain Day in Mysuru",
+      "summary_en": "Mountaineer feted on International Mountain Day in Mysuru",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Mountaineer feted on International Mountain Day in Mysuru",
+      "analysis_hi": "संदर्भ: Mountaineer feted on International Mountain Day in Mysuru...\n\nप्रमुख बिंदु:\n• Mountaineer feted on International Mountain Day in Mysuru\n",
+      "analysis_en": "Reference: Mountaineer feted on International Mountain Day in Mysuru...\n\nKey Points:\n• Mountaineer feted on International Mountain Day in Mysuru\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/mountaineer-feted-on-international-mountain-day-in-mysuru/article71807721.ece"
+    },
+    {
+      "id": "1f2f7408a90e",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:44:18+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "State to take over MG Road widening project in Thrissur",
+      "title_hi": "State to take over MG Road widening project in Thrissur",
+      "summary_en": "Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Four-lane विकास from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA",
+      "analysis_hi": "संदर्भ: Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA...\n\nप्रमुख बिंदु:\n• Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA\n",
+      "analysis_en": "Reference: Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA...\n\nKey Points:\n• Four-lane development from Naduvilal to West Fort and expansion of key junctions to be undertaken by PWD; land acquisition to begin in phases, according to Rajan Pallan, MLA\n",
+      "link": "https://www.thehindu.com/news/national/kerala/state-to-take-over-mg-road-widening-project-in-thrissur/article71808179.ece"
+    },
+    {
+      "id": "d6e7d6d9a28a",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:43:48+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Activist Daya Bai hospitalised in Aluva",
+      "title_hi": "Activist Daya Bai hospitalised in Aluva",
+      "summary_en": "Activist Daya Bai hospitalised in Aluva",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Activist Daya Bai hospitalised in Aluva",
+      "analysis_hi": "संदर्भ: Activist Daya Bai hospitalised in Aluva...\n\nप्रमुख बिंदु:\n• Activist Daya Bai hospitalised in Aluva\n",
+      "analysis_en": "Reference: Activist Daya Bai hospitalised in Aluva...\n\nKey Points:\n• Activist Daya Bai hospitalised in Aluva\n",
+      "link": "https://www.thehindu.com/news/national/kerala/activist-daya-bai-hospitalised-in-aluva/article71807933.ece"
+    },
+    {
+      "id": "12673b335b4d",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:43:11+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Vijayawada gears up for 37th edition of book festival from January 1",
+      "title_hi": "Vijayawada gears up for 37th edition of book festival from January 1",
+      "summary_en": "Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public",
+      "analysis_hi": "संदर्भ: Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public...\n\nप्रमुख बिंदु:\n• Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public\n",
+      "analysis_en": "Reference: Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public...\n\nKey Points:\n• Unveiling posters of the event, festival representatives say the event has played a significant role in promoting reading culture among youngsters and general public\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/vijayawada-gears-up-for-37th-edition-of-book-festival-from-january-1/article71808053.ece"
+    },
+    {
+      "id": "91e083b965c1",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:43:03+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "India and Canada share dream and way forward: Modi in Toronto",
+      "title_hi": "India and Canada share dream and way forward: Modi in Toronto",
+      "summary_en": "Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”",
+      "analysis_hi": "संदर्भ: Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”...\n\nप्रमुख बिंदु:\n• Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr\n• Modi lauds his counterpart: “When PM Carney speaks, the world listens”\n",
+      "analysis_en": "Reference: Mr. Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr. Modi lauds his counterpart: “When PM Carney speaks, the world listens”...\n\nKey Points:\n• Modi’s event was preceded by Canadian media criticism questioning the propriety of a public rally being addressed by a foreign PM; Mr\n• Modi lauds his counterpart: “When PM Carney speaks, the world listens”\n",
+      "link": "https://www.thehindu.com/news/national/pm-modi-canada-toronto-rally-speech-indian-diaspora-carney-india-ties/article71806775.ece"
+    },
+    {
+      "id": "750564784780",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:39:36+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "A decade since Juvenile Justice Act, civil society report flags gaps in its implementation",
+      "title_hi": "A decade since Juvenile Justice Act, civil society report flags gaps in its implementation",
+      "summary_en": "The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation",
+      "analysis_hi": "संदर्भ: The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation...\n\nप्रमुख बिंदु:\n• The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation\n",
+      "analysis_en": "Reference: The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation...\n\nKey Points:\n• The report raises concern over ‘serious offences’ being treated as ‘heinous offences’, widespread vacancies in Juvenile Justice Boards, illegal detentions, and lack of legal representation\n",
+      "link": "https://www.thehindu.com/news/national/a-decade-since-juvenile-justice-act-civil-society-report-flags-gaps-in-its-implementation/article71807872.ece"
+    },
+    {
+      "id": "2d2f15266b25",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:37:29+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "IMA questions AYUSH Ministry’s authority to chair joint meeting of medical regulators",
+      "title_hi": "IMA questions AYUSH Ministry’s authority to chair joint meeting of medical regulators",
+      "summary_en": "A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies",
+      "analysis_hi": "संदर्भ: A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies...\n\nप्रमुख बिंदु:\n• A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH\n• IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies\n",
+      "analysis_en": "Reference: A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH. IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies...\n\nKey Points:\n• A meeting of NMC, NCISM and NCH was held on May 19 under the chairmanship of the Minister of State for AYUSH\n• IMA says discussions on integrating modern medicine with traditional systems of medicine raised concerns over the jurisdiction and autonomy of the statutory bodies\n",
+      "link": "https://www.thehindu.com/news/national/ima-questions-ayush-ministrys-authority-to-chair-joint-meeting-of-medical-regulators/article71808088.ece"
+    },
+    {
+      "id": "efd249d012ea",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:37:13+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Mamata cries foul as police install CCTVs outside her house",
+      "title_hi": "Mamata cries foul as police install CCTVs outside her house",
+      "summary_en": "Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance",
+      "analysis_hi": "संदर्भ: Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance...\n\nप्रमुख बिंदु:\n• Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance\n",
+      "analysis_en": "Reference: Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance...\n\nKey Points:\n• Chief Minister Suvendu Adhikari directed police to install cameras after an 'internal clash' at a party meeting in Mamata’s residence; Mamata says Adhikari is behind the conspiracy to create disturbance\n",
+      "link": "https://www.thehindu.com/news/national/west-bengal/mamatasayssuvenduadhikari-conspiracy-behind-party-internal-clash-at-her-residence/article71807434.ece"
+    },
+    {
+      "id": "78af63b0f498",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:34:33+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Leopard found dead in Chamarajanagar district",
+      "title_hi": "Leopard found dead in Chamarajanagar district",
+      "summary_en": "Leopard found dead in Chamarajanagar district",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Leopard found dead in Chamarajanagar district",
+      "analysis_hi": "संदर्भ: Leopard found dead in Chamarajanagar district...\n\nप्रमुख बिंदु:\n• Leopard found dead in Chamarajanagar district\n",
+      "analysis_en": "Reference: Leopard found dead in Chamarajanagar district...\n\nKey Points:\n• Leopard found dead in Chamarajanagar district\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/leopard-found-dead-in-chamarajanagar-district/article71807125.ece"
+    },
+    {
+      "id": "8133a9fbcec0",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:33:39+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
+      "title_hi": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
+      "summary_en": "Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability",
+      "analysis_hi": "संदर्भ: Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability...\n\nप्रमुख बिंदु:\n• Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P\n• Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability\n",
+      "analysis_en": "Reference: Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability...\n\nKey Points:\n• Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P\n• Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aiming-to-generate-20-lakh-job-opportunities-across-ap-says-minister/article71807687.ece"
+    },
+    {
+      "id": "4cd8c16baade",
+      "date": "12 Dec 2026",
+      "iso_date": "2026-12-12T14:31:47+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Krishnankutty accuses UDF govt. of failing to protect State’s river water rights",
+      "title_hi": "Krishnankutty accuses UDF govt. of failing to protect State’s river water rights",
+      "summary_en": "Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share",
+      "analysis_hi": "संदर्भ: Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share...\n\nप्रमुख बिंदु:\n• Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share\n",
+      "analysis_en": "Reference: Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share...\n\nKey Points:\n• Warns that Tamil Nadu’s proposed 2,400 MW pumped storage project between Aliyar and Upper Aliyar could further affect Keralam’s water share\n",
+      "link": "https://www.thehindu.com/news/national/kerala/krishnankutty-accuses-udf-govt-of-failing-to-protect-states-river-water-rights/article71808091.ece"
     },
     {
       "id": "5a9f8092f677",
@@ -5074,606 +5668,6 @@
       "analysis_hi": "संदर्भ: Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance. The eight-armed goddess wields an array of weapons and wears a garland of human skulls....\n\nप्रमुख बिंदु:\n• Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance\n• The eight-armed goddess wields an array of weapons and wears a garland of human skulls.\n",
       "analysis_en": "Reference: Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance. The eight-armed goddess wields an array of weapons and wears a garland of human skulls....\n\nKey Points:\n• Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance\n• The eight-armed goddess wields an array of weapons and wears a garland of human skulls.\n",
       "link": "https://www.thehindu.com/videos/watch-pidari-ekaveeri-a-fierce-goddess-a-captivating-smile-and-raja-rajas-mother-in-laws-grant/article71254200.ece"
-    },
-    {
-      "id": "1f3cc1aed26c",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:59:59+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Watch: Saraswati without a veena: Early South Indian temple art offers a different vision of the Goddess",
-      "title_hi": "Watch: Saraswati without a veena: Early South Indian temple art offers a different vision of the Goddess",
-      "summary_en": "Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries. When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……. holding a veena.\nBut what if that familiar image we see in popular culture wasn’t always the way she was imagined?",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries. When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……. holding a veena.\nBut what if that familiar image we see in popular culture wasn’t always the way she was imagined?",
-      "analysis_hi": "संदर्भ: Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries. When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……. holding a veena.\nBut what if that familiar image we see in popular c...\n\nप्रमुख बिंदु:\n• Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries\n• When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……\n• holding a veena.\nBut what if that familiar image we see in popular culture wasn’t always the way she was imagined?\n",
-      "analysis_en": "Reference: Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries. When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……. holding a veena.\nBut what if that familiar image we see in popular c...\n\nKey Points:\n• Saraswathi, the goddess of knowledge, learning, wisdom and the arts, has inspired devotion across India for centuries\n• When we think of Goddess Saraswathi, one image comes instantly to mind: a goddess seated on lotus in serenity……\n• holding a veena.\nBut what if that familiar image we see in popular culture wasn’t always the way she was imagined?\n",
-      "link": "https://www.thehindu.com/videos/watch-saraswati-without-a-veena-early-south-indian-temple-art-offers-a-different-vision-of-the-goddess/article71213965.ece"
-    },
-    {
-      "id": "949d644678c3",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:59:36+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Keralam’s orchids endure from highway trees to salt-sprayed shores",
-      "title_hi": "Keralam’s orchids endure from highway trees to salt-sprayed shores",
-      "summary_en": "A rescue-and-relocation project has saved over 27,000 native orchids from roadside trees felled in Keralam, and more than 71% were still alive, ​5,224 had flowered, and 1,934 had produced capsules after one to two years, offering a low-cost model for conservation",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A rescue-and-relocation project has saved over 27,000 native orchids from roadside trees felled in Keralam, and more than 71% were still alive, ​5,224 had flowered, and 1,934 had produced capsules after one to two years, offering a low-cost model for conservation",
-      "analysis_hi": "संदर्भ: A rescue-and-relocation project has saved over 27,000 native orchids from roadside trees felled in Keralam, and more than 71% were still alive, ​5,224 had flowered, and 1,934 had produced capsules after one to two years, offering a low-cost model for conservation...\n\nप्रमुख बिंदु:\n• A rescue-and-relocation project has saved over 27,000 native orchids from roadside trees felled in Keralam, and more than 71% were still alive, ​5,224 had flowered, and 1,934 had produced capsules after one to two years, offering a low-cost model for conservation\n",
-      "analysis_en": "Reference: A rescue-and-relocation project has saved over 27,000 native orchids from roadside trees felled in Keralam, and more than 71% were still alive, ​5,224 had flowered, and 1,934 had produced capsules after one to two years, offering a low-cost model for conservation...\n\nKey Points:\n• A rescue-and-relocation project has saved over 27,000 native orchids from roadside trees felled in Keralam, and more than 71% were still alive, ​5,224 had flowered, and 1,934 had produced capsules after one to two years, offering a low-cost model for conservation\n",
-      "link": "https://www.thehindu.com/sci-tech/science/keralams-orchids-endure-from-highway-trees-to-salt-sprayed-shores/article71704813.ece"
-    },
-    {
-      "id": "a53e8ca1c5f1",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:58:36+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "The changing scents of a warming world",
-      "title_hi": "The changing scents of a warming world",
-      "summary_en": "Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles जलवायु change is beginning to alter",
-      "analysis_hi": "संदर्भ: Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter...\n\nप्रमुख बिंदु:\n• Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter\n",
-      "analysis_en": "Reference: Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter...\n\nKey Points:\n• Be it in a forest or among the flowers in a garden, the air is enriched in volatile organic compounds, whose profiles climate change is beginning to alter\n",
-      "link": "https://www.thehindu.com/sci-tech/energy-and-environment/the-changing-scents-of-a-warming-world/article71741960.ece"
-    },
-    {
-      "id": "2948bc2fbb1e",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:48:07+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
-      "title_hi": "Devendra Fadnavis visits Sharad Pawar at Mumbai hospital",
-      "summary_en": "The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation विधेयक in संसद",
-      "analysis_hi": "संदर्भ: The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament...\n\nप्रमुख बिंदु:\n• The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament\n",
-      "analysis_en": "Reference: The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament...\n\nKey Points:\n• The meeting comes in the backdrop of the NCP (SP) breaking ranks with the Opposition to support the delimitation bill in Parliament\n",
-      "link": "https://www.thehindu.com/news/cities/mumbai/devendra-fadnavis-visits-sharad-pawar-at-mumbai-hospital/article71783233.ece"
-    },
-    {
-      "id": "3b96a19d9459",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:47:05+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Ladakh Autonomous Hill Development Councils: Promising start for Congress as counting gets under way",
-      "title_hi": "Ladakh Autonomous Hill Development Councils: Promising start for Congress as counting gets under way",
-      "summary_en": "The counting for LAHDCs commenced at the eight district headquarters at 8.30 a.m. following overnight snowfall in several parts of the Union Territory, officials said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The counting for LAHDCs commenced at the eight district headquarters at 8.30 a.m. following overnight snowfall in several parts of the Union Territory, officials said",
-      "analysis_hi": "संदर्भ: The counting for LAHDCs commenced at the eight district headquarters at 8.30 a.m. following overnight snowfall in several parts of the Union Territory, officials said...\n\nप्रमुख बिंदु:\n• The counting for LAHDCs commenced at the eight district headquarters at 8.30 a.m\n• following overnight snowfall in several parts of the Union Territory, officials said\n",
-      "analysis_en": "Reference: The counting for LAHDCs commenced at the eight district headquarters at 8.30 a.m. following overnight snowfall in several parts of the Union Territory, officials said...\n\nKey Points:\n• The counting for LAHDCs commenced at the eight district headquarters at 8.30 a.m\n• following overnight snowfall in several parts of the Union Territory, officials said\n",
-      "link": "https://www.thehindu.com/news/national/ladakh/ladakh-autonomous-hill-development-councils-counting-of-votes/article71783214.ece"
-    },
-    {
-      "id": "612dd1eb7905",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:41:39+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "PM Modi’s vision rooted in Ambedkar’s ideas: Nitin Nabin",
-      "title_hi": "PM Modi’s vision rooted in Ambedkar’s ideas: Nitin Nabin",
-      "summary_en": "The BJP national president paid floral tributes to B.R. Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The BJP national राष्ट्रपति paid floral tributes to B.R. Ambedkar on his 70th death anniversary in Lucknow, saying प्रधानमंत्री Narendra Modi had “assimilated” his vision",
-      "analysis_hi": "संदर्भ: The BJP national president paid floral tributes to B.R. Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision...\n\nप्रमुख बिंदु:\n• The BJP national president paid floral tributes to B.R\n• Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision\n",
-      "analysis_en": "Reference: The BJP national president paid floral tributes to B.R. Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision...\n\nKey Points:\n• The BJP national president paid floral tributes to B.R\n• Ambedkar on his 70th death anniversary in Lucknow, saying Prime Minister Narendra Modi had “assimilated” his vision\n",
-      "link": "https://www.thehindu.com/news/national/pms-vision-rooted-in-ambedkars-ideas-nitin-nabin/article71783186.ece"
-    },
-    {
-      "id": "b9ca1e3ac16d",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:41:21+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Two militants arrested in Manipur",
-      "title_hi": "Two militants arrested in Manipur",
-      "summary_en": "The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said",
-      "analysis_hi": "संदर्भ: The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said...\n\nप्रमुख बिंदु:\n• The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said\n",
-      "analysis_en": "Reference: The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said...\n\nKey Points:\n• The two, including a woman member of PREPAK (PRO), were arrested for alleged extortion in Imphal West and Imphal East districts, the police said\n",
-      "link": "https://www.thehindu.com/news/national/manipur/two-militants-arrested-in-manipur/article71783103.ece"
-    },
-    {
-      "id": "fb22775592c0",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:38:51+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Drought hits areca growers in Karnataka, water costs soar",
-      "title_hi": "Drought hits areca growers in Karnataka, water costs soar",
-      "summary_en": "While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry",
-      "analysis_hi": "संदर्भ: While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry...\n\nप्रमुख बिंदु:\n• While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry\n",
-      "analysis_en": "Reference: While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry...\n\nKey Points:\n• While some farmers are providing water to their plantations with private tankers, many are going for deepening the existing borewells or drilling new ones as the existing ones have gone dry\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/drought-hits-areca-growers-in-karnataka-water-costs-soar/article71783113.ece"
-    },
-    {
-      "id": "382172d0d20b",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:35:25+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "High",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "RJD MLAs to meet at Tejashwi's house before special Assembly session on 132nd amendment ratification",
-      "title_hi": "RJD MLAs to meet at Tejashwi's house before special Assembly session on 132nd amendment ratification",
-      "summary_en": "The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional संशोधन paving the way for fresh delimitation of constituencies",
-      "analysis_hi": "संदर्भ: The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies...\n\nप्रमुख बिंदु:\n• The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies\n",
-      "analysis_en": "Reference: The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies...\n\nKey Points:\n• The meeting, scheduled for the evening, comes less than 24 hours before the Assembly holds the session to ratify the Constitutional Amendment paving the way for fresh delimitation of constituencies\n",
-      "link": "https://www.thehindu.com/news/national/bihar/rjd-mlas-meeting-at-tejashwis-house-special-assembly-session-on-132nd-amendment-ratification/article71783110.ece"
-    },
-    {
-      "id": "b2c076d9c6ab",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:32:50+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Superintendent of Police praises Home Guards for role in election duty and police operations",
-      "title_hi": "Superintendent of Police praises Home Guards for role in election duty and police operations",
-      "summary_en": "The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute",
-      "analysis_hi": "संदर्भ: The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute...\n\nप्रमुख बिंदु:\n• The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute\n",
-      "analysis_en": "Reference: The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute...\n\nKey Points:\n• The SP attended the 64th Home Guards Raising Day celebrations in the district headquarters as the chief guest and accepted the ceremonial salute\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/superintendent-of-police-praises-home-guards-for-role-in-election-duty-and-police-operations/article71783185.ece"
-    },
-    {
-      "id": "011dfd1fa607",
-      "date": "30 Nov 2026",
-      "iso_date": "2026-11-30T10:12:29+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Trade pact talks with Canada at advanced stage: Commerce Secretary",
-      "title_hi": "Trade pact talks with Canada at advanced stage: Commerce Secretary",
-      "summary_en": "On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership समझौता",
-      "analysis_hi": "संदर्भ: On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement...\n\nप्रमुख बिंदु:\n• On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement\n",
-      "analysis_en": "Reference: On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement...\n\nKey Points:\n• On November 20, India and Canada concluded the sixth round of negotiations for the proposed Comprehensive Economic Partnership Agreement\n",
-      "link": "https://www.thehindu.com/business/Economy/trade-pact-talks-with-canada-at-advanced-stage-commerce-secretary/article71760036.ece"
-    },
-    {
-      "id": "adf75bf5e71e",
-      "date": "29 Nov 2026",
-      "iso_date": "2026-11-29T05:43:03+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
-      "title_hi": "Explained | Will new U.S. tariffs speed up India-U.S. trade deal talks?",
-      "summary_en": "The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away",
-      "analysis_hi": "संदर्भ: The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away...\n\nप्रमुख बिंदु:\n• The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal\n• While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away\n",
-      "analysis_en": "Reference: The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal. While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away...\n\nKey Points:\n• The USTR has proposed tariffs of up to 25% on India, with a 17% tariff on offer under a trade deal\n• While this might seem attractive, the final rate is still pending and the offer gives little edge over competitors, so a deal could be some time away\n",
-      "link": "https://www.thehindu.com/business/Economy/explained-will-new-us-tariffs-speed-up-india-us-trade-deal-talks/article71750279.ece"
-    },
-    {
-      "id": "594da5e58362",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:31:52+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "PM Modi to visit Thirupparakundram today",
-      "title_hi": "PM Modi to visit Thirupparakundram today",
-      "summary_en": "The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The प्रधानमंत्री said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill",
-      "analysis_hi": "संदर्भ: The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill...\n\nप्रमुख बिंदु:\n• The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill\n",
-      "analysis_en": "Reference: The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill...\n\nKey Points:\n• The Prime Minister said this while sharing an article on the Tamil Nadu temple, which was the focus of a major legal battle over the lighting of the Karthigai Deepam atop a stone pillar on the hill\n",
-      "link": "https://www.thehindu.com/news/cities/Madurai/prime-minister-narendra-modi-thiruparankundram-temple-madurai-bjp-december-6-2026/article71783082.ece"
-    },
-    {
-      "id": "0452e2d17992",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T06:30:20+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Eying bridges, river-trapped Meghalaya BPL village prepares for festival",
-      "title_hi": "Eying bridges, river-trapped Meghalaya BPL village prepares for festival",
-      "summary_en": "Residents believe the three-day event, preceded by an inter-village football tournament, will make Shyntorbulia attractive enough for authorities to build permanent bridges and an all-weather road",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Residents believe the three-day event, preceded by an inter-village football tournament, will make Shyntorbulia attractive enough for authorities to build permanent bridges and an all-weather road",
-      "analysis_hi": "संदर्भ: Residents believe the three-day event, preceded by an inter-village football tournament, will make Shyntorbulia attractive enough for authorities to build permanent bridges and an all-weather road...\n\nप्रमुख बिंदु:\n• Residents believe the three-day event, preceded by an inter-village football tournament, will make Shyntorbulia attractive enough for authorities to build permanent bridges and an all-weather road\n",
-      "analysis_en": "Reference: Residents believe the three-day event, preceded by an inter-village football tournament, will make Shyntorbulia attractive enough for authorities to build permanent bridges and an all-weather road...\n\nKey Points:\n• Residents believe the three-day event, preceded by an inter-village football tournament, will make Shyntorbulia attractive enough for authorities to build permanent bridges and an all-weather road\n",
-      "link": "https://www.thehindu.com/news/national/meghalaya/eying-bridges-river-trapped-meghalaya-bpl-village-prepares-for-festival/article71783207.ece"
-    },
-    {
-      "id": "2f44311c9362",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T08:06:45+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
-      "title_hi": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
-      "summary_en": "Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits",
-      "analysis_hi": "संदर्भ: Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits...\n\nप्रमुख बिंदु:\n• Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits\n",
-      "analysis_en": "Reference: Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits...\n\nKey Points:\n• Telangana SAFE raids Suryapet distributor over sale of Tramadol injections, abortion kits\n",
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-safe-raids-suryapet-distributor-over-sale-of-tramadol-injections-abortion-kits/article71777903.ece"
-    },
-    {
-      "id": "2b52eabe48b9",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T07:57:03+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
-      "title_hi": "Lalu Prasad will not take any action against any MP over cross voting, says Rohini Acharya",
-      "summary_en": "She asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। She asserted the 11 days’ time given by the party’s national राष्ट्रपति in the show cause notice is to cover up the mess",
-      "analysis_hi": "संदर्भ: She asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess...\n\nप्रमुख बिंदु:\n• She asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess\n",
-      "analysis_en": "Reference: She asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess...\n\nKey Points:\n• She asserted the 11 days’ time given by the party’s national president in the show cause notice is to cover up the mess\n",
-      "link": "https://www.thehindu.com/news/national/bihar/lalu-prasad-will-not-take-any-action-against-any-mp-over-cross-voting-says-rohini-acharya/article71780223.ece"
-    },
-    {
-      "id": "6bd1cfc2a654",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T07:53:42+00:00",
-      "category": "ir",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "International Relations"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: India and its neighborhood- relations",
-        "GS-2: Important International institutions, agencies and fora"
-      ],
-      "title_en": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
-      "title_hi": "Vintage car rally in Hyderabad on December 5, vehicles display at HMDA Grounds until 9 p.m.",
-      "summary_en": "The rally is being held ahead of Invest Telangana Global Summit. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The rally is being held ahead of Invest Telangana Global शिखर सम्मेलन. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.",
-      "analysis_hi": "संदर्भ: The rally is being held ahead of Invest Telangana Global Summit. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m....\n\nप्रमुख बिंदु:\n• The rally is being held ahead of Invest Telangana Global Summit\n• Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.\n",
-      "analysis_en": "Reference: The rally is being held ahead of Invest Telangana Global Summit. Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m....\n\nKey Points:\n• The rally is being held ahead of Invest Telangana Global Summit\n• Vintage cars and motorcycles will set off on a rally from the HMDA Grounds at 4 p.m.\n",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad/vintage-car-rally-in-hyderabad-on-december-5-ahead-of-telangana-global-summit/article71780198.ece"
-    },
-    {
-      "id": "26b68d22dda8",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T07:52:46+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "High",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Will future disqualification nullify the Delimitation Bill? | Explained",
-      "title_hi": "Will future disqualification nullify the Delimitation Bill? | Explained",
-      "summary_en": "The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with one abstention",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The constitutional संशोधन achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the संविधान by a narrow margin of 363 votes in favour to 166 against, with one abstention",
-      "analysis_hi": "संदर्भ: The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with one abstention...\n\nप्रमुख बिंदु:\n• The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with one abstention\n",
-      "analysis_en": "Reference: The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with one abstention...\n\nKey Points:\n• The constitutional amendment achieved the requisite two-thirds majority of Members present and voting in the House under Article 368(2) of the Constitution by a narrow margin of 363 votes in favour to 166 against, with one abstention\n",
-      "link": "https://www.thehindu.com/news/national/will-future-disqualification-nullify-the-delimitationbill-explained/article71780160.ece"
-    },
-    {
-      "id": "7d5e28698cd6",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T07:49:33+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
-      "title_hi": "Prime Minister’s visit to Thirupparankundram is politically motivated, alleges CPI(M)",
-      "summary_en": "CPI(M) State secretary P. Shanmugam says the Supreme Court has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the Prime Minister should avoid visiting the site while the matter remained unresolved",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CPI(M) State secretary P. Shanmugam says the सुप्रीम कोर्ट has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the प्रधानमंत्री should avoid visiting the site while the matter remained unresolved",
-      "analysis_hi": "संदर्भ: CPI(M) State secretary P. Shanmugam says the Supreme Court has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the Prime Minister should avoid visiting the site while the matter remained unresolved...\n\nप्रमुख बिंदु:\n• Shanmugam says the Supreme Court has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the Prime Minister should avoid visiting the site while the matter remained unresolved\n",
-      "analysis_en": "Reference: CPI(M) State secretary P. Shanmugam says the Supreme Court has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the Prime Minister should avoid visiting the site while the matter remained unresolved...\n\nKey Points:\n• Shanmugam says the Supreme Court has yet to determine whether the ‘disputed structure’ at the hillock was a deepathoon (lamp pillar) or a survey pillar and the Prime Minister should avoid visiting the site while the matter remained unresolved\n",
-      "link": "https://www.thehindu.com/news/cities/Tiruchirapalli/prime-ministers-visit-to-thirupparankundram-is-politically-motivated-alleges-cpim/article71777391.ece"
-    },
-    {
-      "id": "67a405ea14d4",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T07:48:06+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
-      "title_hi": "Man-eating tiger escapes from rescue centre at Vandalur zoo",
-      "summary_en": "The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men",
-      "analysis_hi": "संदर्भ: The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men...\n\nप्रमुख बिंदु:\n• The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men\n",
-      "analysis_en": "Reference: The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men...\n\nKey Points:\n• The 12-year-old male tiger was captured by officers of the Forest Department in September following a long-drawn operation in Gudalur in the Nilgiris, where it had allegedly killed two men\n",
-      "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
-    },
-    {
-      "id": "80105948317e",
-      "date": "05 Dec 2026",
-      "iso_date": "2026-12-05T07:39:34+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
-      "title_hi": "Examine OU PS CCTV footage to ascertain custodial torture allegations: Telangana HC to Hyderabad Police",
-      "summary_en": "Justice T. Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Justice T. Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty",
-      "analysis_hi": "संदर्भ: Justice T. Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty...\n\nप्रमुख बिंदु:\n• Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty\n",
-      "analysis_en": "Reference: Justice T. Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty...\n\nKey Points:\n• Madhavi Devi of Telangana High Court directed Hyderabad Police Commissioner to initiate action against the police personnel if they were found guilty\n",
-      "link": "https://www.thehindu.com/news/national/telangana/examine-ou-ps-cctv-footage-to-ascertain-custodial-torture-allegations-telangana-hc-to-hyderabad-police/article71777952.ece"
     }
   ]
 }
