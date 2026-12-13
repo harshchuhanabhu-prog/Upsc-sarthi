@@ -1,8 +1,92 @@
 {
-  "last_updated": "2026-12-13T13:40:18.479212+00:00",
-  "last_updated_ist": "13 December 2026, 07:10 PM IST",
+  "last_updated": "2026-12-13T13:43:42.240026+00:00",
+  "last_updated_ist": "13 December 2026, 07:13 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "76c8d0664af6",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:35:27+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Juvenile among three killed in road accident near Kampli in Ballari district",
+      "title_hi": "Juvenile among three killed in road accident near Kampli in Ballari district",
+      "summary_en": "Locals allege that the stretch where the incident occurred was in a bad shape and repeated appeals to authorities concerned for road repairs have gone in vain",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Locals allege that the stretch where the incident occurred was in a bad shape and repeated appeals to authorities concerned for road repairs have gone in vain",
+      "analysis_hi": "संदर्भ: Locals allege that the stretch where the incident occurred was in a bad shape and repeated appeals to authorities concerned for road repairs have gone in vain...\n\nप्रमुख बिंदु:\n• Locals allege that the stretch where the incident occurred was in a bad shape and repeated appeals to authorities concerned for road repairs have gone in vain\n",
+      "analysis_en": "Reference: Locals allege that the stretch where the incident occurred was in a bad shape and repeated appeals to authorities concerned for road repairs have gone in vain...\n\nKey Points:\n• Locals allege that the stretch where the incident occurred was in a bad shape and repeated appeals to authorities concerned for road repairs have gone in vain\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/juvenile-among-three-killed-in-road-accident-near-kampli-in-ballari-district/article71810650.ece"
+    },
+    {
+      "id": "dea2716136b7",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:35:24+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "CITU calls for united fight against privatisation of Railways",
+      "title_hi": "CITU calls for united fight against privatisation of Railways",
+      "summary_en": "CITU calls for united fight against privatisation of Railways",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CITU calls for united fight against privatisation of Railways",
+      "analysis_hi": "संदर्भ: CITU calls for united fight against privatisation of Railways...\n\nप्रमुख बिंदु:\n• CITU calls for united fight against privatisation of Railways\n",
+      "analysis_en": "Reference: CITU calls for united fight against privatisation of Railways...\n\nKey Points:\n• CITU calls for united fight against privatisation of Railways\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/citu-calls-for-united-fight-against-privatisation-of-railways/article71810670.ece"
+    },
+    {
+      "id": "5422e7462f3a",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:33:30+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth ₹15 lakh recovered",
+      "title_hi": "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth ₹15 lakh recovered",
+      "summary_en": "The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru",
+      "analysis_hi": "संदर्भ: The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru...\n\nप्रमुख बिंदु:\n• The case was registered following a complaint by D\n• Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru\n",
+      "analysis_en": "Reference: The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru...\n\nKey Points:\n• The case was registered following a complaint by D\n• Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/three-members-of-inter-state-gang-arrested-for-car-break-ins-in-tumakuru-gold-ornaments-worth-15-lakh-recovered/article71810395.ece"
+    },
     {
       "id": "9d899e762ce8",
       "date": "13 Dec 2026",
@@ -88,34 +172,6 @@
       "analysis_hi": "संदर्भ: Five biographical books on Karnataka unification activists have been released on the occasion...\n\nप्रमुख बिंदु:\n• Five biographical books on Karnataka unification activists have been released on the occasion\n",
       "analysis_en": "Reference: Five biographical books on Karnataka unification activists have been released on the occasion...\n\nKey Points:\n• Five biographical books on Karnataka unification activists have been released on the occasion\n",
       "link": "https://www.thehindu.com/news/national/karnataka/lives-and-sacrifices-of-leaders-who-fought-for-karnataka-unification-must-reach-next-generation-basavalinga-pattaddevaru/article71810701.ece"
-    },
-    {
-      "id": "5422e7462f3a",
-      "date": "13 Dec 2026",
-      "iso_date": "2026-12-13T13:32:03+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth ₹15 lakh recovered",
-      "title_hi": "Three members of inter-State gang arrested for car break-ins in Tumakuru; gold ornaments worth ₹15 lakh recovered",
-      "summary_en": "The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru",
-      "analysis_hi": "संदर्भ: The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru...\n\nप्रमुख बिंदु:\n• The case was registered following a complaint by D\n• Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru\n",
-      "analysis_en": "Reference: The case was registered following a complaint by D. Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru...\n\nKey Points:\n• The case was registered following a complaint by D\n• Anjaneya, 45, a resident of Akshaya Nagar, Bengaluru\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/three-members-of-inter-state-gang-arrested-for-car-break-ins-in-tumakuru-gold-ornaments-worth-15-lakh-recovered/article71810395.ece"
     },
     {
       "id": "2d89f24b2a4b",
@@ -428,117 +484,6 @@
       "analysis_hi": "संदर्भ: Three students held for ragging, assaulting junior engineering student in Bengaluru...\n\nप्रमुख बिंदु:\n• Three students held for ragging, assaulting junior engineering student in Bengaluru\n",
       "analysis_en": "Reference: Three students held for ragging, assaulting junior engineering student in Bengaluru...\n\nKey Points:\n• Three students held for ragging, assaulting junior engineering student in Bengaluru\n",
       "link": "https://www.thehindu.com/news/national/karnataka/three-students-held-for-ragging-assaulting-junior-engineering-student-in-bengaluru/article71810389.ece"
-    },
-    {
-      "id": "e73e01024378",
-      "date": "13 Dec 2026",
-      "iso_date": "2026-12-13T13:08:11+00:00",
-      "category": "ir",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "International Relations"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: India and its neighborhood- relations",
-        "GS-2: Important International institutions, agencies and fora"
-      ],
-      "title_en": "India, Canada announce task force on transnational crime, annual summit meeting",
-      "title_hi": "India, Canada announce task force on transnational crime, annual summit meeting",
-      "summary_en": "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
-      "analysis_hi": "संदर्भ: India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country...\n\nप्रमुख बिंदु:\n• India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country\n",
-      "analysis_en": "Reference: India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country...\n\nKey Points:\n• India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country\n",
-      "link": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece"
-    },
-    {
-      "id": "b69d8e570808",
-      "date": "13 Dec 2026",
-      "iso_date": "2026-12-13T13:07:13+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Government extends prohibition on Thrissur PNG facility for lapses in odorant system, IOAGPL begins safety awareness campaign",
-      "title_hi": "Government extends prohibition on Thrissur PNG facility for lapses in odorant system, IOAGPL begins safety awareness campaign",
-      "summary_en": "The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station",
-      "analysis_hi": "संदर्भ: The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station...\n\nप्रमुख बिंदु:\n• The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station\n",
-      "analysis_en": "Reference: The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station...\n\nKey Points:\n• The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station\n",
-      "link": "https://www.thehindu.com/news/national/kerala/government-extends-prohibition-on-thrissur-png-facility-for-lapses-in-odorant-system-ioagpl-begins-safety-awareness-campaign/article71810384.ece"
-    },
-    {
-      "id": "afde7113e032",
-      "date": "13 Dec 2026",
-      "iso_date": "2026-12-13T13:06:53+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Two held for blackmailing astrologer over Income Tax complaint in Bengaluru",
-      "title_hi": "Two held for blackmailing astrologer over Income Tax complaint in Bengaluru",
-      "summary_en": "The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said",
-      "analysis_hi": "संदर्भ: The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said...\n\nप्रमुख बिंदु:\n• The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said\n",
-      "analysis_en": "Reference: The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said...\n\nKey Points:\n• The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/two-held-for-blackmailing-astrologer-over-income-tax-complaint-in-bengaluru/article71810420.ece"
-    },
-    {
-      "id": "3fc2ce5639b8",
-      "date": "13 Dec 2026",
-      "iso_date": "2026-12-13T13:03:12+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
-      "title_hi": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
-      "summary_en": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
-      "analysis_hi": "संदर्भ: Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife...\n\nप्रमुख बिंदु:\n• Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife\n",
-      "analysis_en": "Reference: Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife...\n\nKey Points:\n• Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife\n",
-      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece"
     },
     {
       "id": "00eb895e21ef",
@@ -1100,6 +1045,117 @@
       "analysis_hi": "संदर्भ: The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year....\n\nप्रमुख बिंदु:\n• The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.\n",
       "analysis_en": "Reference: The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year....\n\nKey Points:\n• The virtual interaction was part of the renewed ministerial energy dialogue launched at the India Energy Week in Goa this year.\n",
       "link": "https://www.thehindu.com/business/Economy/india-canada-discuss-opportunities-in-lng-lpg-crude-in-renewed-ministerial-energy-dialogue/article71788388.ece"
+    },
+    {
+      "id": "e73e01024378",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:08:11+00:00",
+      "category": "ir",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "International Relations"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: India and its neighborhood- relations",
+        "GS-2: Important International institutions, agencies and fora"
+      ],
+      "title_en": "India, Canada announce task force on transnational crime, annual summit meeting",
+      "title_hi": "India, Canada announce task force on transnational crime, annual summit meeting",
+      "summary_en": "India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country",
+      "analysis_hi": "संदर्भ: India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country...\n\nप्रमुख बिंदु:\n• India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country\n",
+      "analysis_en": "Reference: India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country...\n\nKey Points:\n• India has complained of anti-India groups getting a free run in Canada, and Canada has cited India-based syndicates carrying out crimes in the country\n",
+      "link": "https://www.thehindu.com/news/national/india-canada-announce-task-force-on-transnational-crime-annual-summit-meeting/article71810866.ece"
+    },
+    {
+      "id": "b69d8e570808",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:07:13+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Government extends prohibition on Thrissur PNG facility for lapses in odorant system, IOAGPL begins safety awareness campaign",
+      "title_hi": "Government extends prohibition on Thrissur PNG facility for lapses in odorant system, IOAGPL begins safety awareness campaign",
+      "summary_en": "The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station",
+      "analysis_hi": "संदर्भ: The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station...\n\nप्रमुख बिंदु:\n• The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station\n",
+      "analysis_en": "Reference: The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station...\n\nKey Points:\n• The prohibition was extended citing safety concerns over the odorant dosing system at the city gas station\n",
+      "link": "https://www.thehindu.com/news/national/kerala/government-extends-prohibition-on-thrissur-png-facility-for-lapses-in-odorant-system-ioagpl-begins-safety-awareness-campaign/article71810384.ece"
+    },
+    {
+      "id": "afde7113e032",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:06:53+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Two held for blackmailing astrologer over Income Tax complaint in Bengaluru",
+      "title_hi": "Two held for blackmailing astrologer over Income Tax complaint in Bengaluru",
+      "summary_en": "The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said",
+      "analysis_hi": "संदर्भ: The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said...\n\nप्रमुख बिंदु:\n• The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said\n",
+      "analysis_en": "Reference: The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said...\n\nKey Points:\n• The accused initially demanded ₹35 lakh, later raised the demand to ₹40 lakh and finally sought ₹50 lakh to withdraw the complaint, the police said\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/two-held-for-blackmailing-astrologer-over-income-tax-complaint-in-bengaluru/article71810420.ece"
+    },
+    {
+      "id": "3fc2ce5639b8",
+      "date": "13 Dec 2026",
+      "iso_date": "2026-12-13T13:03:12+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "title_hi": "IFFK 2026 | Director Leo Thaddeus on ‘Chevittorma’: My politics is humanist and my characters reflect that",
+      "summary_en": "Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife",
+      "analysis_hi": "संदर्भ: Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife...\n\nप्रमुख बिंदु:\n• Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife\n",
+      "analysis_en": "Reference: Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife...\n\nKey Points:\n• Chevittorma, screened in the International Competition category at IFFK 2026, follows Varkichan, an aging planter portrayed by Dileesh Pothan, as his family confronts his fading days while a deathbed companion, Theresia, battles to guide souls to the afterlife\n",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-director-leo-thaddeus-on-chevittorma-dileesh-pothan/article71810440.ece"
     },
     {
       "id": "1752853d80af",
@@ -5611,63 +5667,6 @@
       "analysis_hi": "संदर्भ: Authorities have issued alerts in neighbouring villages, restricted access to the Vandalur Zoo, and stepped up security at institutions in the vicinity...\n\nप्रमुख बिंदु:\n• Authorities have issued alerts in neighbouring villages, restricted access to the Vandalur Zoo, and stepped up security at institutions in the vicinity\n",
       "analysis_en": "Reference: Authorities have issued alerts in neighbouring villages, restricted access to the Vandalur Zoo, and stepped up security at institutions in the vicinity...\n\nKey Points:\n• Authorities have issued alerts in neighbouring villages, restricted access to the Vandalur Zoo, and stepped up security at institutions in the vicinity\n",
       "link": "https://www.thehindu.com/news/cities/chennai/man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo/article71780241.ece"
-    },
-    {
-      "id": "4b2827101c74",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T07:08:11+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Much of conflict now taking place in gray zone beyond threshold of open war: Air Chief Marshal",
-      "title_hi": "Much of conflict now taking place in gray zone beyond threshold of open war: Air Chief Marshal",
-      "summary_en": "Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces",
-      "analysis_hi": "संदर्भ: Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces...\n\nप्रमुख बिंदु:\n• Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces\n",
-      "analysis_en": "Reference: Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces...\n\nKey Points:\n• Ashutosh Dixit said in such a scenario, strength of a country depends on its people, especially scientists, engineers, researchers and innovators, as much as it does on its armed forces\n",
-      "link": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece"
-    },
-    {
-      "id": "b57300e36585",
-      "date": "06 Dec 2026",
-      "iso_date": "2026-12-06T07:00:52+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Watch: Pidari Ekaveeri: a fierce Goddess, a captivating smile, and Raja Raja’s mother-in-law’s grant",
-      "title_hi": "Watch: Pidari Ekaveeri: a fierce Goddess, a captivating smile, and Raja Raja’s mother-in-law’s grant",
-      "summary_en": "Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance. The eight-armed goddess wields an array of weapons and wears a garland of human skulls.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance. The eight-armed goddess wields an array of weapons and wears a garland of human skulls.",
-      "analysis_hi": "संदर्भ: Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance. The eight-armed goddess wields an array of weapons and wears a garland of human skulls....\n\nप्रमुख बिंदु:\n• Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance\n• The eight-armed goddess wields an array of weapons and wears a garland of human skulls.\n",
-      "analysis_en": "Reference: Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance. The eight-armed goddess wields an array of weapons and wears a garland of human skulls....\n\nKey Points:\n• Pidari Ekaveeri at the Tiruvalanchuzhi Temple is a fierce guardian deity whose captivating smile contrasts strikingly with her fearsome appearance\n• The eight-armed goddess wields an array of weapons and wears a garland of human skulls.\n",
-      "link": "https://www.thehindu.com/videos/watch-pidari-ekaveeri-a-fierce-goddess-a-captivating-smile-and-raja-rajas-mother-in-laws-grant/article71254200.ece"
     }
   ]
 }
