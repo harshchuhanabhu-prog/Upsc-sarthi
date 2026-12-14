@@ -1,8 +1,151 @@
 {
-  "last_updated": "2026-12-14T14:37:37.685152+00:00",
-  "last_updated_ist": "14 December 2026, 08:07 PM IST",
+  "last_updated": "2026-12-14T14:41:55.054141+00:00",
+  "last_updated_ist": "14 December 2026, 08:11 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "631586658423",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:37:15+00:00",
+      "category": "social",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-1",
+        "GS-2"
+      ],
+      "subjects": [
+        "Social Issues"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-1: Population and associated issues",
+        "GS-2: Issues relating to development and management of Social Sector/Services"
+      ],
+      "title_en": "BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief",
+      "title_hi": "BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief",
+      "summary_en": "BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief",
+      "analysis_hi": "संदर्भ: BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief...\n\nप्रमुख बिंदु:\n• BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief\n",
+      "analysis_en": "Reference: BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief...\n\nKey Points:\n• BC women must get legitimate share of seats after delimitation of constituencies: Srikakulam DCC chief\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/bc-women-must-get-legitimate-share-of-seats-after-delimitation-of-constituencies-srikakulam-dcc-chief/article71814350.ece"
+    },
+    {
+      "id": "2b353cf940c4",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:36:12+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026",
+      "title_hi": "Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026",
+      "summary_en": "Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026",
+      "analysis_hi": "संदर्भ: Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026...\n\nप्रमुख बिंदु:\n• Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026\n",
+      "analysis_en": "Reference: Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026...\n\nKey Points:\n• Ongole medico wins first prize in ‘paper presentation’ category at PHYSICON-2026\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/ongole-medico-wins-first-prize-in-paper-presentation-category-at-physicon-2026/article71814409.ece"
+    },
+    {
+      "id": "4bd3a3918126",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:35:26+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Woman arrested with over 500 grams of MDMA",
+      "title_hi": "Woman arrested with over 500 grams of MDMA",
+      "summary_en": "Woman arrested with over 500 grams of MDMA",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Woman arrested with over 500 grams of MDMA",
+      "analysis_hi": "संदर्भ: Woman arrested with over 500 grams of MDMA...\n\nप्रमुख बिंदु:\n• Woman arrested with over 500 grams of MDMA\n",
+      "analysis_en": "Reference: Woman arrested with over 500 grams of MDMA...\n\nKey Points:\n• Woman arrested with over 500 grams of MDMA\n",
+      "link": "https://www.thehindu.com/news/national/kerala/woman-arrested-with-over-500-grams-of-mdma/article71814313.ece"
+    },
+    {
+      "id": "ccbaa455e6d4",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:33:30+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Not possible to give permanent appointment to special educators under current conditions: Minister",
+      "title_hi": "Not possible to give permanent appointment to special educators under current conditions: Minister",
+      "summary_en": "The government is examining a proposal by the Director of General Education for implementing the Supreme Court directive on permanent appointment of special educators",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The सरकार is examining a proposal by the Director of General शिक्षा for implementing the सुप्रीम कोर्ट directive on permanent appointment of special educators",
+      "analysis_hi": "संदर्भ: The government is examining a proposal by the Director of General Education for implementing the Supreme Court directive on permanent appointment of special educators...\n\nप्रमुख बिंदु:\n• The government is examining a proposal by the Director of General Education for implementing the Supreme Court directive on permanent appointment of special educators\n",
+      "analysis_en": "Reference: The government is examining a proposal by the Director of General Education for implementing the Supreme Court directive on permanent appointment of special educators...\n\nKey Points:\n• The government is examining a proposal by the Director of General Education for implementing the Supreme Court directive on permanent appointment of special educators\n",
+      "link": "https://www.thehindu.com/news/national/kerala/not-possible-to-give-permanent-appointment-to-special-educators-under-current-conditions-minister/article71814282.ece"
+    },
+    {
+      "id": "5ee7b01defbb",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:33:01+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Andhra Pradesh to set up Yoga and Naturopathy Parishad",
+      "title_hi": "Andhra Pradesh to set up Yoga and Naturopathy Parishad",
+      "summary_en": "New institution to promote research, education and training, and coordinate programmes to prevent lifestyle diseases across the State",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। New institution to promote research, शिक्षा and training, and coordinate programmes to prevent lifestyle diseases across the State",
+      "analysis_hi": "संदर्भ: New institution to promote research, education and training, and coordinate programmes to prevent lifestyle diseases across the State...\n\nप्रमुख बिंदु:\n• New institution to promote research, education and training, and coordinate programmes to prevent lifestyle diseases across the State\n",
+      "analysis_en": "Reference: New institution to promote research, education and training, and coordinate programmes to prevent lifestyle diseases across the State...\n\nKey Points:\n• New institution to promote research, education and training, and coordinate programmes to prevent lifestyle diseases across the State\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-to-set-up-yoga-and-naturopathy-parishad/article71814532.ece"
+    },
     {
       "id": "2b393435cb31",
       "date": "14 Dec 2026",
@@ -371,147 +514,6 @@
       "analysis_hi": "संदर्भ: Sikkim High Court Chief Justice A. Mohammed Mushtaq will present the award at a function on December 19...\n\nप्रमुख बिंदु:\n• Sikkim High Court Chief Justice A\n• Mohammed Mushtaq will present the award at a function on December 19\n",
       "analysis_en": "Reference: Sikkim High Court Chief Justice A. Mohammed Mushtaq will present the award at a function on December 19...\n\nKey Points:\n• Sikkim High Court Chief Justice A\n• Mohammed Mushtaq will present the award at a function on December 19\n",
       "link": "https://www.thehindu.com/news/national/kerala/pb-menon-wins-krishna-iyer-award/article71814579.ece"
-    },
-    {
-      "id": "7d81ec2988de",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T14:13:41+00:00",
-      "category": "ir",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "International Relations"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: India and its neighborhood- relations",
-        "GS-2: Important International institutions, agencies and fora"
-      ],
-      "title_en": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
-      "title_hi": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
-      "summary_en": "While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs",
-      "analysis_hi": "संदर्भ: While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs...\n\nप्रमुख बिंदु:\n• While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S\n",
-      "analysis_en": "Reference: While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs...\n\nKey Points:\n• While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S\n",
-      "link": "https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece"
-    },
-    {
-      "id": "0abbf74da743",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T14:12:19+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "IndiGo flight disruptions hit passengers in State",
-      "title_hi": "IndiGo flight disruptions hit passengers in State",
-      "summary_en": "IndiGo flight disruptions hit passengers in State",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। IndiGo flight disruptions hit passengers in State",
-      "analysis_hi": "संदर्भ: IndiGo flight disruptions hit passengers in State...\n\nप्रमुख बिंदु:\n• IndiGo flight disruptions hit passengers in State\n",
-      "analysis_en": "Reference: IndiGo flight disruptions hit passengers in State...\n\nKey Points:\n• IndiGo flight disruptions hit passengers in State\n",
-      "link": "https://www.thehindu.com/news/national/kerala/indigo-flight-disruptions-hit-passengers-in-state/article71814484.ece"
-    },
-    {
-      "id": "6a85b83c37ab",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T14:11:53+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "IndiGo cancels 287 flights after Microsoft outage",
-      "title_hi": "IndiGo cancels 287 flights after Microsoft outage",
-      "summary_en": "Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds",
-      "analysis_hi": "संदर्भ: Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds...\n\nप्रमुख बिंदु:\n• Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds\n",
-      "analysis_en": "Reference: Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds...\n\nKey Points:\n• Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds\n",
-      "link": "https://www.thehindu.com/news/national/indigo-check-in-systems-restored-after-global-microsoft-azure-outage-says-ministry-of-civil-aviation/article71813260.ece"
-    },
-    {
-      "id": "9414c3493eb4",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T14:09:33+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
-      "title_hi": "Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
-      "summary_en": "Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
-      "analysis_hi": "संदर्भ: Musical tribute paid to classical music exponent Vijaya Kishore in Ballari...\n\nप्रमुख बिंदु:\n• Musical tribute paid to classical music exponent Vijaya Kishore in Ballari\n",
-      "analysis_en": "Reference: Musical tribute paid to classical music exponent Vijaya Kishore in Ballari...\n\nKey Points:\n• Musical tribute paid to classical music exponent Vijaya Kishore in Ballari\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/musical-tribute-paid-to-classical-music-exponent-vijaya-kishore-in-ballari/article71813685.ece"
-    },
-    {
-      "id": "e29ff3d9981a",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T14:08:42+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Yettinahole project will be completed by March 2028: Minister",
-      "title_hi": "Yettinahole project will be completed by March 2028: Minister",
-      "summary_en": "A trail run to take it further towards Tumakuru was also launched",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A trail run to take it further towards Tumakuru was also launched",
-      "analysis_hi": "संदर्भ: A trail run to take it further towards Tumakuru was also launched...\n\nप्रमुख बिंदु:\n• A trail run to take it further towards Tumakuru was also launched\n",
-      "analysis_en": "Reference: A trail run to take it further towards Tumakuru was also launched...\n\nKey Points:\n• A trail run to take it further towards Tumakuru was also launched\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/yettinahole-project-will-be-completed-by-march-2028-minister/article71814138.ece"
     },
     {
       "id": "82e87084e94a",
@@ -1048,6 +1050,147 @@
       "analysis_hi": "संदर्भ: The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, citing \"elevated\" inflation and saying the rate hike will support a \"timely return\" to its long-term two-percent target...\n\nप्रमुख बिंदु:\n• The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, citing \"elevated\" inflation and saying the rate hike will support a \"timely return\" to its long-term two-percent target\n",
       "analysis_en": "Reference: The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, citing \"elevated\" inflation and saying the rate hike will support a \"timely return\" to its long-term two-percent target...\n\nKey Points:\n• The 12-member Federal Open Market Committee (FOMC) voted unanimously to raise rates to a target range between 4.00 and 4.25%, citing \"elevated\" inflation and saying the rate hike will support a \"timely return\" to its long-term two-percent target\n",
       "link": "https://www.thehindu.com/news/international/us-fed-raises-interest-rates-despite-extraordinary-trump-pressure/article71797186.ece"
+    },
+    {
+      "id": "7d81ec2988de",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:13:41+00:00",
+      "category": "ir",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "International Relations"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: India and its neighborhood- relations",
+        "GS-2: Important International institutions, agencies and fora"
+      ],
+      "title_en": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
+      "title_hi": "India-U.S. trade deal will not be signed during Modi-Trump G20 meet: Commerce Secretary",
+      "summary_en": "While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs",
+      "analysis_hi": "संदर्भ: While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs...\n\nप्रमुख बिंदु:\n• While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S\n",
+      "analysis_en": "Reference: While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S. finalises its tariffs...\n\nKey Points:\n• While some sources are saying the meeting of the two leaders could be followed by an announcement of a deal framework, Commerce Secretary Rajesh Agrawal said that a formal signing would be possible only after the U.S\n",
+      "link": "https://www.thehindu.com/news/national/india-us-trade-deal-will-not-be-signed-during-modi-trump-g20-meet-commerce-secretary/article71814048.ece"
+    },
+    {
+      "id": "0abbf74da743",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:12:19+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "IndiGo flight disruptions hit passengers in State",
+      "title_hi": "IndiGo flight disruptions hit passengers in State",
+      "summary_en": "IndiGo flight disruptions hit passengers in State",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। IndiGo flight disruptions hit passengers in State",
+      "analysis_hi": "संदर्भ: IndiGo flight disruptions hit passengers in State...\n\nप्रमुख बिंदु:\n• IndiGo flight disruptions hit passengers in State\n",
+      "analysis_en": "Reference: IndiGo flight disruptions hit passengers in State...\n\nKey Points:\n• IndiGo flight disruptions hit passengers in State\n",
+      "link": "https://www.thehindu.com/news/national/kerala/indigo-flight-disruptions-hit-passengers-in-state/article71814484.ece"
+    },
+    {
+      "id": "6a85b83c37ab",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:11:53+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "IndiGo cancels 287 flights after Microsoft outage",
+      "title_hi": "IndiGo cancels 287 flights after Microsoft outage",
+      "summary_en": "Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds",
+      "analysis_hi": "संदर्भ: Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds...\n\nप्रमुख बिंदु:\n• Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds\n",
+      "analysis_en": "Reference: Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds...\n\nKey Points:\n• Ministry of Civil Aviation says the cancellations directly affected 51,264 passengers; 31,134 were rebooked on alternative flights, while 3,497 opted for refunds\n",
+      "link": "https://www.thehindu.com/news/national/indigo-check-in-systems-restored-after-global-microsoft-azure-outage-says-ministry-of-civil-aviation/article71813260.ece"
+    },
+    {
+      "id": "9414c3493eb4",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:09:33+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
+      "title_hi": "Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
+      "summary_en": "Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Musical tribute paid to classical music exponent Vijaya Kishore in Ballari",
+      "analysis_hi": "संदर्भ: Musical tribute paid to classical music exponent Vijaya Kishore in Ballari...\n\nप्रमुख बिंदु:\n• Musical tribute paid to classical music exponent Vijaya Kishore in Ballari\n",
+      "analysis_en": "Reference: Musical tribute paid to classical music exponent Vijaya Kishore in Ballari...\n\nKey Points:\n• Musical tribute paid to classical music exponent Vijaya Kishore in Ballari\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/musical-tribute-paid-to-classical-music-exponent-vijaya-kishore-in-ballari/article71813685.ece"
+    },
+    {
+      "id": "e29ff3d9981a",
+      "date": "14 Dec 2026",
+      "iso_date": "2026-12-14T14:08:42+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Yettinahole project will be completed by March 2028: Minister",
+      "title_hi": "Yettinahole project will be completed by March 2028: Minister",
+      "summary_en": "A trail run to take it further towards Tumakuru was also launched",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A trail run to take it further towards Tumakuru was also launched",
+      "analysis_hi": "संदर्भ: A trail run to take it further towards Tumakuru was also launched...\n\nप्रमुख बिंदु:\n• A trail run to take it further towards Tumakuru was also launched\n",
+      "analysis_en": "Reference: A trail run to take it further towards Tumakuru was also launched...\n\nKey Points:\n• A trail run to take it further towards Tumakuru was also launched\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/yettinahole-project-will-be-completed-by-march-2028-minister/article71814138.ece"
     },
     {
       "id": "76c8d0664af6",
@@ -5526,148 +5669,6 @@
       "analysis_hi": "संदर्भ: According to the data, only 32 of the 55 police stations had constituted ICCs, while 23 had not...\n\nप्रमुख बिंदु:\n• According to the data, only 32 of the 55 police stations had constituted ICCs, while 23 had not\n",
       "analysis_en": "Reference: According to the data, only 32 of the 55 police stations had constituted ICCs, while 23 had not...\n\nKey Points:\n• According to the data, only 32 of the 55 police stations had constituted ICCs, while 23 had not\n",
       "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-police-stations-fall-short-of-posh-act-norms-india-justice-report/article71783665.ece"
-    },
-    {
-      "id": "3974fd3c0168",
-      "date": "07 Dec 2026",
-      "iso_date": "2026-12-07T07:58:22+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’",
-      "title_hi": "Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’",
-      "summary_en": "Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’",
-      "analysis_hi": "संदर्भ: Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’...\n\nप्रमुख बिंदु:\n• Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’\n",
-      "analysis_en": "Reference: Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’...\n\nKey Points:\n• Javed Akhtar on writing films where prayers beget miracles: ‘As an atheist, won’t write such scenes now’\n",
-      "link": "https://indianexpress.com/article/entertainment/bollywood/javed-akhtar-on-writing-films-where-prayers-beget-miracles-as-an-atheist-wont-write-such-scenes-now-10994809/"
-    },
-    {
-      "id": "1825f5c34c7e",
-      "date": "07 Dec 2026",
-      "iso_date": "2026-12-07T07:55:02+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’",
-      "title_hi": "Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’",
-      "summary_en": "Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’",
-      "analysis_hi": "संदर्भ: Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’...\n\nप्रमुख बिंदु:\n• Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’\n",
-      "analysis_en": "Reference: Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’...\n\nKey Points:\n• Arsenal manager Mikel Arteta after draw against Spurs: ‘Put the boots on, and go there’\n",
-      "link": "https://indianexpress.com/article/sports/cricket/arsenal-manager-mikel-arteta-after-draw-against-spurs-put-the-boots-on-and-go-there-10994935/"
-    },
-    {
-      "id": "b5e9ede59159",
-      "date": "07 Dec 2026",
-      "iso_date": "2026-12-07T07:52:29+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das",
-      "title_hi": "Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das",
-      "summary_en": "Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das",
-      "analysis_hi": "संदर्भ: Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das...\n\nप्रमुख बिंदु:\n• Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das\n",
-      "analysis_en": "Reference: Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das...\n\nKey Points:\n• Call Me Bae 2 trailer: Ananya Panday finds new ‘behen’ in Shruti Hassan, old nemesis in Vir Das\n",
-      "link": "https://indianexpress.com/article/entertainment/web-series/call-me-bae-2-trailer-ananya-panday-finds-new-behen-in-shruti-hassan-old-nemesis-in-vir-das-10994917/"
-    },
-    {
-      "id": "98713c710bc7",
-      "date": "07 Dec 2026",
-      "iso_date": "2026-12-07T07:52:25+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains",
-      "title_hi": "Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains",
-      "summary_en": "Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains",
-      "analysis_hi": "संदर्भ: Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains...\n\nप्रमुख बिंदु:\n• Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains\n",
-      "analysis_en": "Reference: Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains...\n\nKey Points:\n• Skipping Maths for Physics and Chemistry can hurt your JEE Main 2027 rank: Expert explains\n",
-      "link": "https://indianexpress.com/article/education/jee-main-2027-mathematics-preparation-strategy-time-management-10994866/"
-    },
-    {
-      "id": "48e7ad4adb9a",
-      "date": "07 Dec 2026",
-      "iso_date": "2026-12-07T07:48:47+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
-      "title_hi": "Supreme Court allows Bilkis Bano to be impleaded to contest convicts’ appeal, says victim has to be heard",
-      "summary_en": "Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Bilkis Bano had moved the सुप्रीम कोर्ट saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records",
-      "analysis_hi": "संदर्भ: Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records...\n\nप्रमुख बिंदु:\n• Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records\n",
-      "analysis_en": "Reference: Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records...\n\nKey Points:\n• Bilkis Bano had moved the Supreme Court saying two convicts granted bail did not implead her in their appeal and denied her copy of their case records\n",
-      "link": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece"
     }
   ]
 }
