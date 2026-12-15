@@ -1,8 +1,36 @@
 {
-  "last_updated": "2026-12-15T19:42:23.563324+00:00",
-  "last_updated_ist": "16 December 2026, 01:12 AM IST",
+  "last_updated": "2026-12-15T19:44:59.358403+00:00",
+  "last_updated_ist": "16 December 2026, 01:14 AM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "0edfd296e869",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T19:36:01+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
+      "title_hi": "Pesticide residue found in cumin seeds of Karnataka-based company; FSSAI sanctions prosecution",
+      "summary_en": "The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices",
+      "analysis_hi": "संदर्भ: The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices...\n\nप्रमुख बिंदु:\n• The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices\n",
+      "analysis_en": "Reference: The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices...\n\nKey Points:\n• The detection of excessive pesticide residues in a tested sample raises concerns about compliance with food safety standards in packaged spices\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/pesticide-residue-found-in-cumin-seeds-of-karnataka-based-company-fssai-sanctions-prosecution/article71819199.ece"
+    },
     {
       "id": "f6cd3e7067f5",
       "date": "15 Dec 2026",
@@ -543,32 +571,146 @@
       "link": "https://www.thehindu.com/news/national/kerala/190-mld-water-treatment-plant-project-in-kochi-to-be-expedited-says-minister/article71817617.ece"
     },
     {
-      "id": "34b96ae66a9f",
+      "id": "1c19c56ef44f",
       "date": "15 Dec 2026",
-      "iso_date": "2026-12-15T18:10:28+00:00",
-      "category": "environment",
-      "source": "The Hindu",
+      "iso_date": "2026-12-15T17:34:13+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Gen Z-focused IPL set to start on March 27",
+      "title_hi": "Gen Z-focused IPL set to start on March 27",
+      "summary_en": "Gen Z-focused IPL set to start on March 27",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Gen Z-focused IPL set to start on March 27",
+      "analysis_hi": "संदर्भ: Gen Z-focused IPL set to start on March 27...\n\nप्रमुख बिंदु:\n• Gen Z-focused IPL set to start on March 27\n",
+      "analysis_en": "Reference: Gen Z-focused IPL set to start on March 27...\n\nKey Points:\n• Gen Z-focused IPL set to start on March 27\n",
+      "link": "https://indianexpress.com/article/sports/cricket/gen-z-focused-ipl-set-to-start-on-march-27-11007169/"
+    },
+    {
+      "id": "2285e796edcd",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T17:34:10+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests",
+      "title_hi": "J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests",
+      "summary_en": "J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests",
+      "analysis_hi": "संदर्भ: J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests...\n\nप्रमुख बिंदु:\n• J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests\n",
+      "analysis_en": "Reference: J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests...\n\nKey Points:\n• J&K Lt Governor nominates 5 to assembly, including killed Kashmiri Pandits’ children; NC protests\n",
+      "link": "https://indianexpress.com/article/india/lieutenant-governor-five-members-to-jk-house-undemocratic-deeply-unethical-national-conference-legislative-assembly-rechata-tickoo-rajinder-koul-premi-11007321/"
+    },
+    {
+      "id": "8c672a4f9497",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T17:30:47+00:00",
+      "category": "economy",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore",
+      "title_hi": "Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore",
+      "summary_en": "Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore",
+      "analysis_hi": "संदर्भ: Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore...\n\nप्रमुख बिंदु:\n• Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore\n",
+      "analysis_en": "Reference: Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore...\n\nKey Points:\n• Christmas weekend getaways from Delhi under Rs 3,000: 3 budget-friendly destinations to explore\n",
+      "link": "https://indianexpress.com/article/lifestyle/destination-of-the-week/delhi-to-rishikesh-budget-trip-3000-christmas-weekend-10996395/"
+    },
+    {
+      "id": "aba1c44ca812",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T17:06:22+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
       "importance": "Medium",
       "gs_papers": [
         "GS-3",
         "GS-1"
       ],
       "subjects": [
-        "Environment"
+        "Science & Tech"
       ],
       "prelims": true,
       "mains": true,
       "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
       ],
-      "title_en": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-      "title_hi": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-      "summary_en": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
-      "analysis_hi": "संदर्भ: IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme...\n\nप्रमुख बिंदु:\n• IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme\n",
-      "analysis_en": "Reference: IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme...\n\nKey Points:\n• IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme\n",
-      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece"
+      "title_en": "Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office",
+      "title_hi": "Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office",
+      "summary_en": "Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office",
+      "analysis_hi": "संदर्भ: Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office...\n\nप्रमुख बिंदु:\n• Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office\n",
+      "analysis_en": "Reference: Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office...\n\nKey Points:\n• Man once jailed with Lawrence Bishnoi’s brother claims firing outside Ekta Kapoor’s office\n",
+      "link": "https://indianexpress.com/article/cities/mumbai/balaji-telefilms-firing-ritik-boxer-bishnoi-gang-ekta-kapoor-11007310/"
+    },
+    {
+      "id": "04a1673213ea",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T17:02:47+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander",
+      "title_hi": "Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander",
+      "summary_en": "Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander",
+      "analysis_hi": "संदर्भ: Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander...\n\nप्रमुख बिंदु:\n• Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander\n",
+      "analysis_en": "Reference: Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander...\n\nKey Points:\n• Balakot, Op Sindoor underscore decisive role of air power: Southwestern Air Commander\n",
+      "link": "https://indianexpress.com/article/cities/pune/balakot-operation-sindoor-air-power-southwestern-air-commander-hadr-pune-11007305/"
     },
     {
       "id": "2f1fd48f0e6d",
@@ -597,6 +739,264 @@
       "analysis_hi": "संदर्भ: Commerce Secretary Rajesh Agrawal said that the U.S. is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement...\n\nप्रमुख बिंदु:\n• Commerce Secretary Rajesh Agrawal said that the U.S\n• is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement\n",
       "analysis_en": "Reference: Commerce Secretary Rajesh Agrawal said that the U.S. is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement...\n\nKey Points:\n• Commerce Secretary Rajesh Agrawal said that the U.S\n• is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement\n",
       "link": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece"
+    },
+    {
+      "id": "960138d5ef40",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T16:45:35+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks",
+      "title_hi": "From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks",
+      "summary_en": "From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks",
+      "analysis_hi": "संदर्भ: From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks...\n\nप्रमुख बिंदु:\n• From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks\n",
+      "analysis_en": "Reference: From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks...\n\nKey Points:\n• From Ranveer Singh, Tiger Shroff to Ekta Kapoor: Bollywood battles death threats, extortion and attacks\n",
+      "link": "https://indianexpress.com/article/entertainment/bollywood/from-ranveer-singh-tiger-shroff-to-ekta-kapoor-bollywood-battles-death-threats-extortion-and-attacks-11007256/"
+    },
+    {
+      "id": "8df58fb58339",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T16:30:26+00:00",
+      "category": "environment",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’",
+      "title_hi": "Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’",
+      "summary_en": "Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’",
+      "analysis_hi": "संदर्भ: Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’...\n\nप्रमुख बिंदु:\n• Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’\n",
+      "analysis_en": "Reference: Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’...\n\nKey Points:\n• Kashmera Shah, 54, reveals 13 failed IVF attempts before conceiving: ‘You give yourself an injection below the navel’\n",
+      "link": "https://indianexpress.com/article/lifestyle/health/kashmera-shah-13-failed-ivfs-success-experts-10996979/"
+    },
+    {
+      "id": "8f8ce9b5407b",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T16:11:52+00:00",
+      "category": "environment",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home",
+      "title_hi": "One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home",
+      "summary_en": "One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। One-third of state bus fleet at Sukhu सरकार event, HC orders immediate recall, summons ACS Home",
+      "analysis_hi": "संदर्भ: One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home...\n\nप्रमुख बिंदु:\n• One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home\n",
+      "analysis_en": "Reference: One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home...\n\nKey Points:\n• One-third of state bus fleet at Sukhu government event, HC orders immediate recall, summons ACS Home\n",
+      "link": "https://indianexpress.com/article/cities/chandigarh/himachal-pradesh-high-court-orders-immediate-recall-1220-hrtc-buses-sujanpur-event-contempt-notice-rd-nazeem-11007272/"
+    },
+    {
+      "id": "a2b06ca32605",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T16:07:11+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+      "title_hi": "Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+      "summary_en": "Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+      "analysis_hi": "संदर्भ: Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker...\n\nप्रमुख बिंदु:\n• Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker\n",
+      "analysis_en": "Reference: Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker...\n\nKey Points:\n• Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker\n",
+      "link": "https://indianexpress.com/article/india/assam-assembly-speaker-ranjeet-kumar-dass-says-use-suspected-bangladeshi-instead-after-minister-jayanta-mallabaruah-remark-sparks-uproar-11007250/"
+    },
+    {
+      "id": "3e61e3edb1c3",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T16:05:57+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+      "title_hi": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+      "summary_en": "King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’",
+      "analysis_hi": "संदर्भ: King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’...\n\nप्रमुख बिंदु:\n• King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’\n",
+      "analysis_en": "Reference: King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’...\n\nKey Points:\n• King trailer: Karan Johar calls Shah Rukh Khan’s film ‘beyond blockbuster’; RGV says ‘answer to South films’\n",
+      "link": "https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-film-king-trailer-karan-johar-ram-gopal-varma-atlee-reactions-11007133/"
+    },
+    {
+      "id": "b36fb29bae69",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T16:03:03+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Warren Buffett’s will: Who gets what from his $157 billion fortune?",
+      "title_hi": "Warren Buffett’s will: Who gets what from his $157 billion fortune?",
+      "summary_en": "Warren Buffett’s will: Who gets what from his $157 billion fortune?",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Warren Buffett’s will: Who gets what from his $157 billion fortune?",
+      "analysis_hi": "संदर्भ: Warren Buffett’s will: Who gets what from his $157 billion fortune?...\n\nप्रमुख बिंदु:\n• Warren Buffett’s will: Who gets what from his $157 billion fortune?\n",
+      "analysis_en": "Reference: Warren Buffett’s will: Who gets what from his $157 billion fortune?...\n\nKey Points:\n• Warren Buffett’s will: Who gets what from his $157 billion fortune?\n",
+      "link": "https://indianexpress.com/article/world/warren-buffett-will-beneficiaries-family-berkshire-employees-cnbc-becky-quick-11007181/"
+    },
+    {
+      "id": "aa8d7031d365",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T15:59:24+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested",
+      "title_hi": "A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested",
+      "summary_en": "A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested",
+      "analysis_hi": "संदर्भ: A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested...\n\nप्रमुख बिंदु:\n• A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested\n",
+      "analysis_en": "Reference: A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested...\n\nKey Points:\n• A Rs 90 lakh bribe plot, a ‘Virat Kohli’ link, and 3 ED officials arrested\n",
+      "link": "https://indianexpress.com/article/india/virat-kohli-657-code-cbi-arrests-3-ed-officers-90-lakh-bribe-delhi-businessman-11007258/"
+    },
+    {
+      "id": "e2473a3dd869",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T15:42:11+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’",
+      "title_hi": "Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’",
+      "summary_en": "Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’",
+      "analysis_hi": "संदर्भ: Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’...\n\nप्रमुख बिंदु:\n• Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’\n",
+      "analysis_en": "Reference: Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’...\n\nKey Points:\n• Aamir Khan lectured global investor on commodity prices: ‘Indian superstars are self-consumed’\n",
+      "link": "https://indianexpress.com/article/entertainment/bollywood/aamir-khan-lectured-global-investor-on-commodity-prices-ruchir-sharma-11007155/"
+    },
+    {
+      "id": "d77b9d90f482",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T15:34:04+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Inter-state illegal gaming racket busted, 2 held in Gandhinagar",
+      "title_hi": "Inter-state illegal gaming racket busted, 2 held in Gandhinagar",
+      "summary_en": "Inter-state illegal gaming racket busted, 2 held in Gandhinagar",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Inter-state illegal gaming racket busted, 2 held in Gandhinagar",
+      "analysis_hi": "संदर्भ: Inter-state illegal gaming racket busted, 2 held in Gandhinagar...\n\nप्रमुख बिंदु:\n• Inter-state illegal gaming racket busted, 2 held in Gandhinagar\n",
+      "analysis_en": "Reference: Inter-state illegal gaming racket busted, 2 held in Gandhinagar...\n\nKey Points:\n• Inter-state illegal gaming racket busted, 2 held in Gandhinagar\n",
+      "link": "https://indianexpress.com/article/cities/ahmedabad/state-monitoring-cell-uncovers-online-gaming-and-crypto-laundering-network-in-gujarat-two-held-11007192/"
     },
     {
       "id": "87ac7030aada",
@@ -1023,6 +1423,34 @@
       "analysis_hi": "संदर्भ: The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports...\n\nप्रमुख बिंदु:\n• The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports\n",
       "analysis_en": "Reference: The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports...\n\nKey Points:\n• The decline in crude purchases came amid a broader contraction in Russia's fossil fuel exports\n",
       "link": "https://www.thehindu.com/business/Economy/russian-crude-imports-plunge-41-in-value-jamnagars-fuel-exports-to-europe-hit-post-ban-high/article71810038.ece"
+    },
+    {
+      "id": "34b96ae66a9f",
+      "date": "15 Dec 2026",
+      "iso_date": "2026-12-15T18:10:28+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+      "title_hi": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+      "summary_en": "IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme",
+      "analysis_hi": "संदर्भ: IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme...\n\nप्रमुख बिंदु:\n• IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme\n",
+      "analysis_en": "Reference: IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme...\n\nKey Points:\n• IFFK 2026 | Ottanjaavalmaram movie review : A moving drama that effectively moves beyond its dementia theme\n",
+      "link": "https://www.thehindu.com/entertainment/movies/iffk-2026-ottanjaavalmaram-movie-review-a-moving-drama-that-effectively-moves-beyond-its-dementia-theme/article71818695.ece"
     },
     {
       "id": "1938969869f7",
@@ -5241,431 +5669,6 @@
       "analysis_hi": "संदर्भ: The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Maharashtra....\n\nप्रमुख बिंदु:\n• The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Maharashtra.\n",
       "analysis_en": "Reference: The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Maharashtra....\n\nKey Points:\n• The National Critical Mineral Mission proposes to establish four critical mineral processing parks, each in Andhra Pradesh, Gujarat, Odisha and Maharashtra.\n",
       "link": "https://www.thehindu.com/business/Industry/500-crore-critical-mineral-parks-andhra-pradesh-land-acquisition-nears-completion-odisha-next/article71770302.ece"
-    },
-    {
-      "id": "f69a57115ee3",
-      "date": "02 Dec 2026",
-      "iso_date": "2026-12-02T16:46:04+00:00",
-      "category": "ir",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "International Relations"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: India and its neighborhood- relations",
-        "GS-2: Important International institutions, agencies and fora"
-      ],
-      "title_en": "India’s coal production rises 4.2% to 96.6 MT in November; offtake jumps 9.3%",
-      "title_hi": "India’s coal production rises 4.2% to 96.6 MT in November; offtake jumps 9.3%",
-      "summary_en": "Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%.",
-      "analysis_hi": "संदर्भ: Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%....\n\nप्रमुख बिंदु:\n• Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%.\n",
-      "analysis_en": "Reference: Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%....\n\nKey Points:\n• Dispatches to the power sector increased about 9.5% and non-regulated sector 8.9%.\n",
-      "link": "https://www.thehindu.com/business/Economy/indias-coal-production-rises-42-to-966-mt-in-november-offtake-jumps-93/article71769853.ece"
-    },
-    {
-      "id": "8364fd3e1104",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:53:48+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "India-US trade deal likely to be concluded in coming days: Goyal",
-      "title_hi": "India-US trade deal likely to be concluded in coming days: Goyal",
-      "summary_en": "The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries",
-      "analysis_hi": "संदर्भ: The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries...\n\nप्रमुख बिंदु:\n• The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries\n",
-      "analysis_en": "Reference: The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries...\n\nKey Points:\n• The Minister said the key consideration is not the absolute tariff rate but how it compares with those imposed on India's competing countries\n",
-      "link": "https://www.thehindu.com/news/national/india-us-trade-deal-likely-to-be-concluded-in-coming-days-goyal/article71791003.ece"
-    },
-    {
-      "id": "ba7be08b14ee",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:51:36+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "In plea to SC, dargah on Thirupparankundram Hill claims CRPF ‘obstructing’ ceremonies, flouting court’s orders",
-      "title_hi": "In plea to SC, dargah on Thirupparankundram Hill claims CRPF ‘obstructing’ ceremonies, flouting court’s orders",
-      "summary_en": "Supreme Court agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। सुप्रीम कोर्ट agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9",
-      "analysis_hi": "संदर्भ: Supreme Court agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9...\n\nप्रमुख बिंदु:\n• Supreme Court agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9\n",
-      "analysis_en": "Reference: Supreme Court agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9...\n\nKey Points:\n• Supreme Court agrees to list the application filed by the management of Sikkandar Badusah Dargah, which is on the Thirupparankundram Hill urgently on December 9\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/in-plea-to-sc-dargah-on-thirupparankundram-hill-claims-crpf-obstructing-ceremonies-flouting-courts-orders/article71790629.ece"
-    },
-    {
-      "id": "38c809fbe9de",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:51:15+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Vande Bharat mandatory meal charges: List of 39 trains where it will be implemented",
-      "title_hi": "Vande Bharat mandatory meal charges: List of 39 trains where it will be implemented",
-      "summary_en": "39 Vande Bharat trains will start levying compulsory meal charges from all passengers. Check out which are the trains that are part of the IRCTC’s pilot initiative, catering charges and more",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। 39 Vande Bharat trains will start levying compulsory meal charges from all passengers. Check out which are the trains that are part of the IRCTC’s pilot initiative, catering charges and more",
-      "analysis_hi": "संदर्भ: 39 Vande Bharat trains will start levying compulsory meal charges from all passengers. Check out which are the trains that are part of the IRCTC’s pilot initiative, catering charges and more...\n\nप्रमुख बिंदु:\n• 39 Vande Bharat trains will start levying compulsory meal charges from all passengers\n• Check out which are the trains that are part of the IRCTC’s pilot initiative, catering charges and more\n",
-      "analysis_en": "Reference: 39 Vande Bharat trains will start levying compulsory meal charges from all passengers. Check out which are the trains that are part of the IRCTC’s pilot initiative, catering charges and more...\n\nKey Points:\n• 39 Vande Bharat trains will start levying compulsory meal charges from all passengers\n• Check out which are the trains that are part of the IRCTC’s pilot initiative, catering charges and more\n",
-      "link": "https://www.thehindu.com/news/national/vande-bharat-food-price-train-catering-prices-list-of-39-trains/article71790735.ece"
-    },
-    {
-      "id": "ed74621b53ee",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:50:19+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
-      "title_hi": "Inside Delhi’s ₹1,500-crore secret drug factory: how cartel hid MDMA inside metal pistons to smuggle it to NZ",
-      "summary_en": "Crime Branch busts clandestine synthetic drug laboratory in Chander Vihar; nearly 500 kg of semi-processed drugs seized and four arrested, including three foreign nationals, in what police call India’s biggest-ever MDMA haul",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Crime Branch busts clandestine synthetic drug laboratory in Chander Vihar; nearly 500 kg of semi-processed drugs seized and four arrested, including three foreign nationals, in what police call India’s biggest-ever MDMA haul",
-      "analysis_hi": "संदर्भ: Crime Branch busts clandestine synthetic drug laboratory in Chander Vihar; nearly 500 kg of semi-processed drugs seized and four arrested, including three foreign nationals, in what police call India’s biggest-ever MDMA haul...\n\nप्रमुख बिंदु:\n• Crime Branch busts clandestine synthetic drug laboratory in Chander Vihar; nearly 500 kg of semi-processed drugs seized and four arrested, including three foreign nationals, in what police call India’s biggest-ever MDMA haul\n",
-      "analysis_en": "Reference: Crime Branch busts clandestine synthetic drug laboratory in Chander Vihar; nearly 500 kg of semi-processed drugs seized and four arrested, including three foreign nationals, in what police call India’s biggest-ever MDMA haul...\n\nKey Points:\n• Crime Branch busts clandestine synthetic drug laboratory in Chander Vihar; nearly 500 kg of semi-processed drugs seized and four arrested, including three foreign nationals, in what police call India’s biggest-ever MDMA haul\n",
-      "link": "https://www.thehindu.com/news/national/inside-delhis-1500-crore-secret-drug-factory-how-cartel-hid-mdma-inside-metal-pistons-to-smuggle-it-to-nz/article71790926.ece"
-    },
-    {
-      "id": "84a2a80ae77e",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:49:36+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Orange alert for heavy snowfall in parts of Himachal on December 10-11",
-      "title_hi": "Orange alert for heavy snowfall in parts of Himachal on December 10-11",
-      "summary_en": "Heavy snowfall is very likely in the higher reaches of Chamba, Kangra and Kullu districts and across Lahaul-Spiti, while moderate snowfall is likely in the higher reaches of Mandi, Kinnaur and Shimla districts on Thursday and Friday",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Heavy snowfall is very likely in the higher reaches of Chamba, Kangra and Kullu districts and across Lahaul-Spiti, while moderate snowfall is likely in the higher reaches of Mandi, Kinnaur and Shimla districts on Thursday and Friday",
-      "analysis_hi": "संदर्भ: Heavy snowfall is very likely in the higher reaches of Chamba, Kangra and Kullu districts and across Lahaul-Spiti, while moderate snowfall is likely in the higher reaches of Mandi, Kinnaur and Shimla districts on Thursday and Friday...\n\nप्रमुख बिंदु:\n• Heavy snowfall is very likely in the higher reaches of Chamba, Kangra and Kullu districts and across Lahaul-Spiti, while moderate snowfall is likely in the higher reaches of Mandi, Kinnaur and Shimla districts on Thursday and Friday\n",
-      "analysis_en": "Reference: Heavy snowfall is very likely in the higher reaches of Chamba, Kangra and Kullu districts and across Lahaul-Spiti, while moderate snowfall is likely in the higher reaches of Mandi, Kinnaur and Shimla districts on Thursday and Friday...\n\nKey Points:\n• Heavy snowfall is very likely in the higher reaches of Chamba, Kangra and Kullu districts and across Lahaul-Spiti, while moderate snowfall is likely in the higher reaches of Mandi, Kinnaur and Shimla districts on Thursday and Friday\n",
-      "link": "https://www.thehindu.com/news/national/himachal-pradesh/orange-alert-for-heavy-snowfall-in-parts-of-himachal-on-december-10-11/article71790932.ece"
-    },
-    {
-      "id": "4cba16e6ea88",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:46:34+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "WhatsApp ‘digital arrest’ scam: Fraudsters posing as CBI officials dupe Keralam doctor of ₹1.5 crore",
-      "title_hi": "WhatsApp ‘digital arrest’ scam: Fraudsters posing as CBI officials dupe Keralam doctor of ₹1.5 crore",
-      "summary_en": "Scammers sent messages and made calls to the doctor’s WhatsApp number telling the complainant that a bank account had been opened in the person’s name in Mumbai and was being used for fraudulent activities. Callers claimed that a CBI officer would arrest the doctor in connection with the case",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Scammers sent messages and made calls to the doctor’s WhatsApp number telling the complainant that a bank account had been opened in the person’s name in Mumbai and was being used for fraudulent activities. Callers claimed that a CBI officer would arrest the doctor in connection with the case",
-      "analysis_hi": "संदर्भ: Scammers sent messages and made calls to the doctor’s WhatsApp number telling the complainant that a bank account had been opened in the person’s name in Mumbai and was being used for fraudulent activities. Callers claimed that a CBI officer would arrest the doctor in connection with the case...\n\nप्रमुख बिंदु:\n• Scammers sent messages and made calls to the doctor’s WhatsApp number telling the complainant that a bank account had been opened in the person’s name in Mumbai and was being used for fraudulent activities\n• Callers claimed that a CBI officer would arrest the doctor in connection with the case\n",
-      "analysis_en": "Reference: Scammers sent messages and made calls to the doctor’s WhatsApp number telling the complainant that a bank account had been opened in the person’s name in Mumbai and was being used for fraudulent activities. Callers claimed that a CBI officer would arrest the doctor in connection with the case...\n\nKey Points:\n• Scammers sent messages and made calls to the doctor’s WhatsApp number telling the complainant that a bank account had been opened in the person’s name in Mumbai and was being used for fraudulent activities\n• Callers claimed that a CBI officer would arrest the doctor in connection with the case\n",
-      "link": "https://www.thehindu.com/news/national/kerala/whatsapp-digital-arrest-scam-fraudsters-posing-as-cbi-officials-dupe-keralam-doctor-of-15-crore/article71790050.ece"
-    },
-    {
-      "id": "fe76becea753",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:38:59+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "A day after Keralam passed anti-ragging Bill, police arrest three students in Kannur school assault case",
-      "title_hi": "A day after Keralam passed anti-ragging Bill, police arrest three students in Kannur school assault case",
-      "summary_en": "The three accused students, all aged 18, have been sent to judicial custody. 11 other students, all minors, allegedly involved in the December 1 incident to be produced before Juvenile Justice Board",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The three accused students, all aged 18, have been sent to judicial custody. 11 other students, all minors, allegedly involved in the December 1 incident to be produced before Juvenile Justice Board",
-      "analysis_hi": "संदर्भ: The three accused students, all aged 18, have been sent to judicial custody. 11 other students, all minors, allegedly involved in the December 1 incident to be produced before Juvenile Justice Board...\n\nप्रमुख बिंदु:\n• The three accused students, all aged 18, have been sent to judicial custody\n• 11 other students, all minors, allegedly involved in the December 1 incident to be produced before Juvenile Justice Board\n",
-      "analysis_en": "Reference: The three accused students, all aged 18, have been sent to judicial custody. 11 other students, all minors, allegedly involved in the December 1 incident to be produced before Juvenile Justice Board...\n\nKey Points:\n• The three accused students, all aged 18, have been sent to judicial custody\n• 11 other students, all minors, allegedly involved in the December 1 incident to be produced before Juvenile Justice Board\n",
-      "link": "https://www.thehindu.com/news/national/kerala/a-day-after-keralam-passed-anti-ragging-bill-police-arrest-three-students-in-kannur-school-assault-case/article71790849.ece"
-    },
-    {
-      "id": "7a20344169a4",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:38:39+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "‘Pavilion service’: Surat cops allegedly thrash drug case accused in crackdown",
-      "title_hi": "‘Pavilion service’: Surat cops allegedly thrash drug case accused in crackdown",
-      "summary_en": "Amid intensified action against offenders in drug-related cases, police across Gujarat have resorted to what has popularly been termed a \"half-encounter\", in which an accused person is shot in the leg after allegedly attempting to flee police custody",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Amid intensified action against offenders in drug-related cases, police across Gujarat have resorted to what has popularly been termed a \"half-encounter\", in which an accused person is shot in the leg after allegedly attempting to flee police custody",
-      "analysis_hi": "संदर्भ: Amid intensified action against offenders in drug-related cases, police across Gujarat have resorted to what has popularly been termed a \"half-encounter\", in which an accused person is shot in the leg after allegedly attempting to flee police custody...\n\nप्रमुख बिंदु:\n• Amid intensified action against offenders in drug-related cases, police across Gujarat have resorted to what has popularly been termed a \"half-encounter\", in which an accused person is shot in the leg after allegedly attempting to flee police custody\n",
-      "analysis_en": "Reference: Amid intensified action against offenders in drug-related cases, police across Gujarat have resorted to what has popularly been termed a \"half-encounter\", in which an accused person is shot in the leg after allegedly attempting to flee police custody...\n\nKey Points:\n• Amid intensified action against offenders in drug-related cases, police across Gujarat have resorted to what has popularly been termed a \"half-encounter\", in which an accused person is shot in the leg after allegedly attempting to flee police custody\n",
-      "link": "https://www.thehindu.com/news/national/gujarat/pavilion-service-surat-cops-allegedly-thrash-drug-case-accused-in-crackdown/article71790818.ece"
-    },
-    {
-      "id": "80530b4a5807",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:37:30+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "YSRCP questions Sharmila’s ‘contradictory’ statements on YSR, Jagan cases",
-      "title_hi": "YSRCP questions Sharmila’s ‘contradictory’ statements on YSR, Jagan cases",
-      "summary_en": "MLC Varudu Kalyani challenges the Congress leader to show where YSR’s name figures in the petition filed by advocate Ponnavolu Sudhakar Reddy",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। MLC Varudu Kalyani challenges the Congress leader to show where YSR’s name figures in the petition filed by advocate Ponnavolu Sudhakar Reddy",
-      "analysis_hi": "संदर्भ: MLC Varudu Kalyani challenges the Congress leader to show where YSR’s name figures in the petition filed by advocate Ponnavolu Sudhakar Reddy...\n\nप्रमुख बिंदु:\n• MLC Varudu Kalyani challenges the Congress leader to show where YSR’s name figures in the petition filed by advocate Ponnavolu Sudhakar Reddy\n",
-      "analysis_en": "Reference: MLC Varudu Kalyani challenges the Congress leader to show where YSR’s name figures in the petition filed by advocate Ponnavolu Sudhakar Reddy...\n\nKey Points:\n• MLC Varudu Kalyani challenges the Congress leader to show where YSR’s name figures in the petition filed by advocate Ponnavolu Sudhakar Reddy\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-questions-sharmilas-contradictory-statements-on-ysr-jagan-cases/article71790444.ece"
-    },
-    {
-      "id": "b9b063f866a7",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:37:07+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Government minibuses allowed via landslip-affected Burliar Road",
-      "title_hi": "Government minibuses allowed via landslip-affected Burliar Road",
-      "summary_en": "Rains between October 23 and 25 had caused landslips and widespread damage to infrastructure along the Coonoor-Burliar-Mettupalayam section of the National Highway in Coimbatore and Nilgiris districts.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Rains between October 23 and 25 had caused landslips and widespread damage to infrastructure along the Coonoor-Burliar-Mettupalayam section of the National Highway in Coimbatore and Nilgiris districts.",
-      "analysis_hi": "संदर्भ: Rains between October 23 and 25 had caused landslips and widespread damage to infrastructure along the Coonoor-Burliar-Mettupalayam section of the National Highway in Coimbatore and Nilgiris districts....\n\nप्रमुख बिंदु:\n• Rains between October 23 and 25 had caused landslips and widespread damage to infrastructure along the Coonoor-Burliar-Mettupalayam section of the National Highway in Coimbatore and Nilgiris districts.\n",
-      "analysis_en": "Reference: Rains between October 23 and 25 had caused landslips and widespread damage to infrastructure along the Coonoor-Burliar-Mettupalayam section of the National Highway in Coimbatore and Nilgiris districts....\n\nKey Points:\n• Rains between October 23 and 25 had caused landslips and widespread damage to infrastructure along the Coonoor-Burliar-Mettupalayam section of the National Highway in Coimbatore and Nilgiris districts.\n",
-      "link": "https://www.thehindu.com/news/cities/Coimbatore/government-minibuses-allowed-via-landslip-affected-burliar-road/article71790592.ece"
-    },
-    {
-      "id": "f2b07202b8ff",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:33:41+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "How is Telangana fighting the Nipah virus outbreak? | Explained",
-      "title_hi": "How is Telangana fighting the Nipah virus outbreak? | Explained",
-      "summary_en": "The State Government’s health department has created a protocol to handle the cases. It has also taken a series of steps to identify and contain the cases",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The State सरकार’s स्वास्थ्य department has created a protocol to handle the cases. It has also taken a series of steps to identify and contain the cases",
-      "analysis_hi": "संदर्भ: The State Government’s health department has created a protocol to handle the cases. It has also taken a series of steps to identify and contain the cases...\n\nप्रमुख बिंदु:\n• The State Government’s health department has created a protocol to handle the cases\n• It has also taken a series of steps to identify and contain the cases\n",
-      "analysis_en": "Reference: The State Government’s health department has created a protocol to handle the cases. It has also taken a series of steps to identify and contain the cases...\n\nKey Points:\n• The State Government’s health department has created a protocol to handle the cases\n• It has also taken a series of steps to identify and contain the cases\n",
-      "link": "https://www.thehindu.com/news/national/telangana/how-is-telangana-fighting-the-nipah-virus-outbreak-explained/article71790475.ece"
-    },
-    {
-      "id": "13419600d303",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:33:33+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Drugs, gangsters have trapped Punjab: PM Modi at Moga rally",
-      "title_hi": "Drugs, gangsters have trapped Punjab: PM Modi at Moga rally",
-      "summary_en": "The rally marked the first major show of strength by the SAD and the BJP since they revived their alliance last month",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The rally marked the first major show of strength by the SAD and the BJP since they revived their alliance last month",
-      "analysis_hi": "संदर्भ: The rally marked the first major show of strength by the SAD and the BJP since they revived their alliance last month...\n\nप्रमुख बिंदु:\n• The rally marked the first major show of strength by the SAD and the BJP since they revived their alliance last month\n",
-      "analysis_en": "Reference: The rally marked the first major show of strength by the SAD and the BJP since they revived their alliance last month...\n\nKey Points:\n• The rally marked the first major show of strength by the SAD and the BJP since they revived their alliance last month\n",
-      "link": "https://www.thehindu.com/news/national/punjab/pm-modi-moga-rally-bjp-sad-2027-polls-alliance/article71790909.ece"
-    },
-    {
-      "id": "cb3830552293",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:31:30+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Sanskrit varsity row: Suspended students reject ‘peace bond’, to challenge Kerala HC verdict in Supreme Court",
-      "title_hi": "Sanskrit varsity row: Suspended students reject ‘peace bond’, to challenge Kerala HC verdict in Supreme Court",
-      "summary_en": "The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension",
-      "analysis_hi": "संदर्भ: The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension...\n\nप्रमुख बिंदु:\n• The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension\n",
-      "analysis_en": "Reference: The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension...\n\nKey Points:\n• The affected students, affiliated with SFI, have rejected university Syndicate’s proposal of giving a written undertaking stating they will not repeat any act of misconduct and have reiterated their demand for unconditional revocation of their suspension\n",
-      "link": "https://www.thehindu.com/news/national/kerala/sanskrit-varsity-row-suspended-students-reject-peace-bond-to-challenge-kerala-hc-verdict-in-supreme-court/article71790652.ece"
-    },
-    {
-      "id": "f7e60b66567b",
-      "date": "08 Dec 2026",
-      "iso_date": "2026-12-08T10:28:48+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Pakistani troops said to have been deployed in Yemen: MEA to Parliamentary panel",
-      "title_hi": "Pakistani troops said to have been deployed in Yemen: MEA to Parliamentary panel",
-      "summary_en": "The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for defence-industrial cooperation and joint production",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for रक्षा-industrial cooperation and joint production",
-      "analysis_hi": "संदर्भ: The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for defence-industrial cooperation and joint production...\n\nप्रमुख बिंदु:\n• The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for defence-industrial cooperation and joint production\n",
-      "analysis_en": "Reference: The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for defence-industrial cooperation and joint production...\n\nKey Points:\n• The MEA said Qatar, Pakistan, Türkiye and Indonesia signed the Badr Memorandum of Understanding in Doha on October 21 and the pact is primarily a framework for defence-industrial cooperation and joint production\n",
-      "link": "https://www.thehindu.com/news/national/pakistani-troops-said-to-have-been-deployed-in-yemen-mea-to-parliamentary-panel/article71790888.ece"
     }
   ]
 }
