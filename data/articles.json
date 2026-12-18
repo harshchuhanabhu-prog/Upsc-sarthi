@@ -1,8 +1,36 @@
 {
-  "last_updated": "2026-12-18T05:41:05.381979+00:00",
-  "last_updated_ist": "18 December 2026, 11:11 AM IST",
+  "last_updated": "2026-12-18T05:44:38.039081+00:00",
+  "last_updated_ist": "18 December 2026, 11:14 AM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "f58f1e79ec17",
+      "date": "18 Dec 2026",
+      "iso_date": "2026-12-18T05:38:05+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
+      "title_hi": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
+      "summary_en": "Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation",
+      "analysis_hi": "संदर्भ: Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation...\n\nप्रमुख बिंदु:\n• Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation\n",
+      "analysis_en": "Reference: Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation...\n\nKey Points:\n• Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation\n",
+      "link": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece"
+    },
     {
       "id": "3d0fa9145b00",
       "date": "18 Dec 2026",
@@ -539,34 +567,6 @@
       "analysis_hi": "संदर्भ: The Congress leader said the inflation created by the Modi government will ensure the New Year will be anything but happy...\n\nप्रमुख बिंदु:\n• The Congress leader said the inflation created by the Modi government will ensure the New Year will be anything but happy\n",
       "analysis_en": "Reference: The Congress leader said the inflation created by the Modi government will ensure the New Year will be anything but happy...\n\nKey Points:\n• The Congress leader said the inflation created by the Modi government will ensure the New Year will be anything but happy\n",
       "link": "https://www.thehindu.com/news/national/inflation-reaching-monstrous-levels-event-jeevi-pm-serving-us-interests-congress/article71829807.ece"
-    },
-    {
-      "id": "e0f4428e70f7",
-      "date": "18 Dec 2026",
-      "iso_date": "2026-12-18T04:32:53+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
-      "title_hi": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
-      "summary_en": "‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ‘We do not want any recurrence of the incident and will work 100 % for the safety and सुरक्षा of the mines,’ the Minister said",
-      "analysis_hi": "संदर्भ: ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said...\n\nप्रमुख बिंदु:\n• ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said\n",
-      "analysis_en": "Reference: ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said...\n\nKey Points:\n• ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said\n",
-      "link": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
     },
     {
       "id": "2643b48ab85c",
@@ -1133,6 +1133,34 @@
       "analysis_hi": "संदर्भ: The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment...\n\nप्रमुख बिंदु:\n• The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment\n",
       "analysis_en": "Reference: The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment...\n\nKey Points:\n• The cost of consultations, investigations, and medicines continues to keep routine healthcare out of reach for many households, forcing people to accept no or under-diagnosis and treatment\n",
       "link": "https://www.thehindu.com/news/national/hospitalisation-cover-expands-but-routine-healthcare-remains-unaffordable-for-many/article71807804.ece"
+    },
+    {
+      "id": "e0f4428e70f7",
+      "date": "18 Dec 2026",
+      "iso_date": "2026-12-18T04:32:53+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
+      "title_hi": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
+      "summary_en": "‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ‘We do not want any recurrence of the incident and will work 100 % for the safety and सुरक्षा of the mines,’ the Minister said",
+      "analysis_hi": "संदर्भ: ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said...\n\nप्रमुख बिंदु:\n• ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said\n",
+      "analysis_en": "Reference: ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said...\n\nKey Points:\n• ‘We do not want any recurrence of the incident and will work 100 % for the safety and security of the mines,’ the Minister said\n",
+      "link": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece"
     },
     {
       "id": "e299f719b629",
@@ -5641,34 +5669,6 @@
       "analysis_hi": "संदर्भ: Leopard found dead in Chamarajanagar district...\n\nप्रमुख बिंदु:\n• Leopard found dead in Chamarajanagar district\n",
       "analysis_en": "Reference: Leopard found dead in Chamarajanagar district...\n\nKey Points:\n• Leopard found dead in Chamarajanagar district\n",
       "link": "https://www.thehindu.com/news/national/karnataka/leopard-found-dead-in-chamarajanagar-district/article71807125.ece"
-    },
-    {
-      "id": "8133a9fbcec0",
-      "date": "12 Dec 2026",
-      "iso_date": "2026-12-12T14:33:39+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
-      "title_hi": "Govt. aiming to generate 20 lakh job opportunities across A.P., says Minister",
-      "summary_en": "Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability",
-      "analysis_hi": "संदर्भ: Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability...\n\nप्रमुख बिंदु:\n• Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P\n• Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability\n",
-      "analysis_en": "Reference: Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P. Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability...\n\nKey Points:\n• Laying the foundation stone NAC training centre being built at a cost of ₹4.20 crore, P\n• Narayana says the proposed training centre is being designed to provide high-quality skill training that enhances youth employability\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/govt-aiming-to-generate-20-lakh-job-opportunities-across-ap-says-minister/article71807687.ece"
     }
   ]
 }
