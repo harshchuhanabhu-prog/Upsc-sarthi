@@ -1,8 +1,65 @@
 {
-  "last_updated": "2026-12-22T06:53:08.211456+00:00",
-  "last_updated_ist": "22 December 2026, 12:23 PM IST",
+  "last_updated": "2026-12-22T06:55:17.414399+00:00",
+  "last_updated_ist": "22 December 2026, 12:25 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "36b83aa81fb8",
+      "date": "22 Dec 2026",
+      "iso_date": "2026-12-22T06:51:25+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
+      "title_hi": "Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
+      "summary_en": "The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor",
+      "analysis_hi": "संदर्भ: The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor...\n\nप्रमुख बिंदु:\n• The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor\n",
+      "analysis_en": "Reference: The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor...\n\nKey Points:\n• The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece"
+    },
+    {
+      "id": "e9058bac4bc7",
+      "date": "22 Dec 2026",
+      "iso_date": "2026-12-22T06:49:58+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Crop failure pushes farmer to end life in Thanjavur district",
+      "title_hi": "Crop failure pushes farmer to end life in Thanjavur district",
+      "summary_en": "Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region",
+      "analysis_hi": "संदर्भ: Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region...\n\nप्रमुख बिंदु:\n• Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region\n",
+      "analysis_en": "Reference: Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region...\n\nKey Points:\n• Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece"
+    },
     {
       "id": "6d5d2b2ff31b",
       "date": "22 Dec 2026",
@@ -516,62 +573,6 @@
       "analysis_hi": "संदर्भ: He accused the govt. of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer...\n\nप्रमुख बिंदु:\n• of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer\n",
       "analysis_en": "Reference: He accused the govt. of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer...\n\nKey Points:\n• of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer\n",
       "link": "https://www.thehindu.com/news/national/tamil-nadu/law-and-order-has-collapsed-in-tamil-nadu-under-tvk-rule-ttv-dhinakaran/article71772284.ece"
-    },
-    {
-      "id": "e3873e9a96aa",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:32:34+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Kallakurichi sexual harassment case: TVK MLA’s bail petition rejected",
-      "title_hi": "Kallakurichi sexual harassment case: TVK MLA’s bail petition rejected",
-      "summary_en": "He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer",
-      "analysis_hi": "संदर्भ: He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer...\n\nप्रमुख बिंदु:\n• He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer\n",
-      "analysis_en": "Reference: He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer...\n\nKey Points:\n• He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mlas-bail-petition-rejected/article71773261.ece"
-    },
-    {
-      "id": "026963c57a16",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:29:23+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
-      "title_hi": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
-      "summary_en": "While data wasn’t compromised, public access to weather information continues to be affected",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While data wasn’t compromised, public access to weather information continues to be affected",
-      "analysis_hi": "संदर्भ: While data wasn’t compromised, public access to weather information continues to be affected...\n\nप्रमुख बिंदु:\n• While data wasn’t compromised, public access to weather information continues to be affected\n",
-      "analysis_en": "Reference: While data wasn’t compromised, public access to weather information continues to be affected...\n\nKey Points:\n• While data wasn’t compromised, public access to weather information continues to be affected\n",
-      "link": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
     },
     {
       "id": "3c54274f6860",
@@ -1109,6 +1110,62 @@
       "analysis_hi": "संदर्भ: Commerce Secretary Rajesh Agrawal said that the U.S. is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement...\n\nप्रमुख बिंदु:\n• Commerce Secretary Rajesh Agrawal said that the U.S\n• is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement\n",
       "analysis_en": "Reference: Commerce Secretary Rajesh Agrawal said that the U.S. is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement...\n\nKey Points:\n• Commerce Secretary Rajesh Agrawal said that the U.S\n• is still finalising its tariff structure and is implementing executive tariffs over and above the most-favoured nation (MFN) tariffs that all trading countries implement\n",
       "link": "https://www.thehindu.com/business/Economy/indias-sustained-comparative-advantage-to-remain-even-if-us-changes-base-tariffs-commerce-secretary/article71818377.ece"
+    },
+    {
+      "id": "e3873e9a96aa",
+      "date": "22 Dec 2026",
+      "iso_date": "2026-12-22T05:32:34+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Kallakurichi sexual harassment case: TVK MLA’s bail petition rejected",
+      "title_hi": "Kallakurichi sexual harassment case: TVK MLA’s bail petition rejected",
+      "summary_en": "He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer",
+      "analysis_hi": "संदर्भ: He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer...\n\nप्रमुख बिंदु:\n• He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer\n",
+      "analysis_en": "Reference: He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer...\n\nKey Points:\n• He was arrested from his residence in Kallakurichi on November 27 for allegedly making inappropriate advances and comments to an IAS officer\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/kallakurichi-tvk-mlas-bail-petition-rejected/article71773261.ece"
+    },
+    {
+      "id": "026963c57a16",
+      "date": "22 Dec 2026",
+      "iso_date": "2026-12-22T05:29:23+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
+      "title_hi": "IMD confirms its websites were malfunctioning over a week due to 'cyber attack'",
+      "summary_en": "While data wasn’t compromised, public access to weather information continues to be affected",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While data wasn’t compromised, public access to weather information continues to be affected",
+      "analysis_hi": "संदर्भ: While data wasn’t compromised, public access to weather information continues to be affected...\n\nप्रमुख बिंदु:\n• While data wasn’t compromised, public access to weather information continues to be affected\n",
+      "analysis_en": "Reference: While data wasn’t compromised, public access to weather information continues to be affected...\n\nKey Points:\n• While data wasn’t compromised, public access to weather information continues to be affected\n",
+      "link": "https://www.thehindu.com/news/national/imd-website-cyber-attack-updates/article71843869.ece"
     },
     {
       "id": "bf99b37b9c5a",
@@ -5627,63 +5684,6 @@
       "analysis_hi": "संदर्भ: AIADMK leader accuses govt. of having “pushed Tamil Nadu’s economy and industry to rock bottom”...\n\nप्रमुख बिंदु:\n• of having “pushed Tamil Nadu’s economy and industry to rock bottom”\n",
       "analysis_en": "Reference: AIADMK leader accuses govt. of having “pushed Tamil Nadu’s economy and industry to rock bottom”...\n\nKey Points:\n• of having “pushed Tamil Nadu’s economy and industry to rock bottom”\n",
       "link": "https://www.thehindu.com/news/national/tamil-nadu/palaniswami-slams-tvk-regime-over-lack-of-economic-growth-of-tn/article71819375.ece"
-    },
-    {
-      "id": "06874dee23e3",
-      "date": "15 Dec 2026",
-      "iso_date": "2026-12-15T18:37:32+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Bengaluru City Chief Police Commissioner conducts surprise inspection by riding pillion to assess on the ground issues, enforcement challenges and night patrolling",
-      "title_hi": "Bengaluru City Chief Police Commissioner conducts surprise inspection by riding pillion to assess on the ground issues, enforcement challenges and night patrolling",
-      "summary_en": "The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The inspection is carried out to review of सुरक्षा arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs",
-      "analysis_hi": "संदर्भ: The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs...\n\nप्रमुख बिंदु:\n• The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs\n",
-      "analysis_en": "Reference: The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs...\n\nKey Points:\n• The inspection is carried out to review of security arrangement in sensitive and isolated areas, enforcement of prescribed closing hours for shops, bars and pubs\n",
-      "link": "https://www.thehindu.com/news/cities/bangalore/bengaluru-city-police-commissioner-conducts-surprise-inspection-by-riding-pillion-to-assess-on-the-ground-issues-enforcement-challenges-and-night-patrolling/article71817691.ece"
-    },
-    {
-      "id": "7d37812b061d",
-      "date": "15 Dec 2026",
-      "iso_date": "2026-12-15T18:35:24+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
-      "title_hi": "Initiative to record cause of every death in T.N. to be expanded in a phased manner",
-      "summary_en": "Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says स्वास्थ्य Minister",
-      "analysis_hi": "संदर्भ: Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister...\n\nप्रमुख बिंदु:\n• Tamil Nadu has achieved 100% registration of deaths\n• However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister\n",
-      "analysis_en": "Reference: Tamil Nadu has achieved 100% registration of deaths. However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister...\n\nKey Points:\n• Tamil Nadu has achieved 100% registration of deaths\n• However, in 2025, only about 40% had a medically-certified cause of death, says Health Minister\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/initiative-to-record-cause-of-every-death-in-tn-to-be-expanded-in-a-phased-manner/article71818366.ece"
     }
   ]
 }
