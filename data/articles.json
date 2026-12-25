@@ -1,8 +1,122 @@
 {
-  "last_updated": "2026-12-25T06:37:24.356755+00:00",
-  "last_updated_ist": "25 December 2026, 12:07 PM IST",
+  "last_updated": "2026-12-25T06:43:47.790173+00:00",
+  "last_updated_ist": "25 December 2026, 12:13 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "3ae5a97b0384",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:39:04+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+      "title_hi": "Centre raises job guarantee to 175 days in drought-hit areas of five States",
+      "summary_en": "The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra",
+      "analysis_hi": "संदर्भ: The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra...\n\nप्रमुख बिंदु:\n• The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra\n",
+      "analysis_en": "Reference: The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra...\n\nKey Points:\n• The move comes days after a study reported a decline in rural employment in over 70% of gram panchayats analysed in drought-affected areas of Maharashtra\n",
+      "link": "https://www.thehindu.com/news/national/centre-raises-job-guarantee-to-175-days-in-drought-hit-areas-of-five-states/article71853653.ece"
+    },
+    {
+      "id": "c7558295aeea",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:35:22+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Changing City: The bridge Navi Mumbai has waited years for could finally open this week",
+      "title_hi": "Changing City: The bridge Navi Mumbai has waited years for could finally open this week",
+      "summary_en": "Changing City: The bridge Navi Mumbai has waited years for could finally open this week",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Changing City: The bridge Navi Mumbai has waited years for could finally open this week",
+      "analysis_hi": "संदर्भ: Changing City: The bridge Navi Mumbai has waited years for could finally open this week...\n\nप्रमुख बिंदु:\n• Changing City: The bridge Navi Mumbai has waited years for could finally open this week\n",
+      "analysis_en": "Reference: Changing City: The bridge Navi Mumbai has waited years for could finally open this week...\n\nKey Points:\n• Changing City: The bridge Navi Mumbai has waited years for could finally open this week\n",
+      "link": "https://indianexpress.com/article/cities/mumbai/kharghar-taloja-connector-navi-mumbai-bridge-opens-this-week-11020620/"
+    },
+    {
+      "id": "c577580d754a",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:34:45+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines",
+      "title_hi": "Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines",
+      "summary_en": "Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines",
+      "analysis_hi": "संदर्भ: Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines...\n\nप्रमुख बिंदु:\n• Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines\n",
+      "analysis_en": "Reference: Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines...\n\nKey Points:\n• Jantar Mantar restoration drags on for 16 years, Centre sets fresh deadlines\n",
+      "link": "https://indianexpress.com/article/cities/delhi/jantar-mantar-restoration-delhi-high-court-revised-deadlines-asi-marble-row-11020614/"
+    },
+    {
+      "id": "30158cf5cf63",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:34:34+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
+      "title_hi": "Former BJP MLA, 11 other Hindu activists acquitted in 2006 Muzaffarnagar vandalism case",
+      "summary_en": "Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case",
+      "analysis_hi": "संदर्भ: Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case...\n\nप्रमुख बिंदु:\n• Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case\n",
+      "analysis_en": "Reference: Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case...\n\nKey Points:\n• Magistrate Devendra Singh Faujdar acquitted all the accused, observing that the prosecution had failed to prove its case\n",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/former-bjp-mla-11-other-hindu-activists-acquitted-in-2006-muzaffarnagar-vandalism-case/article71855763.ece"
+    },
     {
       "id": "6e68ba3a8ccf",
       "date": "25 Dec 2026",
@@ -89,6 +203,35 @@
       "link": "https://www.thehindu.com/news/cities/Delhi/delhi-wakes-up-to-foggy-christmas-morning-air-quality-very-poor/article71855760.ece"
     },
     {
+      "id": "298dabca4812",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:30:48+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+      "title_hi": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+      "summary_en": "3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket",
+      "analysis_hi": "संदर्भ: 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket...\n\nप्रमुख बिंदु:\n• 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket\n",
+      "analysis_en": "Reference: 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket...\n\nKey Points:\n• 3 interview rounds, then a Rs 36,000 demand: Inside India’s job scam racket\n",
+      "link": "https://indianexpress.com/article/technology/inside-india-job-scam-racket-the-safe-side-11019699/"
+    },
+    {
       "id": "27c9a9f43f79",
       "date": "25 Dec 2026",
       "iso_date": "2026-12-25T06:30:31+00:00",
@@ -144,6 +287,35 @@
       "analysis_hi": "संदर्भ: Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion...\n\nप्रमुख बिंदु:\n• Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion\n",
       "analysis_en": "Reference: Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion...\n\nKey Points:\n• Madhya Pradesh Chief Minister Mohan Yadav and SSB Director General Sanjay Singhal were among the other dignitaries present on the occasion\n",
       "link": "https://www.thehindu.com/news/national/madhya-pradesh/63rd-raising-day-ceremony-amit-shah-sashastra-seema-bal/article71855752.ece"
+    },
+    {
+      "id": "3b65d808e52e",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:24:05+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+      "title_hi": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+      "summary_en": "Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today",
+      "analysis_hi": "संदर्भ: Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today...\n\nप्रमुख बिंदु:\n• Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today\n",
+      "analysis_en": "Reference: Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today...\n\nKey Points:\n• Hosting Olympics needs venues & money… winning needs a 10-year-old being coached well today\n",
+      "link": "https://indianexpress.com/article/sports/tejaswin-shankar-indian-athletics-roadmap-coaching-2036-olympics-11020613/"
     },
     {
       "id": "1158d53d6952",
@@ -203,6 +375,34 @@
       "link": "https://www.thehindu.com/news/national/karnataka/anganwadi-workers-warn-of-shutdown-in-karnataka-if-demands-are-not-met/article71852638.ece"
     },
     {
+      "id": "83d0ec12ea95",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:17:20+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
+      "title_hi": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
+      "summary_en": "Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Flights to and from Srinagar airport cancelled as snow blankets Kashmir",
+      "analysis_hi": "संदर्भ: Flights to and from Srinagar airport cancelled as snow blankets Kashmir...\n\nप्रमुख बिंदु:\n• Flights to and from Srinagar airport cancelled as snow blankets Kashmir\n",
+      "analysis_en": "Reference: Flights to and from Srinagar airport cancelled as snow blankets Kashmir...\n\nKey Points:\n• Flights to and from Srinagar airport cancelled as snow blankets Kashmir\n",
+      "link": "https://indianexpress.com/article/india/flights-srinagar-airport-cancelled-snow-blankets-kashmir-11020610/"
+    },
+    {
       "id": "490d4073bbcf",
       "date": "25 Dec 2026",
       "iso_date": "2026-12-25T06:16:27+00:00",
@@ -230,6 +430,91 @@
       "analysis_hi": "संदर्भ: The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress...\n\nप्रमुख बिंदु:\n• The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress\n",
       "analysis_en": "Reference: The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress...\n\nKey Points:\n• The proposed legislation seeks to establish a legal right for every farmer to receive a guaranteed MSP for crops and agricultural produce, along with provisions for related matters, according to a statement issued by the Haryana Congress\n",
       "link": "https://www.thehindu.com/news/national/haryana/haryana-congress-mps-introduce-bill-seeking-legal-guarantee-for-msp/article71853507.ece"
+    },
+    {
+      "id": "7185a47728aa",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:15:49+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Indian number, Cambodian fraudster: How scammers trick you into taking their calls",
+      "title_hi": "Indian number, Cambodian fraudster: How scammers trick you into taking their calls",
+      "summary_en": "Indian number, Cambodian fraudster: How scammers trick you into taking their calls",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Indian number, Cambodian fraudster: How scammers trick you into taking their calls",
+      "analysis_hi": "संदर्भ: Indian number, Cambodian fraudster: How scammers trick you into taking their calls...\n\nप्रमुख बिंदु:\n• Indian number, Cambodian fraudster: How scammers trick you into taking their calls\n",
+      "analysis_en": "Reference: Indian number, Cambodian fraudster: How scammers trick you into taking their calls...\n\nKey Points:\n• Indian number, Cambodian fraudster: How scammers trick you into taking their calls\n",
+      "link": "https://indianexpress.com/article/cities/mumbai/indian-number-cambodian-fraudster-mumbai-police-scammer-calls-11020599/"
+    },
+    {
+      "id": "1f7b384c7571",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:08:06+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "AI for people with vision loss: ‘Make it dependable, don’t make us dependent’",
+      "title_hi": "AI for people with vision loss: ‘Make it dependable, don’t make us dependent’",
+      "summary_en": "AI for people with vision loss: ‘Make it dependable, don’t make us dependent’",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। AI for people with vision loss: ‘Make it dependable, don’t make us dependent’",
+      "analysis_hi": "संदर्भ: AI for people with vision loss: ‘Make it dependable, don’t make us dependent’...\n\nप्रमुख बिंदु:\n• AI for people with vision loss: ‘Make it dependable, don’t make us dependent’\n",
+      "analysis_en": "Reference: AI for people with vision loss: ‘Make it dependable, don’t make us dependent’...\n\nKey Points:\n• AI for people with vision loss: ‘Make it dependable, don’t make us dependent’\n",
+      "link": "https://indianexpress.com/article/cities/ahmedabad/ai-for-people-with-vision-loss-make-it-dependable-dont-make-us-dependent-11020595/"
+    },
+    {
+      "id": "63f3113b0800",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T06:06:30+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed",
+      "title_hi": "Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed",
+      "summary_en": "Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed",
+      "analysis_hi": "संदर्भ: Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed...\n\nप्रमुख बिंदु:\n• Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed\n",
+      "analysis_en": "Reference: Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed...\n\nKey Points:\n• Delhi sees dense fog on Christmas, AQI in ‘very poor’ category; 44 trains delayed\n",
+      "link": "https://indianexpress.com/article/india/delhi-christmas-yellow-fog-alert-44-trains-delayed-amritsar-flights-cancelled-aqi-357-11020495/"
     },
     {
       "id": "dda86da9f68b",
@@ -317,6 +602,35 @@
       "link": "https://www.thehindu.com/news/national/bihar/army-jawan-stabbed-to-death-following-road-rage-incident-in-bihar/article71852698.ece"
     },
     {
+      "id": "c968e2c14b53",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:46:33+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+      "title_hi": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+      "summary_en": "To boost West Bengal manufacturing, ADB calls for $21-billion policy push",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। To boost West Bengal manufacturing, ADB calls for $21-billion नीति push",
+      "analysis_hi": "संदर्भ: To boost West Bengal manufacturing, ADB calls for $21-billion policy push...\n\nप्रमुख बिंदु:\n• To boost West Bengal manufacturing, ADB calls for $21-billion policy push\n",
+      "analysis_en": "Reference: To boost West Bengal manufacturing, ADB calls for $21-billion policy push...\n\nKey Points:\n• To boost West Bengal manufacturing, ADB calls for $21-billion policy push\n",
+      "link": "https://indianexpress.com/article/business/west-bengal-manufacturing-adb-calls-policy-push-11020569/"
+    },
+    {
       "id": "0238ed32e90a",
       "date": "25 Dec 2026",
       "iso_date": "2026-12-25T05:43:38+00:00",
@@ -343,6 +657,34 @@
       "analysis_hi": "संदर्भ: Earlier, in November 2026, the CBI had brought back Sourabh Chandrakar, the promoter of the syndicate, from Oman...\n\nप्रमुख बिंदु:\n• Earlier, in November 2026, the CBI had brought back Sourabh Chandrakar, the promoter of the syndicate, from Oman\n",
       "analysis_en": "Reference: Earlier, in November 2026, the CBI had brought back Sourabh Chandrakar, the promoter of the syndicate, from Oman...\n\nKey Points:\n• Earlier, in November 2026, the CBI had brought back Sourabh Chandrakar, the promoter of the syndicate, from Oman\n",
       "link": "https://www.thehindu.com/news/national/mahadev-app-betting-case-cbi-brings-back-key-accused-anil-agrawal-from-dubai/article71855680.ece"
+    },
+    {
+      "id": "293fa611d59f",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:32:09+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’",
+      "title_hi": "Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’",
+      "summary_en": "Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’",
+      "analysis_hi": "संदर्भ: Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’...\n\nप्रमुख बिंदु:\n• Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’\n",
+      "analysis_en": "Reference: Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’...\n\nKey Points:\n• Bulldozers at centre of BJP campaign in UP: ‘Mafia par loha yeh garam hai’\n",
+      "link": "https://indianexpress.com/article/india/bulldozers-at-centre-of-bjp-campaign-in-up-mafia-par-loha-yeh-garam-hai-11020541/"
     },
     {
       "id": "377c6551b02d",
@@ -372,6 +714,64 @@
       "analysis_hi": "संदर्भ: The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment...\n\nप्रमुख बिंदु:\n• The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment\n",
       "analysis_en": "Reference: The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment...\n\nKey Points:\n• The institute is currently using 133.66 acres of the 301 acres allotted in March 2011 due to encroachment\n",
       "link": "https://www.thehindu.com/news/national/arunachal-pradesh/high-court-orders-demarcation-of-arunachal-nit-land-within-a-month/article71853204.ece"
+    },
+    {
+      "id": "78a231be7a58",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:31:13+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him",
+      "title_hi": "Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him",
+      "summary_en": "Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him",
+      "analysis_hi": "संदर्भ: Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him...\n\nप्रमुख बिंदु:\n• Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him\n",
+      "analysis_en": "Reference: Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him...\n\nKey Points:\n• Who was Santa Claus before he became Christmas’s favourite gift-giver, and why some still don’t like him\n",
+      "link": "https://indianexpress.com/article/explained/explained-culture/santa-claus-christmas-gifts-legends-origins-11020538/"
+    },
+    {
+      "id": "ed74226f29b8",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:30:33+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "A taste of Goa at Christmas: Story behind the festive Kuswar platter",
+      "title_hi": "A taste of Goa at Christmas: Story behind the festive Kuswar platter",
+      "summary_en": "A taste of Goa at Christmas: Story behind the festive Kuswar platter",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A taste of Goa at Christmas: Story behind the festive Kuswar platter",
+      "analysis_hi": "संदर्भ: A taste of Goa at Christmas: Story behind the festive Kuswar platter...\n\nप्रमुख बिंदु:\n• A taste of Goa at Christmas: Story behind the festive Kuswar platter\n",
+      "analysis_en": "Reference: A taste of Goa at Christmas: Story behind the festive Kuswar platter...\n\nKey Points:\n• A taste of Goa at Christmas: Story behind the festive Kuswar platter\n",
+      "link": "https://indianexpress.com/article/lifestyle/food-wine/a-taste-of-goa-at-christmas-story-behind-the-festive-kuswar-platter-11019138/"
     },
     {
       "id": "f4831bbb07ee",
@@ -461,39 +861,39 @@
       "link": "https://www.thehindu.com/news/national/andhra-pradesh/eight-injured-as-bat-scare-triggers-bus-accident-in-annamayya-district/article71852763.ece"
     },
     {
-      "id": "12829a82a251",
+      "id": "759073448797",
       "date": "25 Dec 2026",
-      "iso_date": "2026-12-25T05:21:39+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
+      "iso_date": "2026-12-25T05:21:47+00:00",
+      "category": "environment",
+      "source": "Indian Express",
       "importance": "Medium",
       "gs_papers": [
         "GS-3",
         "GS-1"
       ],
       "subjects": [
-        "Science & Tech"
+        "Environment"
       ],
       "prelims": true,
       "mains": true,
       "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
       ],
-      "title_en": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
-      "title_hi": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
-      "summary_en": "Priyanka says this is \"regressive behaviour\" which is against the nation and society",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Priyanka says this is \"regressive behaviour\" which is against the nation and society",
-      "analysis_hi": "संदर्भ: Priyanka says this is \"regressive behaviour\" which is against the nation and society...\n\nप्रमुख बिंदु:\n• Priyanka says this is \"regressive behaviour\" which is against the nation and society\n",
-      "analysis_en": "Reference: Priyanka says this is \"regressive behaviour\" which is against the nation and society...\n\nKey Points:\n• Priyanka says this is \"regressive behaviour\" which is against the nation and society\n",
-      "link": "https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece"
+      "title_en": "CBI brings back Mahadev betting syndicate’s tech chief from Dubai",
+      "title_hi": "CBI brings back Mahadev betting syndicate’s tech chief from Dubai",
+      "summary_en": "CBI brings back Mahadev betting syndicate’s tech chief from Dubai",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CBI brings back Mahadev betting syndicate’s tech chief from Dubai",
+      "analysis_hi": "संदर्भ: CBI brings back Mahadev betting syndicate’s tech chief from Dubai...\n\nप्रमुख बिंदु:\n• CBI brings back Mahadev betting syndicate’s tech chief from Dubai\n",
+      "analysis_en": "Reference: CBI brings back Mahadev betting syndicate’s tech chief from Dubai...\n\nKey Points:\n• CBI brings back Mahadev betting syndicate’s tech chief from Dubai\n",
+      "link": "https://indianexpress.com/article/india/cbi-mahadev-app-betting-accused-anil-agrawal-dubai-11020566/"
     },
     {
-      "id": "3a24a284efa4",
+      "id": "51b64202df58",
       "date": "25 Dec 2026",
-      "iso_date": "2026-12-25T05:16:37+00:00",
+      "iso_date": "2026-12-25T05:13:29+00:00",
       "category": "polity",
-      "source": "The Hindu",
+      "source": "Indian Express",
       "importance": "Medium",
       "gs_papers": [
         "GS-2"
@@ -509,13 +909,71 @@
         "GS-2: Parliament and State legislatures",
         "GS-2: Separation of powers between various organs"
       ],
-      "title_en": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
-      "title_hi": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
-      "summary_en": "While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
-      "analysis_hi": "संदर्भ: While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices...\n\nप्रमुख बिंदु:\n• While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices\n",
-      "analysis_en": "Reference: While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices...\n\nKey Points:\n• While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices\n",
-      "link": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece"
+      "title_en": "Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says",
+      "title_hi": "Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says",
+      "summary_en": "Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says",
+      "analysis_hi": "संदर्भ: Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says...\n\nप्रमुख बिंदु:\n• Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says\n",
+      "analysis_en": "Reference: Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says...\n\nKey Points:\n• Want to switch off Instagram, YouTube algorithms? What India’s new online safety proposal says\n",
+      "link": "https://indianexpress.com/article/explained/explained-sci-tech/india-sweeping-online-safety-proposals-details-11020500/"
+    },
+    {
+      "id": "a7548a97e2aa",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:01:16+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+      "title_hi": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+      "summary_en": "‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement",
+      "analysis_hi": "संदर्भ: ‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement...\n\nप्रमुख बिंदु:\n• ‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement\n",
+      "analysis_en": "Reference: ‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement...\n\nKey Points:\n• ‘An amazing opportunity commercially’: Marsh on PSL deal and IPL retirement\n",
+      "link": "https://indianexpress.com/article/sports/cricket/mitchell-marsh-psl-deal-ipl-retirement-amazing-money-11020514/"
+    },
+    {
+      "id": "5ff378f7f425",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T04:57:29+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+      "title_hi": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+      "summary_en": "‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad",
+      "analysis_hi": "संदर्भ: ‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad...\n\nप्रमुख बिंदु:\n• ‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad\n",
+      "analysis_en": "Reference: ‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad...\n\nKey Points:\n• ‘Has to play with some authority to validate his selection’: Mohit Sharma on Ruturaj Gaikwad\n",
+      "link": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/"
     },
     {
       "id": "1a103a1d45d7",
@@ -973,6 +1431,63 @@
       "analysis_hi": "संदर्भ: With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral....\n\nप्रमुख बिंदु:\n• With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.\n",
       "analysis_en": "Reference: With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral....\n\nKey Points:\n• With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.\n",
       "link": "https://www.thehindu.com/business/Economy/how-many-credit-cards-should-you-have/article71837353.ece"
+    },
+    {
+      "id": "12829a82a251",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:21:39+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
+      "title_hi": "Proud to be considered impure by BJP-RSS, says Rahul on ‘purification’ ritual",
+      "summary_en": "Priyanka says this is \"regressive behaviour\" which is against the nation and society",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Priyanka says this is \"regressive behaviour\" which is against the nation and society",
+      "analysis_hi": "संदर्भ: Priyanka says this is \"regressive behaviour\" which is against the nation and society...\n\nप्रमुख बिंदु:\n• Priyanka says this is \"regressive behaviour\" which is against the nation and society\n",
+      "analysis_en": "Reference: Priyanka says this is \"regressive behaviour\" which is against the nation and society...\n\nKey Points:\n• Priyanka says this is \"regressive behaviour\" which is against the nation and society\n",
+      "link": "https://www.thehindu.com/news/national/proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purification-ritual/article71853900.ece"
+    },
+    {
+      "id": "3a24a284efa4",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T05:16:37+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+      "title_hi": "GST law amendment to validate bunched SCNs will remove ambiguity due to conflicting rulings: FM",
+      "summary_en": "While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices",
+      "analysis_hi": "संदर्भ: While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices...\n\nप्रमुख बिंदु:\n• While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices\n",
+      "analysis_en": "Reference: While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices...\n\nKey Points:\n• While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices\n",
+      "link": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece"
     },
     {
       "id": "ff37f72b6876",
@@ -5185,517 +5700,6 @@
       "analysis_hi": "संदर्भ: Preliminary investigation revealed that he was under the influence of an intoxicant when he committed the act, police said...\n\nप्रमुख बिंदु:\n• Preliminary investigation revealed that he was under the influence of an intoxicant when he committed the act, police said\n",
       "analysis_en": "Reference: Preliminary investigation revealed that he was under the influence of an intoxicant when he committed the act, police said...\n\nKey Points:\n• Preliminary investigation revealed that he was under the influence of an intoxicant when he committed the act, police said\n",
       "link": "https://www.thehindu.com/news/national/haryana/nine-year-old-girl-killed-after-being-assaulted-by-drunk-man-in-gurugram-accused-arrested/article71834114.ece"
-    },
-    {
-      "id": "56b5b928e9eb",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T05:06:37+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
-      "title_hi": "Bihar Assembly ethics panel issues 7-day notice to Prashant Kishor over remarks against NDA MLAs",
-      "summary_en": "The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators",
-      "analysis_hi": "संदर्भ: The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators...\n\nप्रमुख बिंदु:\n• The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators\n",
-      "analysis_en": "Reference: The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators...\n\nKey Points:\n• The Committee chairman Krishna Kumar Mantu said that Prashant Kishor has been asked to submit his response over alleged complaint against him for making uncharitable remarks against NDA legislators\n",
-      "link": "https://www.thehindu.com/news/national/bihar/bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-kishor-over-remarks-against-nda-mlas/article71832975.ece"
-    },
-    {
-      "id": "47bf649c9193",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:59:48+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns",
-      "title_hi": "BMC bans use of drinking water for construction, vehicle washing and gardening amid water shortage concerns",
-      "summary_en": "The BMC has warned of strict action against those found violating the directives",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The BMC has warned of strict action against those found violating the directives",
-      "analysis_hi": "संदर्भ: The BMC has warned of strict action against those found violating the directives...\n\nप्रमुख बिंदु:\n• The BMC has warned of strict action against those found violating the directives\n",
-      "analysis_en": "Reference: The BMC has warned of strict action against those found violating the directives...\n\nKey Points:\n• The BMC has warned of strict action against those found violating the directives\n",
-      "link": "https://www.thehindu.com/news/cities/mumbai/bmc-bans-use-of-drinking-water-for-construction-vehicle-washing-and-gardening-amid-water-shortage-concerns/article71832542.ece"
-    },
-    {
-      "id": "e437edeb6fbe",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:56:03+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "How RSP is riding electoral comeback and Left discontent in a bid to broaden its base in Keralam",
-      "title_hi": "How RSP is riding electoral comeback and Left discontent in a bid to broaden its base in Keralam",
-      "summary_en": "Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam",
-      "analysis_hi": "संदर्भ: Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam...\n\nप्रमुख बिंदु:\n• Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam\n",
-      "analysis_en": "Reference: Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam...\n\nKey Points:\n• Though Revolutionary Socialist Party’s roots run deepest in Travancore-centred in Kollam, with secondary pockets in Thiruvananthapuram — its leaders now feel RSP’s reach stretches well beyond southern Keralam\n",
-      "link": "https://www.thehindu.com/news/national/kerala/how-rsp-is-riding-electoral-comeback-and-left-discontent-in-a-bid-to-broaden-its-base-in-keralam/article71830382.ece"
-    },
-    {
-      "id": "63e7538ffab1",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:54:28+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "With new lists, SP signals broader caste outreach in election-bound U.P.",
-      "title_hi": "With new lists, SP signals broader caste outreach in election-bound U.P.",
-      "summary_en": "Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities",
-      "analysis_hi": "संदर्भ: Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities...\n\nप्रमुख बिंदु:\n• Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities\n",
-      "analysis_en": "Reference: Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities...\n\nKey Points:\n• Of the 68 in-charges and candidates, only 14 are from Muslim and Yadav communities, the party’s core social base; it has given representation to various castes and communities\n",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/with-new-lists-sp-signal-broader-caste-outreach-in-election-bound-up/article71832292.ece"
-    },
-    {
-      "id": "02a96ef0ce37",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:53:41+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
-      "title_hi": "Rahul Gandhi claims PM Modi wore calf leather shoes during foreign trip, asks Mohan Bhagwat to answer",
-      "summary_en": "The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"",
-      "analysis_hi": "संदर्भ: The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"...\n\nप्रमुख बिंदु:\n• The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"\n",
-      "analysis_en": "Reference: The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"...\n\nKey Points:\n• The issue was also taken up by the party's media and publicity department head Pawan Khera who accused PM Modi of being a \"hypocrite\" and having \"double standards\"\n",
-      "link": "https://www.thehindu.com/news/national/rahul-gandhi-claims-pm-modi-wore-calf-leather-shoes-during-foreign-trip-asks-mohan-bhagwat-to-answer/article71830794.ece"
-    },
-    {
-      "id": "cc3336478d1c",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:44:47+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister",
-      "title_hi": "A.P. govt. keeps promise of no power tariff hike for fourth year: Energy Minister",
-      "summary_en": "The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The revenue gap absorbed by the सरकार in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26",
-      "analysis_hi": "संदर्भ: The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26...\n\nप्रमुख बिंदु:\n• The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26\n",
-      "analysis_en": "Reference: The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26...\n\nKey Points:\n• The revenue gap absorbed by the government in 2024-25 was ₹13,589 crore and it was ₹12,632 crore in 2025-26\n",
-      "link": "https://www.thehindu.com/news/national/andhra-pradesh/ap-govt-keeps-promise-of-no-power-tariff-hike-for-fourth-year-energy-minister/article71833950.ece"
-    },
-    {
-      "id": "a8d335b7c8d2",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:39:39+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
-      "title_hi": "Spotting of endangered Kashmir markhor close to fenced LoC puts spotlight on its divided habitat",
-      "summary_en": "A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’",
-      "analysis_hi": "संदर्भ: A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’...\n\nप्रमुख बिंदु:\n• A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’\n",
-      "analysis_en": "Reference: A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’...\n\nKey Points:\n• A wildlife official said the department received a message from the Border Police Post near the Line of Control in Baramulla’s Uri regarding spotting ‘an injured wild goat near Silikot village’\n",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-puts-spotlight-on-its-divided-habitat/article71831867.ece"
-    },
-    {
-      "id": "f0623cba8b73",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:38:03+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Resolutions on trade deals, women’s reservation to be tabled at BJP national executive meet",
-      "title_hi": "Resolutions on trade deals, women’s reservation to be tabled at BJP national executive meet",
-      "summary_en": "About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal",
-      "analysis_hi": "संदर्भ: About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal...\n\nप्रमुख बिंदु:\n• About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal\n",
-      "analysis_en": "Reference: About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal...\n\nKey Points:\n• About 361 delegates, comprising Chief Ministers of the BJP-ruled States and State presidents, are expected to take part in the meeting, said BJP national general secretary Sunil Bansal\n",
-      "link": "https://www.thehindu.com/news/national/resolutions-on-trade-deals-womens-reservation-to-be-tabled-at-bjp-national-executive-meet/article71831589.ece"
-    },
-    {
-      "id": "5666e982e4a3",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:33:51+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "AIADMK will rely on its traditional strength in Perundurai, Ambasamudram to meet adversaries’ challenge",
-      "title_hi": "AIADMK will rely on its traditional strength in Perundurai, Ambasamudram to meet adversaries’ challenge",
-      "summary_en": "The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S. Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S. Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK",
-      "analysis_hi": "संदर्भ: The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S. Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK...\n\nप्रमुख बिंदु:\n• The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S\n• Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK\n",
-      "analysis_en": "Reference: The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S. Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK...\n\nKey Points:\n• The 2 constituencies, retained by the AIADMK in the April-May elections, became vacant following the resignation of legislators S\n• Jayakumar and Esakki Subaya of their positions and their subsequent defection to the ruling TVK\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-will-rely-on-its-traditional-strength-in-perundurai-ambasamudram-to-meet-adversaries-challenge/article71831307.ece"
-    },
-    {
-      "id": "3247c9e6a022",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:33:23+00:00",
-      "category": "social",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-1",
-        "GS-2"
-      ],
-      "subjects": [
-        "Social Issues"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-1: Population and associated issues",
-        "GS-2: Issues relating to development and management of Social Sector/Services"
-      ],
-      "title_en": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
-      "title_hi": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
-      "summary_en": "Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says स्वास्थ्य Minister",
-      "analysis_hi": "संदर्भ: Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister...\n\nप्रमुख बिंदु:\n• Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister\n",
-      "analysis_en": "Reference: Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister...\n\nKey Points:\n• Prevalence of anaemia among anganwadi children declines to 35.6% in Karnataka, says Health Minister\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/prevalence-of-anaemiaamong-anganwadi-children-declines-to-356-in-karnataka-says-health-minister/article71831852.ece"
-    },
-    {
-      "id": "bc5e5bfd2a12",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:32:36+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Oocyte donation case: Police probe hotel stays, ₹61.83-crore investment and financial transactions",
-      "title_hi": "Oocyte donation case: Police probe hotel stays, ₹61.83-crore investment and financial transactions",
-      "summary_en": "Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused",
-      "analysis_hi": "संदर्भ: Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused...\n\nप्रमुख बिंदु:\n• Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused\n",
-      "analysis_en": "Reference: Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused...\n\nKey Points:\n• Questioning of accused leads investigators to two more hotel premises in Gachibowli and Madhapur, while police examine alleged assistance to absconding accused\n",
-      "link": "https://www.thehindu.com/news/national/telangana/oocyte-donation-case-police-probe-hotel-stays-6183-crore-investment-and-financial-transactions/article71832454.ece"
-    },
-    {
-      "id": "d794edac0b5c",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T07:25:26+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Why the RBI may raise rates further",
-      "title_hi": "Why the RBI may raise rates further",
-      "summary_en": "RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core मुद्रास्फीति rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed",
-      "analysis_hi": "संदर्भ: RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed...\n\nप्रमुख बिंदु:\n• RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed\n",
-      "analysis_en": "Reference: RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed...\n\nKey Points:\n• RBI’s efforts to stabilise the rupee brought a surge of liquidity into the banking system, accelerating money and credit growth and adding to inflationary pressures; with core inflation rising, fuel price adjustments looming and the rupee’s recovery carrying costs, further rate hikes may be needed\n",
-      "link": "https://www.thehindu.com/business/Economy/why-the-rbi-may-raise-rates-further/article71810713.ece"
-    },
-    {
-      "id": "bf05e2d1bcc1",
-      "date": "14 Dec 2026",
-      "iso_date": "2026-12-14T07:06:12+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "WPI inflation eases to 11.92% in November",
-      "title_hi": "WPI inflation eases to 11.92% in November",
-      "summary_en": "Food articles' inflation was at 7.81%  in November, lower than 8.26% in October",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Food articles' मुद्रास्फीति was at 7.81%  in November, lower than 8.26% in October",
-      "analysis_hi": "संदर्भ: Food articles' inflation was at 7.81%  in November, lower than 8.26% in October...\n\nप्रमुख बिंदु:\n• Food articles' inflation was at 7.81%  in November, lower than 8.26% in October\n",
-      "analysis_en": "Reference: Food articles' inflation was at 7.81%  in November, lower than 8.26% in October...\n\nKey Points:\n• Food articles' inflation was at 7.81%  in November, lower than 8.26% in October\n",
-      "link": "https://www.thehindu.com/business/Economy/wpi-inflation-eases-to-1192-in-november/article71813090.ece"
-    },
-    {
-      "id": "7f520237cc2f",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T05:23:35+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Programme to mark 99th year of Manusmriti burning in Kalaburagi on December 25",
-      "title_hi": "Programme to mark 99th year of Manusmriti burning in Kalaburagi on December 25",
-      "summary_en": "Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R. Ambedkar’s historic burning of the Manusmriti",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R. Ambedkar’s historic burning of the Manusmriti",
-      "analysis_hi": "संदर्भ: Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R. Ambedkar’s historic burning of the Manusmriti...\n\nप्रमुख बिंदु:\n• Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R\n• Ambedkar’s historic burning of the Manusmriti\n",
-      "analysis_en": "Reference: Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R. Ambedkar’s historic burning of the Manusmriti...\n\nKey Points:\n• Karnataka State Dalit Sangharsha Samiti will organise a programme in Kalaburagi on December 25 to mark the 99th year of Dr B.R\n• Ambedkar’s historic burning of the Manusmriti\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/programme-to-mark-99th-year-of-manusmriti-burning-in-kalaburagi-on-december-25/article71831437.ece"
-    },
-    {
-      "id": "7c580e26829b",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T04:32:05+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Clinical Establishments Bill passed in Maharashtra Assembly",
-      "title_hi": "Clinical Establishments Bill passed in Maharashtra Assembly",
-      "summary_en": "The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The विधेयक applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani",
-      "analysis_hi": "संदर्भ: The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani...\n\nप्रमुख बिंदु:\n• The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani\n",
-      "analysis_en": "Reference: The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani...\n\nKey Points:\n• The Bill applies broadly across all recognised systems of medicine, including Allopathy, Ayurveda, Homoeopathy, Siddha, and Unani\n",
-      "link": "https://www.thehindu.com/news/national/maharashtra/clinical-establishments-bill-passed-in-maharashtra-assembly/article71832727.ece"
-    },
-    {
-      "id": "f58f1e79ec17",
-      "date": "18 Dec 2026",
-      "iso_date": "2026-12-18T05:38:05+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
-      "title_hi": "Five women made to do sit-ups for collecting wood in MP; CM orders probe",
-      "summary_en": "Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation",
-      "analysis_hi": "संदर्भ: Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation...\n\nप्रमुख बिंदु:\n• Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation\n",
-      "analysis_en": "Reference: Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation...\n\nKey Points:\n• Following the circulation of the video, the forest department directed Vinita Kurve, the Sub-Divisional Forest Officer (SDFO) for Baihar, to conduct an investigation\n",
-      "link": "https://www.thehindu.com/news/national/madhya-pradesh/five-women-made-to-do-sit-ups-for-collecting-wood-in-mp-cm-orders-probe/article71829945.ece"
-    },
-    {
-      "id": "3d0fa9145b00",
-      "date": "18 Dec 2026",
-      "iso_date": "2026-12-18T05:26:32+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
-      "title_hi": "Tribal panel flags slow progress, lack of electricity in over 800 Eklavya schools in Meghalaya",
-      "summary_en": "NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last eight years",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last eight years",
-      "analysis_hi": "संदर्भ: NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last eight years...\n\nप्रमुख बिंदु:\n• NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last eight years\n",
-      "analysis_en": "Reference: NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last eight years...\n\nKey Points:\n• NCST member Jatothu Hussain expressed concern over the slow progress of the residential school projects, pointing out that only four of the 38 sanctioned Eklavya Model Residential Schools had been completed in the last eight years\n",
-      "link": "https://www.thehindu.com/news/national/meghalaya/tribal-panel-flags-slow-progress-lack-of-electricity-in-over-800-eklavya-schools-in-meghalaya/article71829877.ece"
-    },
-    {
-      "id": "a4632e76ca65",
-      "date": "18 Dec 2026",
-      "iso_date": "2026-12-18T05:25:49+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Messi visit row: Ex-Keralam Sports Minister Abdurahiman calls ED search ‘wedding gift for daughter’ from CM Satheesan",
-      "title_hi": "Messi visit row: Ex-Keralam Sports Minister Abdurahiman calls ED search ‘wedding gift for daughter’ from CM Satheesan",
-      "summary_en": "ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi and Argentina team in Keralam",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi and Argentina team in Keralam",
-      "analysis_hi": "संदर्भ: ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi and Argentina team in Keralam...\n\nप्रमुख बिंदु:\n• ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi and Argentina team in Keralam\n",
-      "analysis_en": "Reference: ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi and Argentina team in Keralam...\n\nKey Points:\n• ED on Thursday conducted searches at multiple locations, including Abdurahiman’s house, as part of money-laundering probe into alleged financial irregularities surrounding a failed football event featuring Lionel Messi and Argentina team in Keralam\n",
-      "link": "https://www.thehindu.com/news/national/kerala/messi-visit-row-ex-keralam-sports-minister-abdurahimancalls-ed-search-wedding-gift-for-daughter-from-cm-satheesan/article71829928.ece"
     }
   ]
 }
