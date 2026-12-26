@@ -1,8 +1,64 @@
 {
-  "last_updated": "2026-12-26T06:21:16.715717+00:00",
-  "last_updated_ist": "26 December 2026, 11:51 AM IST",
+  "last_updated": "2026-12-26T06:26:25.416733+00:00",
+  "last_updated_ist": "26 December 2026, 11:56 AM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "43f7d1c3161f",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T06:21:18+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Belagavi to host State-level scientific conference on Decemeber 28-29",
+      "title_hi": "Belagavi to host State-level scientific conference on Decemeber 28-29",
+      "summary_en": "The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.",
+      "analysis_hi": "संदर्भ: The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day....\n\nप्रमुख बिंदु:\n• The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.\n",
+      "analysis_en": "Reference: The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day....\n\nKey Points:\n• The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/belagavi-to-host-state-level-scientific-conference-on-decemeber-28-29/article71856864.ece"
+    },
+    {
+      "id": "086636731056",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T06:18:31+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "FIR against rehab centre operator, 2 employees for assaulting minor autistic boy in UP's Ballia",
+      "title_hi": "FIR against rehab centre operator, 2 employees for assaulting minor autistic boy in UP's Ballia",
+      "summary_en": "The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy",
+      "analysis_hi": "संदर्भ: The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy...\n\nप्रमुख बिंदु:\n• The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy\n",
+      "analysis_en": "Reference: The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy...\n\nKey Points:\n• The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy\n",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/fir-against-rehab-centre-operator-2-employees-for-assaulting-minor-autistic-boy-in-ups-ballia/article71858478.ece"
+    },
     {
       "id": "aaa92c97ce7a",
       "date": "26 Dec 2026",
@@ -116,35 +172,6 @@
       "analysis_hi": "संदर्भ: Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow dung on them before driving through...\n\nप्रमुख बिंदु:\n• Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow dung on them before driving through\n",
       "analysis_en": "Reference: Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow dung on them before driving through...\n\nKey Points:\n• Union Minister Nitin Gadkari said some motorists hide or tamper with their registration plates to avoid paying tolls, with some even smearing cow dung on them before driving through\n",
       "link": "https://www.thehindu.com/news/national/how-is-the-govt-tackling-toll-evasion-in-its-multi-lane-free-flow-system-explained/article71858377.ece"
-    },
-    {
-      "id": "3b3da6f7d8a2",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T06:02:47+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
-      "title_hi": "CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
-      "summary_en": "CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
-      "analysis_hi": "संदर्भ: CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile...\n\nप्रमुख बिंदु:\n• CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile\n",
-      "analysis_en": "Reference: CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile...\n\nKey Points:\n• CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile\n",
-      "link": "https://indianexpress.com/article/education/cat-2026-topper-naman-jaswani-100-percentile-preparation-strategy-quit-reels-shorts-11021039/"
     },
     {
       "id": "f5ee9704c7be",
@@ -287,150 +314,6 @@
       "link": "https://www.thehindu.com/news/cities/Delhi/four-pakistan-nationals-who-obtained-indian-passports-using-forged-documents-held-at-delhi-airport-police/article71858425.ece"
     },
     {
-      "id": "d234a3118f04",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:52:01+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
-      "title_hi": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
-      "summary_en": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chandigarh Municipal Corporation चुनाव Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
-      "analysis_hi": "संदर्भ: Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls...\n\nप्रमुख बिंदु:\n• Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls\n",
-      "analysis_en": "Reference: Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls...\n\nKey Points:\n• Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls\n",
-      "link": "https://indianexpress.com/article/chandigarh/chandigarh-municipal-corporation-election-results-2026-live-updates-bjp-congress-aap-turnout-vote-counting-11021570/"
-    },
-    {
-      "id": "6073e91e5fe5",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:52:00+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
-      "title_hi": "Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
-      "summary_en": "Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
-      "analysis_hi": "संदर्भ: Content creator Harsh Yadav alleges assault in Connaught Place on Christmas...\n\nप्रमुख बिंदु:\n• Content creator Harsh Yadav alleges assault in Connaught Place on Christmas\n",
-      "analysis_en": "Reference: Content creator Harsh Yadav alleges assault in Connaught Place on Christmas...\n\nKey Points:\n• Content creator Harsh Yadav alleges assault in Connaught Place on Christmas\n",
-      "link": "https://indianexpress.com/article/cities/delhi/youtuber-harsh-yadav-connaught-place-assault-claim-delhi-police-probe-11021597/"
-    },
-    {
-      "id": "5b366806e05b",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:49:52+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-      "title_hi": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-      "summary_en": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
-      "analysis_hi": "संदर्भ: At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora...\n\nप्रमुख बिंदु:\n• At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora\n",
-      "analysis_en": "Reference: At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora...\n\nKey Points:\n• At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora\n",
-      "link": "https://indianexpress.com/article/india/at-least-3-killed-one-missing-after-avalanche-in-jammu-and-kashmirs-bandipora-11021583/"
-    },
-    {
-      "id": "6ddc653bc342",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:46:17+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-      "title_hi": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-      "summary_en": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
-      "analysis_hi": "संदर्भ: I let Meta’s Muse AI manage parts of my daily life. Here’s what happened...\n\nप्रमुख बिंदु:\n• I let Meta’s Muse AI manage parts of my daily life\n",
-      "analysis_en": "Reference: I let Meta’s Muse AI manage parts of my daily life. Here’s what happened...\n\nKey Points:\n• I let Meta’s Muse AI manage parts of my daily life\n",
-      "link": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/"
-    },
-    {
-      "id": "83074f8baea5",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:43:54+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
-      "title_hi": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
-      "summary_en": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Coimbatore woman’s beheading: What did the accused tell police during questioning?",
-      "analysis_hi": "संदर्भ: Coimbatore woman’s beheading: What did the accused tell police during questioning?...\n\nप्रमुख बिंदु:\n• Coimbatore woman’s beheading: What did the accused tell police during questioning?\n",
-      "analysis_en": "Reference: Coimbatore woman’s beheading: What did the accused tell police during questioning?...\n\nKey Points:\n• Coimbatore woman’s beheading: What did the accused tell police during questioning?\n",
-      "link": "https://indianexpress.com/article/india/coimbatore-murder-accused-detained-goa-colva-swati-probe-11021546/"
-    },
-    {
       "id": "0885efc90960",
       "date": "26 Dec 2026",
       "iso_date": "2026-12-26T05:39:40+00:00",
@@ -486,34 +369,6 @@
       "analysis_hi": "संदर्भ: ‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said...\n\nप्रमुख बिंदु:\n• ‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said\n",
       "analysis_en": "Reference: ‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said...\n\nKey Points:\n• ‘Managing household expenses was already difficult due to inflation, and the new gas connections were adding to the financial strain on families,’ Jairam Ramesh said\n",
       "link": "https://www.thehindu.com/news/national/congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-of-amrit-kaal-is-this/article71858426.ece"
-    },
-    {
-      "id": "c655bcbb6fc3",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:25:23+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "The hidden kidney risks of taking painkillers too often",
-      "title_hi": "The hidden kidney risks of taking painkillers too often",
-      "summary_en": "The hidden kidney risks of taking painkillers too often",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The hidden kidney risks of taking painkillers too often",
-      "analysis_hi": "संदर्भ: The hidden kidney risks of taking painkillers too often...\n\nप्रमुख बिंदु:\n• The hidden kidney risks of taking painkillers too often\n",
-      "analysis_en": "Reference: The hidden kidney risks of taking painkillers too often...\n\nKey Points:\n• The hidden kidney risks of taking painkillers too often\n",
-      "link": "https://indianexpress.com/article/lifestyle/health/regular-painkiller-use-kidney-damage-risks-10998526/"
     },
     {
       "id": "8602e6be8b57",
@@ -573,34 +428,6 @@
       "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/snowfall-disrupts-air-traffic-at-srinagar-airport-for-second-day-40-flights-cancelled/article71858403.ece"
     },
     {
-      "id": "170eaf947854",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:10:18+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "title_hi": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "summary_en": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
-      "analysis_hi": "संदर्भ: Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities...\n\nप्रमुख बिंदु:\n• Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities\n",
-      "analysis_en": "Reference: Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities...\n\nKey Points:\n• Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities\n",
-      "link": "https://indianexpress.com/article/india/gold-rate-today-december-26-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11021548/"
-    },
-    {
       "id": "83554c3bfa99",
       "date": "26 Dec 2026",
       "iso_date": "2026-12-26T05:06:30+00:00",
@@ -629,34 +456,6 @@
       "link": "https://www.thehindu.com/news/national/maharashtra/fda-opens-inquiry-into-officer-after-petition-says-he-ate-at-torii/article71856896.ece"
     },
     {
-      "id": "7d2d48a5d6aa",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T05:02:07+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-      "title_hi": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-      "summary_en": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
-      "analysis_hi": "संदर्भ: Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly...\n\nप्रमुख बिंदु:\n• Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly\n",
-      "analysis_en": "Reference: Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly...\n\nKey Points:\n• Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly\n",
-      "link": "https://indianexpress.com/article/explained/htt-40-ankur-iaf-pilot-training-aircraft-explained-11021540/"
-    },
-    {
       "id": "7e9a29937d3c",
       "date": "26 Dec 2026",
       "iso_date": "2026-12-26T04:42:24+00:00",
@@ -683,148 +482,6 @@
       "analysis_hi": "संदर्भ: Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies...\n\nप्रमुख बिंदु:\n• Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies\n",
       "analysis_en": "Reference: Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies...\n\nKey Points:\n• Sarva Adivasi Samaj alleged that according to information provided on the Mineral Department’s website, nearly all mines—including those for iron ore, bauxite, tin, and coal—have been handed over to private companies\n",
       "link": "https://www.thehindu.com/news/national/chhattisgarh/an-assembly-siege-what-triggered-the-protest-by-tribal-groups-in-chhattisgarh-explained/article71856334.ece"
-    },
-    {
-      "id": "55b07ee7ac34",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T04:32:30+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
-      "title_hi": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
-      "summary_en": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
-      "analysis_hi": "संदर्भ: Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr...\n\nप्रमुख बिंदु:\n• Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr\n",
-      "analysis_en": "Reference: Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr...\n\nKey Points:\n• Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr\n",
-      "link": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collections-day-9-51-percent-increase-earns-rs-535-crore-11021457/"
-    },
-    {
-      "id": "dc41db94ef77",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T04:32:10+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
-      "title_hi": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
-      "summary_en": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
-      "analysis_hi": "संदर्भ: Indian-origin CEO pleads guilty in US over H-1B visa applications fraud...\n\nप्रमुख बिंदु:\n• Indian-origin CEO pleads guilty in US over H-1B visa applications fraud\n",
-      "analysis_en": "Reference: Indian-origin CEO pleads guilty in US over H-1B visa applications fraud...\n\nKey Points:\n• Indian-origin CEO pleads guilty in US over H-1B visa applications fraud\n",
-      "link": "https://indianexpress.com/article/world/us-news/indian-origin-pleads-guilty-us-h-1b-visa-applications-fraud-immigration-scam-11021450/"
-    },
-    {
-      "id": "71fa453d70a9",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T04:32:04+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
-      "title_hi": "Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
-      "summary_en": "Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
-      "analysis_hi": "संदर्भ: Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition...\n\nप्रमुख बिंदु:\n• Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition\n",
-      "analysis_en": "Reference: Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition...\n\nKey Points:\n• Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition\n",
-      "link": "https://indianexpress.com/article/world/us-news/indian-origin-us-family-shooting-overland-park-kansas-ishaan-thakur-neha-thakur-arrested-domestic-disturbance-11021475/"
-    },
-    {
-      "id": "3203d9ba12e8",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T04:17:44+00:00",
-      "category": "environment",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health",
-      "title_hi": "Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health",
-      "summary_en": "Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee स्वास्थ्य",
-      "analysis_hi": "संदर्भ: Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health...\n\nप्रमुख बिंदु:\n• Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health\n",
-      "analysis_en": "Reference: Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health...\n\nKey Points:\n• Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health\n",
-      "link": "https://indianexpress.com/article/education/study-abroad/shah-rukh-khan-scholarships-first-phd-recipient-graduates-develops-method-to-monitor-honey-bee-health-11016735/"
-    },
-    {
-      "id": "0418cfc4369f",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T04:17:30+00:00",
-      "category": "scitech",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
-      "title_hi": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
-      "summary_en": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
-      "analysis_hi": "संदर्भ: Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?...\n\nप्रमुख बिंदु:\n• Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?\n",
-      "analysis_en": "Reference: Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?...\n\nKey Points:\n• Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?\n",
-      "link": "https://indianexpress.com/article/explained/explained-ai/meta-ai-glasses-ban-netherlands-privacy-concerns-explained-11021502/"
     },
     {
       "id": "a8137cabec45",
@@ -909,62 +566,6 @@
       "analysis_hi": "संदर्भ: A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis...\n\nप्रमुख बिंदु:\n• A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities\n• Ragesh report on the magnitude of the crisis\n",
       "analysis_en": "Reference: A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities. K.S. Sudhi and G. Ragesh report on the magnitude of the crisis...\n\nKey Points:\n• A humanitarian crisis has emerged at Sabarimala with the number of pilgrims reaching the temple exceeding the carrying capacity of the area and straining the infrastructure facilities\n• Ragesh report on the magnitude of the crisis\n",
       "link": "https://www.thehindu.com/news/national/kerala/havoc-at-hillock-sabarimala-pilgrimage-hit-by-rush-gaps-in-coordination/article71852683.ece"
-    },
-    {
-      "id": "368e5831974b",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T03:01:06+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
-      "title_hi": "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
-      "summary_en": "The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said",
-      "analysis_hi": "संदर्भ: The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said...\n\nप्रमुख बिंदु:\n• The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said\n",
-      "analysis_en": "Reference: The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said...\n\nKey Points:\n• The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said\n",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece"
-    },
-    {
-      "id": "3653bc5c1f46",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T02:56:29+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Telangana SIR analysis reveals Muslims flagged more under ASDD category in 94 constituencies outside Hyderabad",
-      "title_hi": "Telangana SIR analysis reveals Muslims flagged more under ASDD category in 94 constituencies outside Hyderabad",
-      "summary_en": "The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%",
-      "analysis_hi": "संदर्भ: The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%...\n\nप्रमुख बिंदु:\n• The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision\n• Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%\n",
-      "analysis_en": "Reference: The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%...\n\nKey Points:\n• The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision\n• Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%\n",
-      "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-analysis-by-sabar-institute-reveals-muslims-are-more-frequently-under-asdd-category-in-94-constituencies-outside-hyderabad/article71856662.ece"
     },
     {
       "id": "d1744afd0768",
@@ -1421,6 +1022,547 @@
       "analysis_hi": "संदर्भ: Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold...\n\nप्रमुख बिंदु:\n• Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold\n",
       "analysis_en": "Reference: Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold...\n\nKey Points:\n• Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold\n",
       "link": "https://www.thehindu.com/business/Economy/whatever-form-gold-is-gold/article71837355.ece"
+    },
+    {
+      "id": "04e09fa7a15f",
+      "date": "20 Dec 2026",
+      "iso_date": "2026-12-20T02:08:31+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "How many credit cards should you have?",
+      "title_hi": "How many credit cards should you have?",
+      "summary_en": "With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.",
+      "analysis_hi": "संदर्भ: With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral....\n\nप्रमुख बिंदु:\n• With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.\n",
+      "analysis_en": "Reference: With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral....\n\nKey Points:\n• With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.\n",
+      "link": "https://www.thehindu.com/business/Economy/how-many-credit-cards-should-you-have/article71837353.ece"
+    },
+    {
+      "id": "ff37f72b6876",
+      "date": "19 Dec 2026",
+      "iso_date": "2026-12-19T16:46:48+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+      "title_hi": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
+      "summary_en": "UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। UFBU said the सरकार’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
+      "analysis_hi": "संदर्भ: UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation...\n\nप्रमुख बिंदु:\n• UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation\n",
+      "analysis_en": "Reference: UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation...\n\nKey Points:\n• UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation\n",
+      "link": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
+    },
+    {
+      "id": "7c756018e04f",
+      "date": "19 Dec 2026",
+      "iso_date": "2026-12-19T12:57:09+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+      "title_hi": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
+      "summary_en": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
+      "analysis_hi": "संदर्भ: In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance...\n\nप्रमुख बिंदु:\n• In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance\n",
+      "analysis_en": "Reference: In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance...\n\nKey Points:\n• In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance\n",
+      "link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
+    },
+    {
+      "id": "3b3da6f7d8a2",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T06:02:47+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
+      "title_hi": "CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
+      "summary_en": "CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile",
+      "analysis_hi": "संदर्भ: CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile...\n\nप्रमुख बिंदु:\n• CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile\n",
+      "analysis_en": "Reference: CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile...\n\nKey Points:\n• CAT 2026 topper Naman Jaswani cut back on Reels, then scored 100 percentile\n",
+      "link": "https://indianexpress.com/article/education/cat-2026-topper-naman-jaswani-100-percentile-preparation-strategy-quit-reels-shorts-11021039/"
+    },
+    {
+      "id": "d234a3118f04",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:52:01+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
+      "title_hi": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
+      "summary_en": "Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chandigarh Municipal Corporation चुनाव Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls",
+      "analysis_hi": "संदर्भ: Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls...\n\nप्रमुख बिंदु:\n• Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls\n",
+      "analysis_en": "Reference: Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls...\n\nKey Points:\n• Chandigarh Municipal Corporation Election Result 2026 Live Updates: BJP wins 7 wards, Congress 4 in key civic polls\n",
+      "link": "https://indianexpress.com/article/chandigarh/chandigarh-municipal-corporation-election-results-2026-live-updates-bjp-congress-aap-turnout-vote-counting-11021570/"
+    },
+    {
+      "id": "6073e91e5fe5",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:52:00+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
+      "title_hi": "Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
+      "summary_en": "Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Content creator Harsh Yadav alleges assault in Connaught Place on Christmas",
+      "analysis_hi": "संदर्भ: Content creator Harsh Yadav alleges assault in Connaught Place on Christmas...\n\nप्रमुख बिंदु:\n• Content creator Harsh Yadav alleges assault in Connaught Place on Christmas\n",
+      "analysis_en": "Reference: Content creator Harsh Yadav alleges assault in Connaught Place on Christmas...\n\nKey Points:\n• Content creator Harsh Yadav alleges assault in Connaught Place on Christmas\n",
+      "link": "https://indianexpress.com/article/cities/delhi/youtuber-harsh-yadav-connaught-place-assault-claim-delhi-police-probe-11021597/"
+    },
+    {
+      "id": "5b366806e05b",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:49:52+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+      "title_hi": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+      "summary_en": "At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora",
+      "analysis_hi": "संदर्भ: At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora...\n\nप्रमुख बिंदु:\n• At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora\n",
+      "analysis_en": "Reference: At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora...\n\nKey Points:\n• At least 3 killed, one missing after avalanche in Jammu and Kashmir’s Bandipora\n",
+      "link": "https://indianexpress.com/article/india/at-least-3-killed-one-missing-after-avalanche-in-jammu-and-kashmirs-bandipora-11021583/"
+    },
+    {
+      "id": "6ddc653bc342",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:46:17+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+      "title_hi": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+      "summary_en": "I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। I let Meta’s Muse AI manage parts of my daily life. Here’s what happened",
+      "analysis_hi": "संदर्भ: I let Meta’s Muse AI manage parts of my daily life. Here’s what happened...\n\nप्रमुख बिंदु:\n• I let Meta’s Muse AI manage parts of my daily life\n",
+      "analysis_en": "Reference: I let Meta’s Muse AI manage parts of my daily life. Here’s what happened...\n\nKey Points:\n• I let Meta’s Muse AI manage parts of my daily life\n",
+      "link": "https://indianexpress.com/article/technology/artificial-intelligence/i-let-metas-muse-ai-manage-parts-of-my-daily-life-11021484/"
+    },
+    {
+      "id": "83074f8baea5",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:43:54+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
+      "title_hi": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
+      "summary_en": "Coimbatore woman’s beheading: What did the accused tell police during questioning?",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Coimbatore woman’s beheading: What did the accused tell police during questioning?",
+      "analysis_hi": "संदर्भ: Coimbatore woman’s beheading: What did the accused tell police during questioning?...\n\nप्रमुख बिंदु:\n• Coimbatore woman’s beheading: What did the accused tell police during questioning?\n",
+      "analysis_en": "Reference: Coimbatore woman’s beheading: What did the accused tell police during questioning?...\n\nKey Points:\n• Coimbatore woman’s beheading: What did the accused tell police during questioning?\n",
+      "link": "https://indianexpress.com/article/india/coimbatore-murder-accused-detained-goa-colva-swati-probe-11021546/"
+    },
+    {
+      "id": "c655bcbb6fc3",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:25:23+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "The hidden kidney risks of taking painkillers too often",
+      "title_hi": "The hidden kidney risks of taking painkillers too often",
+      "summary_en": "The hidden kidney risks of taking painkillers too often",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The hidden kidney risks of taking painkillers too often",
+      "analysis_hi": "संदर्भ: The hidden kidney risks of taking painkillers too often...\n\nप्रमुख बिंदु:\n• The hidden kidney risks of taking painkillers too often\n",
+      "analysis_en": "Reference: The hidden kidney risks of taking painkillers too often...\n\nKey Points:\n• The hidden kidney risks of taking painkillers too often\n",
+      "link": "https://indianexpress.com/article/lifestyle/health/regular-painkiller-use-kidney-damage-risks-10998526/"
+    },
+    {
+      "id": "170eaf947854",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:10:18+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "title_hi": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "summary_en": "Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "analysis_hi": "संदर्भ: Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities...\n\nप्रमुख बिंदु:\n• Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities\n",
+      "analysis_en": "Reference: Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities...\n\nKey Points:\n• Gold Rate Today, December 26: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities\n",
+      "link": "https://indianexpress.com/article/india/gold-rate-today-december-26-check-18-22-and-24-carat-gold-prices-in-chennai-mumbai-delhi-kolkata-and-other-cities-11021548/"
+    },
+    {
+      "id": "7d2d48a5d6aa",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T05:02:07+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
+      "title_hi": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
+      "summary_en": "Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly",
+      "analysis_hi": "संदर्भ: Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly...\n\nप्रमुख बिंदु:\n• Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly\n",
+      "analysis_en": "Reference: Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly...\n\nKey Points:\n• Meet Ankur, the indigenous aircraft on which future IAF pilots will learn to fly\n",
+      "link": "https://indianexpress.com/article/explained/htt-40-ankur-iaf-pilot-training-aircraft-explained-11021540/"
+    },
+    {
+      "id": "55b07ee7ac34",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T04:32:30+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
+      "title_hi": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
+      "summary_en": "Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr",
+      "analysis_hi": "संदर्भ: Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr...\n\nप्रमुख बिंदु:\n• Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr\n",
+      "analysis_en": "Reference: Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr...\n\nKey Points:\n• Avengers Doomsday witnesses 51 percent increase in collections in India, earns Rs 534.75 cr\n",
+      "link": "https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collections-day-9-51-percent-increase-earns-rs-535-crore-11021457/"
+    },
+    {
+      "id": "dc41db94ef77",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T04:32:10+00:00",
+      "category": "polity",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
+      "title_hi": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
+      "summary_en": "Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Indian-origin CEO pleads guilty in US over H-1B visa applications fraud",
+      "analysis_hi": "संदर्भ: Indian-origin CEO pleads guilty in US over H-1B visa applications fraud...\n\nप्रमुख बिंदु:\n• Indian-origin CEO pleads guilty in US over H-1B visa applications fraud\n",
+      "analysis_en": "Reference: Indian-origin CEO pleads guilty in US over H-1B visa applications fraud...\n\nKey Points:\n• Indian-origin CEO pleads guilty in US over H-1B visa applications fraud\n",
+      "link": "https://indianexpress.com/article/world/us-news/indian-origin-pleads-guilty-us-h-1b-visa-applications-fraud-immigration-scam-11021450/"
+    },
+    {
+      "id": "71fa453d70a9",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T04:32:04+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
+      "title_hi": "Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
+      "summary_en": "Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition",
+      "analysis_hi": "संदर्भ: Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition...\n\nप्रमुख बिंदु:\n• Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition\n",
+      "analysis_en": "Reference: Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition...\n\nKey Points:\n• Neha Thakur, who killed brother in US, sent to jail with $1 million bond condition\n",
+      "link": "https://indianexpress.com/article/world/us-news/indian-origin-us-family-shooting-overland-park-kansas-ishaan-thakur-neha-thakur-arrested-domestic-disturbance-11021475/"
+    },
+    {
+      "id": "3203d9ba12e8",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T04:17:44+00:00",
+      "category": "environment",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health",
+      "title_hi": "Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health",
+      "summary_en": "Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee स्वास्थ्य",
+      "analysis_hi": "संदर्भ: Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health...\n\nप्रमुख बिंदु:\n• Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health\n",
+      "analysis_en": "Reference: Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health...\n\nKey Points:\n• Shah Rukh Khan scholarship’s first PhD recipient graduates, develops method to monitor honey bee health\n",
+      "link": "https://indianexpress.com/article/education/study-abroad/shah-rukh-khan-scholarships-first-phd-recipient-graduates-develops-method-to-monitor-honey-bee-health-11016735/"
+    },
+    {
+      "id": "0418cfc4369f",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T04:17:30+00:00",
+      "category": "scitech",
+      "source": "Indian Express",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
+      "title_hi": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
+      "summary_en": "Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?",
+      "analysis_hi": "संदर्भ: Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?...\n\nप्रमुख बिंदु:\n• Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?\n",
+      "analysis_en": "Reference: Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?...\n\nKey Points:\n• Meta AI glasses banned in the Netherlands: What are they, and why are they controversial?\n",
+      "link": "https://indianexpress.com/article/explained/explained-ai/meta-ai-glasses-ban-netherlands-privacy-concerns-explained-11021502/"
+    },
+    {
+      "id": "368e5831974b",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T03:01:06+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
+      "title_hi": "At least four tourists killed as boulder crushes cab on Jammu-Srinagar highway",
+      "summary_en": "The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said",
+      "analysis_hi": "संदर्भ: The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said...\n\nप्रमुख बिंदु:\n• The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said\n",
+      "analysis_en": "Reference: The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said...\n\nKey Points:\n• The incident occurred at Roam Paddi near Chamalwas as the cab, carrying the tourists from Kashmir, was heading towards Jammu amid heavy rain in the area, the officials said\n",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/at-least-four-tourists-killed-as-boulder-crushes-cab-on-jammu-srinagar-highway/article71858342.ece"
+    },
+    {
+      "id": "3653bc5c1f46",
+      "date": "26 Dec 2026",
+      "iso_date": "2026-12-26T02:56:29+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Telangana SIR analysis reveals Muslims flagged more under ASDD category in 94 constituencies outside Hyderabad",
+      "title_hi": "Telangana SIR analysis reveals Muslims flagged more under ASDD category in 94 constituencies outside Hyderabad",
+      "summary_en": "The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%",
+      "analysis_hi": "संदर्भ: The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%...\n\nप्रमुख बिंदु:\n• The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision\n• Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%\n",
+      "analysis_en": "Reference: The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision. Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%...\n\nKey Points:\n• The findings come against the backdrop of a substantial reduction in the State’s electorate following the revision\n• Telangana’s voter count fell from 3.38 crore in June to 2.7 crore in the final electoral roll published on December 22, marking a decline of 68.08 lakh or 20.1%\n",
+      "link": "https://www.thehindu.com/news/national/telangana/telangana-sir-analysis-by-sabar-institute-reveals-muslims-are-more-frequently-under-asdd-category-in-94-constituencies-outside-hyderabad/article71856662.ece"
     },
     {
       "id": "3ae5a97b0384",
@@ -2367,35 +2509,6 @@
       "link": "https://indianexpress.com/article/sports/cricket/mohit-sharma-backs-ruturaj-gaikwad-selection-india-vs-zimbabwe-odi-squad-11020492/"
     },
     {
-      "id": "04e09fa7a15f",
-      "date": "20 Dec 2026",
-      "iso_date": "2026-12-20T02:08:31+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "How many credit cards should you have?",
-      "title_hi": "How many credit cards should you have?",
-      "summary_en": "With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.",
-      "analysis_hi": "संदर्भ: With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral....\n\nप्रमुख बिंदु:\n• With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.\n",
-      "analysis_en": "Reference: With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral....\n\nKey Points:\n• With multiple cards, holders may end up spending beyond repayment capacity making it difficult to clear outstanding balances timely in full; mounting dues can trap the holder in a debt spiral.\n",
-      "link": "https://www.thehindu.com/business/Economy/how-many-credit-cards-should-you-have/article71837353.ece"
-    },
-    {
       "id": "12829a82a251",
       "date": "25 Dec 2026",
       "iso_date": "2026-12-25T05:21:39+00:00",
@@ -2451,63 +2564,6 @@
       "analysis_hi": "संदर्भ: While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices...\n\nप्रमुख बिंदु:\n• While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices\n",
       "analysis_en": "Reference: While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices...\n\nKey Points:\n• While some high courts have ruled that the tax department re-issues separate notices for each financial year, other high courts have held in favour of GST authorities, by upholding bunched notices\n",
       "link": "https://www.thehindu.com/news/national/gst-law-amendment-to-validate-bunched-scns-will-remove-ambiguity-due-to-conflicting-rulings-fm/article71852465.ece"
-    },
-    {
-      "id": "ff37f72b6876",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T16:46:48+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
-      "title_hi": "Bank union opposes Bill to raise limit of FDI in PSU banks, threatens strike",
-      "summary_en": "UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। UFBU said the सरकार’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation",
-      "analysis_hi": "संदर्भ: UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation...\n\nप्रमुख बिंदु:\n• UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation\n",
-      "analysis_en": "Reference: UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation...\n\nKey Points:\n• UFBU said the government’s vision of ‘Viksit Bharat’ is aimed at ensuring a developed and prosperous India, but the proposed move to privatise banks would reverse the process initiated through bank nationalisation\n",
-      "link": "https://www.thehindu.com/business/Economy/bank-union-opposes-bill-to-raise-limit-of-fdi-in-psu-banks-threatens-strike/article71835513.ece"
-    },
-    {
-      "id": "7c756018e04f",
-      "date": "19 Dec 2026",
-      "iso_date": "2026-12-19T12:57:09+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-      "title_hi": "RBI Governor calls for ‘firm and forceful’ response to inflation; MPC minutes reveal 5-1 Vote for 50-bps Hike",
-      "summary_en": "In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance",
-      "analysis_hi": "संदर्भ: In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance...\n\nप्रमुख बिंदु:\n• In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance\n",
-      "analysis_en": "Reference: In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance...\n\nKey Points:\n• In December, the central bank raised the repo rate to 6% and maintained a calibrated tightening stance\n",
-      "link": "https://www.thehindu.com/business/Economy/rbi-governor-calls-for-firm-and-forceful-response-to-inflation-mpc-minutes-reveal-5-1-vote-for-50-bps-hike/article71834470.ece"
     },
     {
       "id": "2643b48ab85c",
@@ -5638,62 +5694,6 @@
       "analysis_hi": "संदर्भ: They were engaged to process applications and documents during the claims and objections stage of the SIR; it was done to ensure that the work was completed without delay; as part of the work, they had to upload documents, cross-check voter ID and Aadhaar details, verify information and forward the ...\n\nप्रमुख बिंदु:\n• They were engaged to process applications and documents during the claims and objections stage of the SIR; it was done to ensure that the work was completed without delay; as part of the work, they had to upload documents, cross-check voter ID and Aadhaar details, verify information and forward the entries to AEROs for further processing\n",
       "analysis_en": "Reference: They were engaged to process applications and documents during the claims and objections stage of the SIR; it was done to ensure that the work was completed without delay; as part of the work, they had to upload documents, cross-check voter ID and Aadhaar details, verify information and forward the ...\n\nKey Points:\n• They were engaged to process applications and documents during the claims and objections stage of the SIR; it was done to ensure that the work was completed without delay; as part of the work, they had to upload documents, cross-check voter ID and Aadhaar details, verify information and forward the entries to AEROs for further processing\n",
       "link": "https://www.thehindu.com/news/cities/bangalore/months-after-sir-students-in-bengaluru-who-handled-data-entry-work-await-remuneration/article71837795.ece"
-    },
-    {
-      "id": "9a25d42c7b95",
-      "date": "21 Dec 2026",
-      "iso_date": "2026-12-21T02:07:01+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
-      "title_hi": "MEA summons Pakistan diplomat over infiltration incident along frontier in Punjab sector",
-      "summary_en": "The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents",
-      "analysis_hi": "संदर्भ: The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents...\n\nप्रमुख बिंदु:\n• The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents\n",
-      "analysis_en": "Reference: The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents...\n\nKey Points:\n• The MEA further warned Pakistani diplomat that definitive measures will be taken to prevent the recurrence of such incidents\n",
-      "link": "https://www.thehindu.com/news/national/ministry-of-external-affairs-india-summons-pakistan-diplomat-cross-border-infiltration-ferozepur-border-security/article71837751.ece"
-    },
-    {
-      "id": "2715ec7f2cba",
-      "date": "21 Dec 2026",
-      "iso_date": "2026-12-21T02:02:42+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "FIR against Sonia Gandhi based on conjecture, not evidence: Congress",
-      "title_hi": "FIR against Sonia Gandhi based on conjecture, not evidence: Congress",
-      "summary_en": "Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced",
-      "analysis_hi": "संदर्भ: Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced...\n\nप्रमुख बिंदु:\n• Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced\n",
-      "analysis_en": "Reference: Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced...\n\nKey Points:\n• Party accuses BJP of reviving a 47-year-old controversy to divert attention from pressing issues; says no forged document has been produced\n",
-      "link": "https://www.thehindu.com/news/national/fir-against-sonia-gandhi-congress-press-conference-voter-list-row-on-december-20-2026/article71837699.ece"
     }
   ]
 }
