@@ -1,8 +1,1086 @@
 {
-  "last_updated": "2026-12-27T06:17:23.422685+00:00",
-  "last_updated_ist": "27 December 2026, 11:47 AM IST",
+  "last_updated": "2026-12-28T07:06:04.976300+00:00",
+  "last_updated_ist": "28 December 2026, 12:36 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "5b1d5b8b1098",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T07:01:21+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "2026 — the year West Bengal turned saffron and Mamata’s trusted lieutenants tore her party asunder",
+      "title_hi": "2026 — the year West Bengal turned saffron and Mamata’s trusted lieutenants tore her party asunder",
+      "summary_en": "The year 2026 was a year of historic change for West Bengal  — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron. If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it ended 15 years of Trinamool Congress rule and elected a BJP government for the first time since Independence.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The year 2026 was a year of historic change for West Bengal  — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron. If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it ended 15 years of Trinamool Congress rule and elected a BJP सरकार for the first time since Independence.",
+      "analysis_hi": "संदर्भ: The year 2026 was a year of historic change for West Bengal  — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron. If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it...\n\nप्रमुख बिंदु:\n• The year 2026 was a year of historic change for West Bengal  — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron\n• If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it ended 15 years of Trinamool Congress rule and elected a BJP government for the first time since Independence.\n",
+      "analysis_en": "Reference: The year 2026 was a year of historic change for West Bengal  — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron. If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it...\n\nKey Points:\n• The year 2026 was a year of historic change for West Bengal  — when the State, often described as a deeply entrenched party society, changed its political colour and turned saffron\n• If 2011 was the year West Bengal ended 34 years of CPI (M) led Left Front rule, 2026 will be remembered as the year it ended 15 years of Trinamool Congress rule and elected a BJP government for the first time since Independence.\n",
+      "link": "https://www.thehindu.com/news/national/west-bengal/as-west-bengal-enters-2027-the-ruling-bjp-looks-firmly-in-control-with-209-seats-in-the-294-member-house-and-eager-to-take-over-about-128-municipalities-in-the-stat/article71864067.ece"
+    },
+    {
+      "id": "8d9cd2981153",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T07:00:00+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "High",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Winter Session of Parliament Day 5 LIVE: Nitin Gadkari brings up National Highways Amendment Bill, Congress objects",
+      "title_hi": "Winter Session of Parliament Day 5 LIVE: Nitin Gadkari brings up National Highways Amendment Bill, Congress objects",
+      "summary_en": "The Parliament is expected to hold discussions on tribal rights during the proceedings",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The संसद is expected to hold discussions on tribal rights during the proceedings",
+      "analysis_hi": "संदर्भ: The Parliament is expected to hold discussions on tribal rights during the proceedings...\n\nप्रमुख बिंदु:\n• The Parliament is expected to hold discussions on tribal rights during the proceedings\n",
+      "analysis_en": "Reference: The Parliament is expected to hold discussions on tribal rights during the proceedings...\n\nKey Points:\n• The Parliament is expected to hold discussions on tribal rights during the proceedings\n",
+      "link": "https://www.thehindu.com/news/national/parliament-winter-session-lok-sabha-rajya-sabha-live-updates-congress-bjp-tribal-rights-narendra-modi-rahul-gandhi/article71863791.ece"
+    },
+    {
+      "id": "21f6cc8ed799",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:58:34+00:00",
+      "category": "social",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-1",
+        "GS-2"
+      ],
+      "subjects": [
+        "Social Issues"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-1: Population and associated issues",
+        "GS-2: Issues relating to development and management of Social Sector/Services"
+      ],
+      "title_en": "PM Modi interacts with Bal Puraskar winners, urges them to learn about Sahibzadas' sacrifice",
+      "title_hi": "PM Modi interacts with Bal Puraskar winners, urges them to learn about Sahibzadas' sacrifice",
+      "summary_en": "Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26",
+      "analysis_hi": "संदर्भ: Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26...\n\nप्रमुख बिंदु:\n• Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26\n",
+      "analysis_en": "Reference: Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26...\n\nKey Points:\n• Addressing the children, PM Modi stressed the importance of commemorating 'Veer Bal Diwas' on December 26\n",
+      "link": "https://www.thehindu.com/news/national/pm-modi-interacts-with-bal-puraskar-winners-urges-them-to-learn-about-sahibzadas-sacrifice/article71864218.ece"
+    },
+    {
+      "id": "30362d88b9a6",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:57:40+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Sheikh Hasina enters Petrapole land port, attempting to cross into Bangladesh two years after fleeing to India",
+      "title_hi": "Sheikh Hasina enters Petrapole land port, attempting to cross into Bangladesh two years after fleeing to India",
+      "summary_en": "The former Prime Minister said she would return to Bangladesh whatever punishment awaited her",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The former प्रधानमंत्री said she would return to Bangladesh whatever punishment awaited her",
+      "analysis_hi": "संदर्भ: The former Prime Minister said she would return to Bangladesh whatever punishment awaited her...\n\nप्रमुख बिंदु:\n• The former Prime Minister said she would return to Bangladesh whatever punishment awaited her\n",
+      "analysis_en": "Reference: The former Prime Minister said she would return to Bangladesh whatever punishment awaited her...\n\nKey Points:\n• The former Prime Minister said she would return to Bangladesh whatever punishment awaited her\n",
+      "link": "https://www.thehindu.com/news/national/sheikh-hasina-returns-to-bangladesh-border-petrapole-december-28-2026/article71864186.ece"
+    },
+    {
+      "id": "3a929ec72de8",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:55:32+00:00",
+      "category": "security",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Security"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Linkages between development and spread of extremism",
+        "GS-3: Basics of cyber security",
+        "GS-3: Role of external state and non-state actors"
+      ],
+      "title_en": "Sheikh Hasina return: India issues advisory to its citizens in Bangladesh",
+      "title_hi": "Sheikh Hasina return: India issues advisory to its citizens in Bangladesh",
+      "summary_en": "As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”",
+      "analysis_hi": "संदर्भ: As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”...\n\nप्रमुख बिंदु:\n• As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”\n",
+      "analysis_en": "Reference: As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”...\n\nKey Points:\n• As former Bangladesh PM Sheikh Hasina arrived at India-Bangladesh border, India has asked its citizens in Bangladesh to “exercise utmost caution, restrict their movements”\n",
+      "link": "https://www.thehindu.com/news/national/former-bangladesh-pm-sheikh-hasina-homecoming-updates/article71864223.ece"
+    },
+    {
+      "id": "a3488f27b599",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:54:32+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Tunnel roads, Peripheral Ring Road make headway despite criticism",
+      "title_hi": "Tunnel roads, Peripheral Ring Road make headway despite criticism",
+      "summary_en": "On the other hand, the year also saw progress on projects that had been stalled for several years. These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। On the other hand, the year also saw progress on projects that had been stalled for several years. These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass",
+      "analysis_hi": "संदर्भ: On the other hand, the year also saw progress on projects that had been stalled for several years. These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass...\n\nप्रमुख बिंदु:\n• On the other hand, the year also saw progress on projects that had been stalled for several years\n• These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass\n",
+      "analysis_en": "Reference: On the other hand, the year also saw progress on projects that had been stalled for several years. These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass...\n\nKey Points:\n• On the other hand, the year also saw progress on projects that had been stalled for several years\n• These included the Wind Tunnel Junction underpass (planned in 2014), Varthur Flyover, Yelahanka Flyover and Kanteerava Studio Underpass\n",
+      "link": "https://www.thehindu.com/news/cities/bangalore/tunnel-roads-peripheral-ring-road-make-headway-despite-criticism/article71823827.ece"
+    },
+    {
+      "id": "474dc044a13b",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:54:08+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Bengaluru’s infrastructure push stuck in a maze of delays",
+      "title_hi": "Bengaluru’s infrastructure push stuck in a maze of delays",
+      "summary_en": "A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026",
+      "analysis_hi": "संदर्भ: A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026...\n\nप्रमुख बिंदु:\n• A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026\n",
+      "analysis_en": "Reference: A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026...\n\nKey Points:\n• A combination of poor road conditions on the city’s periphery, particularly in the southeastern outskirts, and delays in whitetopping projects within the city drew widespread criticism and triggered debates that went viral on social media in 2026\n",
+      "link": "https://www.thehindu.com/news/cities/bangalore/bengalurus-infrastructure-push-stuck-in-a-maze-of-delays/article71822096.ece"
+    },
+    {
+      "id": "ff5c78094a7d",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:53:49+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
+      "title_hi": "Saraswat Bank’s digital banking services likely to be restored by Monday evening",
+      "summary_en": "The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected",
+      "analysis_hi": "संदर्भ: The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected...\n\nप्रमुख बिंदु:\n• The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected\n",
+      "analysis_en": "Reference: The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected...\n\nKey Points:\n• The bank had suspended online and mobile banking services as a precautionary measure after detecting a cyber incident; it says no customers have been affected\n",
+      "link": "https://www.thehindu.com/news/national/saraswat-banks-digital-banking-services-likely-to-be-restored-by-monday-evening/article71864217.ece"
+    },
+    {
+      "id": "cdcbe3a6c660",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:53:12+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Nadda accuses Opposition of holding Rajya Sabha to ransom after Congress walkout",
+      "title_hi": "Nadda accuses Opposition of holding Rajya Sabha to ransom after Congress walkout",
+      "summary_en": "Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders",
+      "analysis_hi": "संदर्भ: Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders...\n\nप्रमुख बिंदु:\n• Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders\n",
+      "analysis_en": "Reference: Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders...\n\nKey Points:\n• Nadda also accused Opposition MPs of disrupting speeches by Treasury-bench members while demanding uninterrupted opportunities for their own leaders\n",
+      "link": "https://www.thehindu.com/news/national/nadda-accuses-opposition-of-holding-rajya-sabha-to-ransom-after-congress-walkout/article71864229.ece"
+    },
+    {
+      "id": "6cd8c1460058",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:52:13+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Tremors reported in southern parts of Keralam’s Kasaragod; no damage",
+      "title_hi": "Tremors reported in southern parts of Keralam’s Kasaragod; no damage",
+      "summary_en": "Residents said they experienced a sudden shaking of the ground, with some also reporting a faint sound accompanying the tremors",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Residents said they experienced a sudden shaking of the ground, with some also reporting a faint sound accompanying the tremors",
+      "analysis_hi": "संदर्भ: Residents said they experienced a sudden shaking of the ground, with some also reporting a faint sound accompanying the tremors...\n\nप्रमुख बिंदु:\n• Residents said they experienced a sudden shaking of the ground, with some also reporting a faint sound accompanying the tremors\n",
+      "analysis_en": "Reference: Residents said they experienced a sudden shaking of the ground, with some also reporting a faint sound accompanying the tremors...\n\nKey Points:\n• Residents said they experienced a sudden shaking of the ground, with some also reporting a faint sound accompanying the tremors\n",
+      "link": "https://www.thehindu.com/news/national/kerala/tremors-reported-in-southern-parts-of-keralamss-kasaragod-no-damage/article71864211.ece"
+    },
+    {
+      "id": "27b58910a6c7",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:51:31+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Plea in SC challenges Madras HC ruling quashing Christian community entries in Schedule-I",
+      "title_hi": "Plea in SC challenges Madras HC ruling quashing Christian community entries in Schedule-I",
+      "summary_en": "A Division Bench headed by Justice G. Swaminathan had held that the entries were made without any quantifiable data",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A Division Bench headed by Justice G. Swaminathan had held that the entries were made without any quantifiable data",
+      "analysis_hi": "संदर्भ: A Division Bench headed by Justice G. Swaminathan had held that the entries were made without any quantifiable data...\n\nप्रमुख बिंदु:\n• A Division Bench headed by Justice G\n• Swaminathan had held that the entries were made without any quantifiable data\n",
+      "analysis_en": "Reference: A Division Bench headed by Justice G. Swaminathan had held that the entries were made without any quantifiable data...\n\nKey Points:\n• A Division Bench headed by Justice G\n• Swaminathan had held that the entries were made without any quantifiable data\n",
+      "link": "https://www.thehindu.com/news/national/plea-filed-in-sc-against-madras-hc-judgment-quashing-entries-covering-christian-communities-in-schedule-i/article71863934.ece"
+    },
+    {
+      "id": "b81933b5b5b4",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:48:54+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Tirupati pilgrims tragedy: Cancelled train tickets and a last minute car journey that proved fatal",
+      "title_hi": "Tirupati pilgrims tragedy: Cancelled train tickets and a last minute car journey that proved fatal",
+      "summary_en": "A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims",
+      "analysis_hi": "संदर्भ: A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims...\n\nप्रमुख बिंदु:\n• A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims\n",
+      "analysis_en": "Reference: A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims...\n\nKey Points:\n• A pall of gloom descended over Sidhalingapura, about 6 km from Mysuru city, as relatives waited to receive the bodies of the victims\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/cancelled-train-tickets-and-a-last-minute-car-journey-that-proved-fatal/article71862541.ece"
+    },
+    {
+      "id": "40f8713876c1",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:48:04+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Hyderabad, Cyberabad book 271 drunk-driving cases; 47 caught between 6 a.m. and 6 p.m.",
+      "title_hi": "Hyderabad, Cyberabad book 271 drunk-driving cases; 47 caught between 6 a.m. and 6 p.m.",
+      "summary_en": "Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement",
+      "analysis_hi": "संदर्भ: Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement...\n\nप्रमुख बिंदु:\n• Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement\n",
+      "analysis_en": "Reference: Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement...\n\nKey Points:\n• Daytime drive in Hyderabad results in 47 cases, while Cyberabad Police apprehend 224 offenders during weekend enforcement\n",
+      "link": "https://www.thehindu.com/news/cities/Hyderabad/hyderabad-cyberabad-book-271-drunk-driving-cases-47-caught-between-6-am-and-6-pm/article71862489.ece"
+    },
+    {
+      "id": "367989bcd4b9",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:44:41+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
+      "title_hi": "Tamil Nadu all-party meeting on Mekedatu gets under way in Chennai",
+      "summary_en": "Chief Minister C. Joseph Vijay is chairing the meeting. A resolution opposing the construction of the dam is expected to be adopted",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Chief Minister C. Joseph Vijay is chairing the meeting. A resolution opposing the construction of the dam is expected to be adopted",
+      "analysis_hi": "संदर्भ: Chief Minister C. Joseph Vijay is chairing the meeting. A resolution opposing the construction of the dam is expected to be adopted...\n\nप्रमुख बिंदु:\n• Joseph Vijay is chairing the meeting\n• A resolution opposing the construction of the dam is expected to be adopted\n",
+      "analysis_en": "Reference: Chief Minister C. Joseph Vijay is chairing the meeting. A resolution opposing the construction of the dam is expected to be adopted...\n\nKey Points:\n• Joseph Vijay is chairing the meeting\n• A resolution opposing the construction of the dam is expected to be adopted\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-all-party-meeting-mekedatu-dam-cm-vijay-chennai/article71864177.ece"
+    },
+    {
+      "id": "d5bb06273dbc",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:43:29+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Conversions and reservation | Explained",
+      "title_hi": "Conversions and reservation | Explained",
+      "summary_en": "Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt. should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most marginalised",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt. should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most marginalised",
+      "analysis_hi": "संदर्भ: Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt. should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most mar...\n\nप्रमुख बिंदु:\n• Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt\n• should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most marginalised\n",
+      "analysis_en": "Reference: Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt. should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most mar...\n\nKey Points:\n• Madras High Court holds that reservation for certain Christian communities must be backed by independent evidence of social backwardness and inadequate representation; govt\n• should undertake an updated study and use caste census data to address gaps and ensure reservation benefits reach the most marginalised\n",
+      "link": "https://www.thehindu.com/news/national/conversions-and-reservation-explained/article71861866.ece"
+    },
+    {
+      "id": "c2ca664dd699",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:42:51+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Explained: The LBP irrigation system and how it is distributing water to farmers of three districts in T.N. in an El Niño year",
+      "title_hi": "Explained: The LBP irrigation system and how it is distributing water to farmers of three districts in T.N. in an El Niño year",
+      "summary_en": "Farmers in the second zone, who demanded water for punjai irrigation from December 15, have been asking for a definite water release schedule so that they can plan their cultivation activities",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Farmers in the second zone, who demanded water for punjai irrigation from December 15, have been asking for a definite water release schedule so that they can plan their cultivation activities",
+      "analysis_hi": "संदर्भ: Farmers in the second zone, who demanded water for punjai irrigation from December 15, have been asking for a definite water release schedule so that they can plan their cultivation activities...\n\nप्रमुख बिंदु:\n• Farmers in the second zone, who demanded water for punjai irrigation from December 15, have been asking for a definite water release schedule so that they can plan their cultivation activities\n",
+      "analysis_en": "Reference: Farmers in the second zone, who demanded water for punjai irrigation from December 15, have been asking for a definite water release schedule so that they can plan their cultivation activities...\n\nKey Points:\n• Farmers in the second zone, who demanded water for punjai irrigation from December 15, have been asking for a definite water release schedule so that they can plan their cultivation activities\n",
+      "link": "https://www.thehindu.com/news/national/tamil-nadu/explained-the-lbp-irrigation-system-and-how-it-is-distributing-water-to-farmers-of-three-districts-in-tn-in-an-el-nino-year/article71864073.ece"
+    },
+    {
+      "id": "66938872d2c2",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:36:10+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Flight operations at Srinagar airport suspended for third consecutive day",
+      "title_hi": "Flight operations at Srinagar airport suspended for third consecutive day",
+      "summary_en": "Four airlines cancel 26 flights as snow-clearance operations continue; resumption subject to inspection and safety clearances",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Four airlines cancel 26 flights as snow-clearance operations continue; resumption subject to inspection and safety clearances",
+      "analysis_hi": "संदर्भ: Four airlines cancel 26 flights as snow-clearance operations continue; resumption subject to inspection and safety clearances...\n\nप्रमुख बिंदु:\n• Four airlines cancel 26 flights as snow-clearance operations continue; resumption subject to inspection and safety clearances\n",
+      "analysis_en": "Reference: Four airlines cancel 26 flights as snow-clearance operations continue; resumption subject to inspection and safety clearances...\n\nKey Points:\n• Four airlines cancel 26 flights as snow-clearance operations continue; resumption subject to inspection and safety clearances\n",
+      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/flight-operations-at-srinagar-airport-suspended-for-third-consecutive-day/article71864189.ece"
+    },
+    {
+      "id": "3fdab0308b6f",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:35:21+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "U.P. Police bust inter-State illegal sand mining network near Bihar border, seize 22 trucks",
+      "title_hi": "U.P. Police bust inter-State illegal sand mining network near Bihar border, seize 22 trucks",
+      "summary_en": "A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police",
+      "analysis_hi": "संदर्भ: A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police...\n\nप्रमुख बिंदु:\n• A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police\n",
+      "analysis_en": "Reference: A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police...\n\nKey Points:\n• A case has been registered against 52 people, including the driver of a mining department official and the drivers of the 22 trucks, besides some unidentified people, in connection with the alleged racket, says police\n",
+      "link": "https://www.thehindu.com/news/national/uttar-pradesh/up-police-bust-inter-state-illegal-sand-mining-network-near-bihar-border-seize-22-trucks/article71864121.ece"
+    },
+    {
+      "id": "de359a46b977",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:33:09+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Two dead, seven injured as fire rips through guest house in North east Delhi",
+      "title_hi": "Two dead, seven injured as fire rips through guest house in North east Delhi",
+      "summary_en": "Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed",
+      "analysis_hi": "संदर्भ: Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed...\n\nप्रमुख बिंदु:\n• Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed\n",
+      "analysis_en": "Reference: Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed...\n\nKey Points:\n• Woman among victims; basement blaze spreads through five-storey Muskan Guest House in northeast Delhi’s Kabir Nagar, with 10 fire service vehicles deployed\n",
+      "link": "https://www.thehindu.com/news/cities/Delhi/fire-in-oyo-guest-house-in-kabir-nagar-delhi/article71863862.ece"
+    },
+    {
+      "id": "0911ff999131",
+      "date": "28 Dec 2026",
+      "iso_date": "2026-12-28T06:15:23+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+      "title_hi": "Donald Trump calls Fed the ‘biggest’ U.S. enemy over China or Russia",
+      "summary_en": "The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent मुद्रास्फीति",
+      "analysis_hi": "संदर्भ: The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation...\n\nप्रमुख बिंदु:\n• The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation\n",
+      "analysis_en": "Reference: The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation...\n\nKey Points:\n• The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation\n",
+      "link": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
+    },
+    {
+      "id": "320db5bfea6a",
+      "date": "27 Dec 2026",
+      "iso_date": "2026-12-27T17:42:17+00:00",
+      "category": "ir",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "International Relations"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: India and its neighborhood- relations",
+        "GS-2: Important International institutions, agencies and fora"
+      ],
+      "title_en": "PM Modi calls on States to tap into opportunities from recent FTAs",
+      "title_hi": "PM Modi calls on States to tap into opportunities from recent FTAs",
+      "summary_en": "At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-सरकार’ and ‘whole-of-society’ approach to tackle drug abuse",
+      "analysis_hi": "संदर्भ: At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse...\n\nप्रमुख बिंदु:\n• At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse\n",
+      "analysis_en": "Reference: At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse...\n\nKey Points:\n• At Chief Secretaries’ meet, PM Modi also emphasises need for a ‘whole-of-government’ and ‘whole-of-society’ approach to tackle drug abuse\n",
+      "link": "https://www.thehindu.com/news/national/pm-modi-calls-on-states-to-tap-into-opportunities-from-recent-ftas/article71862677.ece"
+    },
+    {
+      "id": "01abfb78cf0f",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T17:24:24+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "title_hi": "Oil Industry seeks removal of windfall tax on fuel exports",
+      "summary_en": "The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products",
+      "analysis_hi": "संदर्भ: The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products...\n\nप्रमुख बिंदु:\n• The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products\n",
+      "analysis_en": "Reference: The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products...\n\nKey Points:\n• The FIPI has in its pre-Budget memorandum to the Finance Ministry has sought removal of the SAED, commonly referred to as the windfall tax, on exports of refined petroleum products\n",
+      "link": "https://www.thehindu.com/business/Industry/oil-industry-seeks-removal-of-windfall-tax-on-fuel-exports/article71857346.ece"
+    },
+    {
+      "id": "d1744afd0768",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T17:07:05+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
+      "title_hi": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
+      "summary_en": "OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings",
+      "analysis_hi": "संदर्भ: OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings...\n\nप्रमुख बिंदु:\n• OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings\n",
+      "analysis_en": "Reference: OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings...\n\nKey Points:\n• OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings\n",
+      "link": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece"
+    },
+    {
+      "id": "1a103a1d45d7",
+      "date": "25 Dec 2026",
+      "iso_date": "2026-12-25T03:30:35+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+      "title_hi": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
+      "summary_en": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
+      "analysis_hi": "संदर्भ: At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy...\n\nप्रमुख बिंदु:\n• At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy\n",
+      "analysis_en": "Reference: At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy...\n\nKey Points:\n• At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy\n",
+      "link": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
+    },
+    {
+      "id": "ed820f3222be",
+      "date": "24 Dec 2026",
+      "iso_date": "2026-12-24T17:01:32+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
+      "title_hi": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
+      "summary_en": "The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
+      "analysis_hi": "संदर्भ: The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers...\n\nप्रमुख बिंदु:\n• The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers\n",
+      "analysis_en": "Reference: The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers...\n\nKey Points:\n• The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers\n",
+      "link": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
+    },
+    {
+      "id": "a39caa88a8fd",
+      "date": "24 Dec 2026",
+      "iso_date": "2026-12-24T16:50:51+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "Food inflation broadens as price pressures spread across states: RBI",
+      "title_hi": "Food inflation broadens as price pressures spread across states: RBI",
+      "summary_en": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Headline CPI मुद्रास्फीति remains above the upper tolerance level of 6% for the second consecutive month.",
+      "analysis_hi": "संदर्भ: Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month....\n\nप्रमुख बिंदु:\n• Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.\n",
+      "analysis_en": "Reference: Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month....\n\nKey Points:\n• Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.\n",
+      "link": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece"
+    },
+    {
+      "id": "747997e8fddb",
+      "date": "24 Dec 2026",
+      "iso_date": "2026-12-24T16:20:35+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
+      "title_hi": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
+      "summary_en": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000",
+      "analysis_hi": "संदर्भ: Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000...\n\nप्रमुख बिंदु:\n• Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000\n",
+      "analysis_en": "Reference: Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000...\n\nKey Points:\n• Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000\n",
+      "link": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
+    },
+    {
+      "id": "973ce56d480d",
+      "date": "24 Dec 2026",
+      "iso_date": "2026-12-24T16:12:33+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+      "title_hi": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
+      "summary_en": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
+      "analysis_hi": "संदर्भ: India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26....\n\nप्रमुख बिंदु:\n• India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.\n",
+      "analysis_en": "Reference: India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26....\n\nKey Points:\n• India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.\n",
+      "link": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece"
+    },
+    {
+      "id": "c055830a32ee",
+      "date": "23 Dec 2026",
+      "iso_date": "2026-12-23T16:19:07+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore",
+      "title_hi": "PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore",
+      "summary_en": "The MNRE minister informed that 1 lakh installations are being facilitated every five days.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The MNRE minister informed that 1 lakh installations are being facilitated every five days.",
+      "analysis_hi": "संदर्भ: The MNRE minister informed that 1 lakh installations are being facilitated every five days....\n\nप्रमुख बिंदु:\n• The MNRE minister informed that 1 lakh installations are being facilitated every five days.\n",
+      "analysis_en": "Reference: The MNRE minister informed that 1 lakh installations are being facilitated every five days....\n\nKey Points:\n• The MNRE minister informed that 1 lakh installations are being facilitated every five days.\n",
+      "link": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece"
+    },
+    {
+      "id": "ef1b931a6c71",
+      "date": "23 Dec 2026",
+      "iso_date": "2026-12-23T13:53:09+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Coal stocks at thermal plants rise to 25.1 MT: MoS Coal",
+      "title_hi": "Coal stocks at thermal plants rise to 25.1 MT: MoS Coal",
+      "summary_en": "The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.",
+      "analysis_hi": "संदर्भ: The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit....\n\nप्रमुख बिंदु:\n• The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.\n",
+      "analysis_en": "Reference: The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit....\n\nKey Points:\n• The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.\n",
+      "link": "https://www.thehindu.com/business/Economy/coal-stocks-at-thermal-plants-rise-to-251-mt-mos-coal/article71849197.ece"
+    },
+    {
+      "id": "71d26f9a3d21",
+      "date": "22 Dec 2026",
+      "iso_date": "2026-12-22T16:31:59+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Crude oil imports fall 6.2%, but import bill surges 54%",
+      "title_hi": "Crude oil imports fall 6.2%, but import bill surges 54%",
+      "summary_en": "The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.",
+      "analysis_hi": "संदर्भ: The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts....\n\nप्रमुख बिंदु:\n• The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.\n",
+      "analysis_en": "Reference: The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts....\n\nKey Points:\n• The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.\n",
+      "link": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece"
+    },
+    {
+      "id": "69cc97916e3c",
+      "date": "22 Dec 2026",
+      "iso_date": "2026-12-22T11:18:17+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
+      "title_hi": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
+      "summary_en": "Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Data presented to संसद shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries",
+      "analysis_hi": "संदर्भ: Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries...\n\nप्रमुख बिंदु:\n• Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries\n",
+      "analysis_en": "Reference: Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries...\n\nKey Points:\n• Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries\n",
+      "link": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
+    },
+    {
+      "id": "3c54274f6860",
+      "date": "21 Dec 2026",
+      "iso_date": "2026-12-21T16:11:40+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Four projects approved under ₹37,500-crore coal gasification scheme",
+      "title_hi": "Four projects approved under ₹37,500-crore coal gasification scheme",
+      "summary_en": "The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.",
+      "analysis_hi": "संदर्भ: The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows....\n\nप्रमुख बिंदु:\n• The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.\n",
+      "analysis_en": "Reference: The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows....\n\nKey Points:\n• The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.\n",
+      "link": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece"
+    },
+    {
+      "id": "b212af95d510",
+      "date": "21 Dec 2026",
+      "iso_date": "2026-12-21T15:28:40+00:00",
+      "category": "schemes",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2",
+        "GS-3"
+      ],
+      "subjects": [
+        "Schemes",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Welfare schemes for vulnerable sections",
+        "GS-3: Government policies and interventions"
+      ],
+      "title_en": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
+      "title_hi": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
+      "summary_en": "PMUY scheme presently has a total of 10.57 crore beneficiaries.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। PMUY योजना presently has a total of 10.57 crore beneficiaries.",
+      "analysis_hi": "संदर्भ: PMUY scheme presently has a total of 10.57 crore beneficiaries....\n\nप्रमुख बिंदु:\n• PMUY scheme presently has a total of 10.57 crore beneficiaries.\n",
+      "analysis_en": "Reference: PMUY scheme presently has a total of 10.57 crore beneficiaries....\n\nKey Points:\n• PMUY scheme presently has a total of 10.57 crore beneficiaries.\n",
+      "link": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece"
+    },
+    {
+      "id": "ec393e88bf2e",
+      "date": "21 Dec 2026",
+      "iso_date": "2026-12-21T14:50:32+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+      "title_hi": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
+      "summary_en": "The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000",
+      "analysis_hi": "संदर्भ: The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000...\n\nप्रमुख बिंदु:\n• The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000\n",
+      "analysis_en": "Reference: The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000...\n\nKey Points:\n• The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000\n",
+      "link": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece"
+    },
+    {
+      "id": "d9a63dd0ccc9",
+      "date": "21 Dec 2026",
+      "iso_date": "2026-12-21T14:01:24+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "OMCs lose ₹88,153 crore on petrol, diesel sales in eight months",
+      "title_hi": "OMCs lose ₹88,153 crore on petrol, diesel sales in eight months",
+      "summary_en": "Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.",
+      "analysis_hi": "संदर्भ: Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies....\n\nप्रमुख बिंदु:\n• Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.\n",
+      "analysis_en": "Reference: Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies....\n\nKey Points:\n• Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.\n",
+      "link": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece"
+    },
+    {
+      "id": "b76396cfd909",
+      "date": "20 Dec 2026",
+      "iso_date": "2026-12-20T09:16:19+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "How significant is the India-Canada CEPA | Explained",
+      "title_hi": "How significant is the India-Canada CEPA | Explained",
+      "summary_en": "From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way",
+      "analysis_hi": "संदर्भ: From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way...\n\nप्रमुख बिंदु:\n• From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way\n",
+      "analysis_en": "Reference: From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way...\n\nKey Points:\n• From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way\n",
+      "link": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece"
+    },
+    {
+      "id": "05a8a8dae748",
+      "date": "20 Dec 2026",
+      "iso_date": "2026-12-20T02:14:01+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Whatever form, gold is gold",
+      "title_hi": "Whatever form, gold is gold",
+      "summary_en": "Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold",
+      "analysis_hi": "संदर्भ: Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold...\n\nप्रमुख बिंदु:\n• Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold\n",
+      "analysis_en": "Reference: Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold...\n\nKey Points:\n• Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold\n",
+      "link": "https://www.thehindu.com/business/Economy/whatever-form-gold-is-gold/article71837355.ece"
+    },
     {
       "id": "978dcfdef76f",
       "date": "27 Dec 2026",
@@ -513,462 +1591,6 @@
       "analysis_hi": "संदर्भ: Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial v...\n\nप्रमुख बिंदु:\n• Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans\n• Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability, raising questions about the cost of microfinance-led financial inclusion, reports Satyasundar Barik\n",
       "analysis_en": "Reference: Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans. Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial v...\n\nKey Points:\n• Women in Odisha are getting trapped in cycles of debt, borrowing from multiple microfinance institutions and private moneylenders to meet household expenses and repay existing loans\n• Limited access to formal banking, high interest rates and coercive recovery practices have deepened their financial vulnerability, raising questions about the cost of microfinance-led financial inclusion, reports Satyasundar Barik\n",
       "link": "https://www.thehindu.com/news/national/odisha/easy-loans-endless-debt/article71845101.ece"
-    },
-    {
-      "id": "d1744afd0768",
-      "date": "25 Dec 2026",
-      "iso_date": "2026-12-25T17:07:05+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
-      "title_hi": "OMCs stare at ₹1.4 lakh crore funding need in FY27 as oil volatility, capex boost debt: CareEdge Ratings",
-      "summary_en": "OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings",
-      "analysis_hi": "संदर्भ: OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings...\n\nप्रमुख बिंदु:\n• OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings\n",
-      "analysis_en": "Reference: OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings...\n\nKey Points:\n• OMC profitability is also expected to moderate in FY27 from the near-record levels of FY26, as volatile crude prices, pressure on margins, LPG under-recoveries and higher logistics costs weigh on earnings\n",
-      "link": "https://www.thehindu.com/business/Industry/indian-oil-marketing-companies-funding-requirement/article71857305.ece"
-    },
-    {
-      "id": "1a103a1d45d7",
-      "date": "25 Dec 2026",
-      "iso_date": "2026-12-25T03:30:35+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
-      "title_hi": "SEBI’s disclosure rollback: Ease of investment at the cost of market transparency?",
-      "summary_en": "At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy",
-      "analysis_hi": "संदर्भ: At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy...\n\nप्रमुख बिंदु:\n• At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy\n",
-      "analysis_en": "Reference: At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy...\n\nKey Points:\n• At its 216th Board meeting, SEBI scrapped the Additional Disclosure Framework (ADF) for foreign portfolio investors, introduced in August 2023, after the Adani-Hindenburg controversy\n",
-      "link": "https://www.thehindu.com/business/Economy/sebis-disclosure-rollback-ease-of-investment-at-the-cost-of-market-transparency/article71855539.ece"
-    },
-    {
-      "id": "ed820f3222be",
-      "date": "24 Dec 2026",
-      "iso_date": "2026-12-24T17:01:32+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
-      "title_hi": "Lok Sabha clears three GST Bills removing officials’ power to arrest, increasing prosecution ceiling",
-      "summary_en": "The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers",
-      "analysis_hi": "संदर्भ: The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers...\n\nप्रमुख बिंदु:\n• The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers\n",
-      "analysis_en": "Reference: The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers...\n\nKey Points:\n• The three Bills, along with last year’s GST 2.0 rate cuts, have made rates and processes ‘completely simplified’, says Finance Minister Nirmala Sitharaman; she says the revamped GST regime has averted cascading or overlapping taxes on consumers\n",
-      "link": "https://www.thehindu.com/business/Economy/lok-sabha-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-officers-raise-prosecution-threshold/article71852529.ece"
-    },
-    {
-      "id": "a39caa88a8fd",
-      "date": "24 Dec 2026",
-      "iso_date": "2026-12-24T16:50:51+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "Food inflation broadens as price pressures spread across states: RBI",
-      "title_hi": "Food inflation broadens as price pressures spread across states: RBI",
-      "summary_en": "Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Headline CPI मुद्रास्फीति remains above the upper tolerance level of 6% for the second consecutive month.",
-      "analysis_hi": "संदर्भ: Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month....\n\nप्रमुख बिंदु:\n• Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.\n",
-      "analysis_en": "Reference: Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month....\n\nKey Points:\n• Headline CPI inflation remains above the upper tolerance level of 6% for the second consecutive month.\n",
-      "link": "https://www.thehindu.com/business/Economy/food-inflation-broadens-as-price-pressures-spread-across-states-rbi/article71854070.ece"
-    },
-    {
-      "id": "747997e8fddb",
-      "date": "24 Dec 2026",
-      "iso_date": "2026-12-24T16:20:35+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
-      "title_hi": "GST Bills will reduce compliance costs, further ease of doing business: Sitharaman",
-      "summary_en": "Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000",
-      "analysis_hi": "संदर्भ: Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000...\n\nप्रमुख बिंदु:\n• Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000\n",
-      "analysis_en": "Reference: Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000...\n\nKey Points:\n• Finance Minister says Bills will provide certainty; provisions entail removing GST officers’ power to arrest, raising the prosecution threshold to ₹5 crore, and abolishing tax notices if the sum involved is below ₹10,000\n",
-      "link": "https://www.thehindu.com/news/national/gst-bills-will-reduce-compliance-costs-further-ease-of-doing-business-sitharaman/article71850171.ece"
-    },
-    {
-      "id": "973ce56d480d",
-      "date": "24 Dec 2026",
-      "iso_date": "2026-12-24T16:12:33+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
-      "title_hi": "India’s net FDI rises to $9.6 billion in April-October; FPI inflows gather pace",
-      "summary_en": "India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.",
-      "analysis_hi": "संदर्भ: India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26....\n\nप्रमुख बिंदु:\n• India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.\n",
-      "analysis_en": "Reference: India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26....\n\nKey Points:\n• India’s CAD widens to US$ 19.2 billion (2.0 per cent of GDP) in Q2:2026-27 as compared to US$ 18.8 billion (2.1 per cent of GDP) in Q2:2025-26.\n",
-      "link": "https://www.thehindu.com/business/Economy/indias-net-fdi-rises-to-96-billion-in-april-october-fpi-inflows-gather-pace/article71853904.ece"
-    },
-    {
-      "id": "c055830a32ee",
-      "date": "23 Dec 2026",
-      "iso_date": "2026-12-23T16:19:07+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore",
-      "title_hi": "PM Surya Ghar covers 75 lakh households; subsidy payout tops ₹39,522 crore",
-      "summary_en": "The MNRE minister informed that 1 lakh installations are being facilitated every five days.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The MNRE minister informed that 1 lakh installations are being facilitated every five days.",
-      "analysis_hi": "संदर्भ: The MNRE minister informed that 1 lakh installations are being facilitated every five days....\n\nप्रमुख बिंदु:\n• The MNRE minister informed that 1 lakh installations are being facilitated every five days.\n",
-      "analysis_en": "Reference: The MNRE minister informed that 1 lakh installations are being facilitated every five days....\n\nKey Points:\n• The MNRE minister informed that 1 lakh installations are being facilitated every five days.\n",
-      "link": "https://www.thehindu.com/business/Industry/pm-surya-ghar-covers-75-lakh-households-subsidy-payout-tops-39522-crore/article71849851.ece"
-    },
-    {
-      "id": "ef1b931a6c71",
-      "date": "23 Dec 2026",
-      "iso_date": "2026-12-23T13:53:09+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Coal stocks at thermal plants rise to 25.1 MT: MoS Coal",
-      "title_hi": "Coal stocks at thermal plants rise to 25.1 MT: MoS Coal",
-      "summary_en": "The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.",
-      "analysis_hi": "संदर्भ: The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit....\n\nप्रमुख बिंदु:\n• The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.\n",
-      "analysis_en": "Reference: The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit....\n\nKey Points:\n• The figures represent replenishing inventory for a specific period and exclude coal stocks at pitheads and in transit.\n",
-      "link": "https://www.thehindu.com/business/Economy/coal-stocks-at-thermal-plants-rise-to-251-mt-mos-coal/article71849197.ece"
-    },
-    {
-      "id": "71d26f9a3d21",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T16:31:59+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Crude oil imports fall 6.2%, but import bill surges 54%",
-      "title_hi": "Crude oil imports fall 6.2%, but import bill surges 54%",
-      "summary_en": "The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.",
-      "analysis_hi": "संदर्भ: The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts....\n\nप्रमुख बिंदु:\n• The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.\n",
-      "analysis_en": "Reference: The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts....\n\nKey Points:\n• The contrasting trends reflect the sharp increase in crude prices and changing procurement patterns amid geopolitical disruptions in West Asia, according to experts.\n",
-      "link": "https://www.thehindu.com/business/Economy/crude-oil-imports-fall-62-but-import-bill-surges-54/article71846386.ece"
-    },
-    {
-      "id": "69cc97916e3c",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T11:18:17+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
-      "title_hi": "Bank loan write-offs fell to five-year low of ₹1.36 lakh crore in 2025-26 even as recoveries rose",
-      "summary_en": "Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Data presented to संसद shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries",
-      "analysis_hi": "संदर्भ: Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries...\n\nप्रमुख बिंदु:\n• Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries\n",
-      "analysis_en": "Reference: Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries...\n\nKey Points:\n• Data presented to Parliament shows that public sector banks are leading this improvement in both declining write-offs and increasing recoveries\n",
-      "link": "https://www.thehindu.com/business/Economy/bank-loan-write-offs-fell-to-five-year-low-of-136-lakh-crore-in-2025-26-even-as-recoveries-rose/article71844204.ece"
-    },
-    {
-      "id": "3c54274f6860",
-      "date": "21 Dec 2026",
-      "iso_date": "2026-12-21T16:11:40+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Four projects approved under ₹37,500-crore coal gasification scheme",
-      "title_hi": "Four projects approved under ₹37,500-crore coal gasification scheme",
-      "summary_en": "The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.",
-      "analysis_hi": "संदर्भ: The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows....\n\nप्रमुख बिंदु:\n• The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.\n",
-      "analysis_en": "Reference: The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows....\n\nKey Points:\n• The current ₹37,500 crore incentive package – approved in May this year – received nine applications till date across two sixty-day rolling application windows.\n",
-      "link": "https://www.thehindu.com/business/Economy/four-projects-approved-under-37500-crore-coal-gasification-scheme/article71842420.ece"
-    },
-    {
-      "id": "b212af95d510",
-      "date": "21 Dec 2026",
-      "iso_date": "2026-12-21T15:28:40+00:00",
-      "category": "schemes",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2",
-        "GS-3"
-      ],
-      "subjects": [
-        "Schemes",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Welfare schemes for vulnerable sections",
-        "GS-3: Government policies and interventions"
-      ],
-      "title_en": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
-      "title_hi": "PMUY LPG refills rise 6.5% to 49.21 crore in FY26",
-      "summary_en": "PMUY scheme presently has a total of 10.57 crore beneficiaries.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। PMUY योजना presently has a total of 10.57 crore beneficiaries.",
-      "analysis_hi": "संदर्भ: PMUY scheme presently has a total of 10.57 crore beneficiaries....\n\nप्रमुख बिंदु:\n• PMUY scheme presently has a total of 10.57 crore beneficiaries.\n",
-      "analysis_en": "Reference: PMUY scheme presently has a total of 10.57 crore beneficiaries....\n\nKey Points:\n• PMUY scheme presently has a total of 10.57 crore beneficiaries.\n",
-      "link": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece"
-    },
-    {
-      "id": "ec393e88bf2e",
-      "date": "21 Dec 2026",
-      "iso_date": "2026-12-21T14:50:32+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
-      "title_hi": "Winter Session of Parliament: Govt introduces three GST Bills to put into effect compliance, regulatory reforms",
-      "summary_en": "The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000",
-      "analysis_hi": "संदर्भ: The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000...\n\nप्रमुख बिंदु:\n• The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000\n",
-      "analysis_en": "Reference: The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000...\n\nKey Points:\n• The changes include removing GST officers’ power of arrest, raising the prosecution threshold to ₹5 crore, and doing away with tax notices where the tax involved is below ₹10,000\n",
-      "link": "https://www.thehindu.com/business/Economy/winter-session-of-parliament-nirmala-sitharaman-introduces-three-gst-amendment-bills-in-lok-sabha/article71840683.ece"
-    },
-    {
-      "id": "d9a63dd0ccc9",
-      "date": "21 Dec 2026",
-      "iso_date": "2026-12-21T14:01:24+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "OMCs lose ₹88,153 crore on petrol, diesel sales in eight months",
-      "title_hi": "OMCs lose ₹88,153 crore on petrol, diesel sales in eight months",
-      "summary_en": "Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.",
-      "analysis_hi": "संदर्भ: Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies....\n\nप्रमुख बिंदु:\n• Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.\n",
-      "analysis_en": "Reference: Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies....\n\nKey Points:\n• Suresh Gopi, MoS Petroleum and Natural Gas emphasised that notwithstanding the “significant” losses on the sale of petrol and diesel, retail prices of petrol and diesel were increased marginally by the state-owned oil-marketing companies.\n",
-      "link": "https://www.thehindu.com/business/Economy/omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months/article71841604.ece"
-    },
-    {
-      "id": "b76396cfd909",
-      "date": "20 Dec 2026",
-      "iso_date": "2026-12-20T09:16:19+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "How significant is the India-Canada CEPA | Explained",
-      "title_hi": "How significant is the India-Canada CEPA | Explained",
-      "summary_en": "From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way",
-      "analysis_hi": "संदर्भ: From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way...\n\nप्रमुख बिंदु:\n• From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way\n",
-      "analysis_en": "Reference: From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way...\n\nKey Points:\n• From strained relations not too long ago to completing negotiations on a trade deal in less than 10 months, India-Canada relations have come a long way\n",
-      "link": "https://www.thehindu.com/business/Economy/how-significant-is-the-india-canada-cepa-explained/article71831615.ece"
-    },
-    {
-      "id": "05a8a8dae748",
-      "date": "20 Dec 2026",
-      "iso_date": "2026-12-20T02:14:01+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Whatever form, gold is gold",
-      "title_hi": "Whatever form, gold is gold",
-      "summary_en": "Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold",
-      "analysis_hi": "संदर्भ: Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold...\n\nप्रमुख बिंदु:\n• Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold\n",
-      "analysis_en": "Reference: Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold...\n\nKey Points:\n• Young and middle-aged professionals prefer gold ETF (financial gold) as part of their trading portfolio while older investors are typically more comfortable with possessing physical gold\n",
-      "link": "https://www.thehindu.com/business/Economy/whatever-form-gold-is-gold/article71837355.ece"
     },
     {
       "id": "04e09fa7a15f",
@@ -5068,635 +5690,6 @@
       "analysis_hi": "संदर्भ: Rahul Gandhi uneasy as DMK MP reads Stalin’s note at Christmas party...\n\nप्रमुख बिंदु:\n• Rahul Gandhi uneasy as DMK MP reads Stalin’s note at Christmas party\n",
       "analysis_en": "Reference: Rahul Gandhi uneasy as DMK MP reads Stalin’s note at Christmas party...\n\nKey Points:\n• Rahul Gandhi uneasy as DMK MP reads Stalin’s note at Christmas party\n",
       "link": "https://indianexpress.com/article/delhi-confidential/delhi-confidential-derek-obrien-sp-red-cap-mahua-moitra-dog-plea-hits-hc-hurdle-11017479/"
-    },
-    {
-      "id": "5c67c7b5b2cf",
-      "date": "23 Dec 2026",
-      "iso_date": "2026-12-23T04:53:05+00:00",
-      "category": "polity",
-      "source": "Indian Express",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility",
-      "title_hi": "Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility",
-      "summary_en": "Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility",
-      "analysis_hi": "संदर्भ: Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility...\n\nप्रमुख बिंदु:\n• Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility\n",
-      "analysis_en": "Reference: Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility...\n\nKey Points:\n• Sonia Gandhi case: What Indian law says about citizenship, electoral roll eligibility\n",
-      "link": "https://indianexpress.com/article/legal-news/sonia-gandhi-indian-law-citizenship-electoral-roll-eligibility-11016605/"
-    },
-    {
-      "id": "9ed0507d1340",
-      "date": "23 Dec 2026",
-      "iso_date": "2026-12-23T04:43:40+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Human-animal conflict will now be treated as natural disaster, says Karnataka Chief Minister D.K. Shivakumar",
-      "title_hi": "Human-animal conflict will now be treated as natural disaster, says Karnataka Chief Minister D.K. Shivakumar",
-      "summary_en": "Three elephant soft release centres to be set up to tackle human-elephant conflicts, says D.K. Shivakumar",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Three elephant soft release centres to be set up to tackle human-elephant conflicts, says D.K. Shivakumar",
-      "analysis_hi": "संदर्भ: Three elephant soft release centres to be set up to tackle human-elephant conflicts, says D.K. Shivakumar...\n\nप्रमुख बिंदु:\n• Three elephant soft release centres to be set up to tackle human-elephant conflicts, says D.K\n",
-      "analysis_en": "Reference: Three elephant soft release centres to be set up to tackle human-elephant conflicts, says D.K. Shivakumar...\n\nKey Points:\n• Three elephant soft release centres to be set up to tackle human-elephant conflicts, says D.K\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/human-animal-conflict-will-now-be-treated-as-natural-disaster-says-karnataka-chief-minister-dk-shivakumar/article71845124.ece"
-    },
-    {
-      "id": "36b83aa81fb8",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:51:25+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
-      "title_hi": "Tamil Thai Vazhthu must be played first during convocations of State-run universities: Justice N. Anand Venkatesh of Madras HC",
-      "summary_en": "The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor",
-      "analysis_hi": "संदर्भ: The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor...\n\nप्रमुख बिंदु:\n• The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor\n",
-      "analysis_en": "Reference: The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor...\n\nKey Points:\n• The judge also says the Centre’s circular on playing of Vande Mataram may not apply to State university convocations where the Governor participates in his capacity as their Chancellor\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/tamil-thai-vazhthu-must-be-played-first-during-convocations-of-state-run-universities-justice-n-anand-venkatesh-of-madras-hc/article71841478.ece"
-    },
-    {
-      "id": "e9058bac4bc7",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:49:58+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Crop failure pushes farmer to end life in Thanjavur district",
-      "title_hi": "Crop failure pushes farmer to end life in Thanjavur district",
-      "summary_en": "Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region",
-      "analysis_hi": "संदर्भ: Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region...\n\nप्रमुख बिंदु:\n• Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region\n",
-      "analysis_en": "Reference: Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region...\n\nKey Points:\n• Shanmugam’s death has triggered concern among farmers and political circles over the deepening crisis in the Cauvery delta region\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/crop-failure-pushes-farmer-to-end-life-in-thanjavur-district/article71844036.ece"
-    },
-    {
-      "id": "6d5d2b2ff31b",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:48:51+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
-      "title_hi": "Parliament Winter Session LIVE: Rijiju says Opposition 'trying to run away from discussion', as members protest over tribal rights issues",
-      "summary_en": "Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock",
-      "analysis_hi": "संदर्भ: Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock...\n\nप्रमुख बिंदु:\n• Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock\n",
-      "analysis_en": "Reference: Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock...\n\nKey Points:\n• Kharge accuses V-P of acting like 'volunteer of RSS' in Rajya Sabha; Lok Sabha Speaker chairs meeting between Govt, Oppn to break deadlock\n",
-      "link": "https://www.thehindu.com/news/national/parliament-winter-session-live-updates-december-22-2026/article71843743.ece"
-    },
-    {
-      "id": "209b01ecd3d1",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:48:04+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "M.P. police outpost blast: Arrested man 'planted bomb' at behest of three unknown persons, says ATS",
-      "title_hi": "M.P. police outpost blast: Arrested man 'planted bomb' at behest of three unknown persons, says ATS",
-      "summary_en": "ATS is currently interrogating the accused to uncover his connections, identify the three unknown individuals, and ascertain the alleged conspiracy behind the explosion, says ATS",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ATS is currently interrogating the accused to uncover his connections, identify the three unknown individuals, and ascertain the alleged conspiracy behind the explosion, says ATS",
-      "analysis_hi": "संदर्भ: ATS is currently interrogating the accused to uncover his connections, identify the three unknown individuals, and ascertain the alleged conspiracy behind the explosion, says ATS...\n\nप्रमुख बिंदु:\n• ATS is currently interrogating the accused to uncover his connections, identify the three unknown individuals, and ascertain the alleged conspiracy behind the explosion, says ATS\n",
-      "analysis_en": "Reference: ATS is currently interrogating the accused to uncover his connections, identify the three unknown individuals, and ascertain the alleged conspiracy behind the explosion, says ATS...\n\nKey Points:\n• ATS is currently interrogating the accused to uncover his connections, identify the three unknown individuals, and ascertain the alleged conspiracy behind the explosion, says ATS\n",
-      "link": "https://www.thehindu.com/news/national/madhya-pradesh/mp-police-outpost-blast-arrested-man-planted-bomb-at-behest-of-three-unknown-persons-says-ats/article71844061.ece"
-    },
-    {
-      "id": "0beb9bc95f35",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:43:02+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
-      "title_hi": "Mekedatu’s surrounding landscape has recorded tiger presence: NTCA",
-      "summary_en": "National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation",
-      "analysis_hi": "संदर्भ: National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation...\n\nप्रमुख बिंदु:\n• National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation\n",
-      "analysis_en": "Reference: National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation...\n\nKey Points:\n• National Tiger Conservation Authority observed in a letter that though the project area did not form part of any notified tiger reserve, tiger presence had been recorded in the surrounding landscape during the 2018 and 2022 cycles of the All India Tiger Estimation\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/mekedatus-surrounding-landscape-has-recorded-tiger-presence-ntca/article71843973.ece"
-    },
-    {
-      "id": "e0367ccec32d",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:40:13+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Sonia Gandhi voter-list case: Delhi Police submit FIR copy, compliance report to Rouse Avenue court",
-      "title_hi": "Sonia Gandhi voter-list case: Delhi Police submit FIR copy, compliance report to Rouse Avenue court",
-      "summary_en": "Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response",
-      "analysis_hi": "संदर्भ: Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response...\n\nप्रमुख बिंदु:\n• Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response\n",
-      "analysis_en": "Reference: Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response...\n\nKey Points:\n• Submission follows December 19 direction to register a case over her alleged inclusion in the 1980 electoral roll, three years before she acquired Indian citizenship; Sonia Gandhi says she has nothing to add to her party’s response\n",
-      "link": "https://www.thehindu.com/news/national/sonia-gandhi-voter-list-case-delhi-police-submit-fir-copy-compliance-report-to-rouse-avenue-court/article71844014.ece"
-    },
-    {
-      "id": "ce5d3c2b7c9f",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:40:03+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Vijay urges Modi to withdraw National Board for Wildlife’s recommendation for Mekedatu project",
-      "title_hi": "Vijay urges Modi to withdraw National Board for Wildlife’s recommendation for Mekedatu project",
-      "summary_en": "In a letter to the Prime Minister, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। In a letter to the प्रधानमंत्री, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs",
-      "analysis_hi": "संदर्भ: In a letter to the Prime Minister, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs...\n\nप्रमुख बिंदु:\n• In a letter to the Prime Minister, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs\n",
-      "analysis_en": "Reference: In a letter to the Prime Minister, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs...\n\nKey Points:\n• In a letter to the Prime Minister, he says the Cauvery is a deficit river basin and there is no scope for additional utilisation of its waters or creation of new storage reservoirs\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/vijay-urges-modi-to-withdraw-national-board-for-wildlifes-recommendation-for-mekedatu-project/article71841956.ece"
-    },
-    {
-      "id": "ba45ecbefff5",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:37:08+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
-      "title_hi": "Supreme Court gets two new judges, reaches full sanctioned strength of 38",
-      "summary_en": "Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India",
-      "analysis_hi": "संदर्भ: Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India...\n\nप्रमुख बिंदु:\n• Justices Ashwani Kumar Mishra and K.M\n• Nataraj take oath; both are in line to become Chief Justices of India\n",
-      "analysis_en": "Reference: Justices Ashwani Kumar Mishra and K.M. Nataraj take oath; both are in line to become Chief Justices of India...\n\nKey Points:\n• Justices Ashwani Kumar Mishra and K.M\n• Nataraj take oath; both are in line to become Chief Justices of India\n",
-      "link": "https://www.thehindu.com/news/national/supreme-court-gets-two-new-judges-reaches-full-sanctioned-strength-of-38/article71844051.ece"
-    },
-    {
-      "id": "b745674e6e4a",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:36:37+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Chinakuri mine blast: ECL begins process of handing over bodies of six workers to next of kin",
-      "title_hi": "Chinakuri mine blast: ECL begins process of handing over bodies of six workers to next of kin",
-      "summary_en": "The families had expressed apprehension that verbal assurances made by the authorities might not translate into concrete benefits",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The families had expressed apprehension that verbal assurances made by the authorities might not translate into concrete benefits",
-      "analysis_hi": "संदर्भ: The families had expressed apprehension that verbal assurances made by the authorities might not translate into concrete benefits...\n\nप्रमुख बिंदु:\n• The families had expressed apprehension that verbal assurances made by the authorities might not translate into concrete benefits\n",
-      "analysis_en": "Reference: The families had expressed apprehension that verbal assurances made by the authorities might not translate into concrete benefits...\n\nKey Points:\n• The families had expressed apprehension that verbal assurances made by the authorities might not translate into concrete benefits\n",
-      "link": "https://www.thehindu.com/news/national/west-bengal/chinakuri-mine-blast-bodies-handover-over-updates/article71844047.ece"
-    },
-    {
-      "id": "50b84a9eccff",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:35:54+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "INCOIS identifies better ocean models for predicting cyclone intensification",
-      "title_hi": "INCOIS identifies better ocean models for predicting cyclone intensification",
-      "summary_en": "The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)",
-      "analysis_hi": "संदर्भ: The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)...\n\nप्रमुख बिंदु:\n• The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)\n",
-      "analysis_en": "Reference: The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)...\n\nKey Points:\n• The study found that two models, the Global Ocean Data Assimilation System (GODAS) and Hybrid Coordinate Ocean Model (HYCOM), generally performed better than the Regional Ocean Modelling System (ROMS) in estimating Tropical Cyclone Heat Potential (TCHP)\n",
-      "link": "https://www.thehindu.com/news/cities/Hyderabad//article71840913.ece"
-    },
-    {
-      "id": "4be4d6288173",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:32:46+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’",
-      "title_hi": "Asking questions in Parliament a ‘crime’: Rahul Gandhi says two of his posers to Govt. ‘blocked’",
-      "summary_en": "The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach संसद",
-      "analysis_hi": "संदर्भ: The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament...\n\nप्रमुख बिंदु:\n• The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament\n",
-      "analysis_en": "Reference: The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament...\n\nKey Points:\n• The Leader of the Opposition in the Lok Sabha said first, the Opposition's microphone was shut off, and now, the public's questions aren't even being allowed to reach Parliament\n",
-      "link": "https://www.thehindu.com/news/national/asking-questions-in-parliament-a-crime-rahul-gandhi-says-two-of-his-posers-to-govt-blocked/article71844041.ece"
-    },
-    {
-      "id": "5fb6b7a7fec5",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:30:37+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Bihar’s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker’s queries",
-      "title_hi": "Bihar’s expelled JD(U) MLA granted 10-day fresh time to respond State Assembly Speaker’s queries",
-      "summary_en": "The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including सुरक्षा arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up",
-      "analysis_hi": "संदर्भ: The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up...\n\nप्रमुख बिंदु:\n• The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up\n",
-      "analysis_en": "Reference: The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up...\n\nKey Points:\n• The Assembly Speaker Prem Kumar also reviewed other issues on December 21, including security arrangements for the assembly, its guest house and Legislators’ residential areas in view of several email bomb threats to blow them up\n",
-      "link": "https://www.thehindu.com/news/national/bihar/bihars-expelled-bahubali-jdu-mla-granted-10-day-fresh-time-to-respond-state-assembly-speakers-queries/article71841112.ece"
-    },
-    {
-      "id": "b42f4b65eb41",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:30:14+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
-      "title_hi": "It’s good: expelled JD(U) MLA Anant Singh on Lok Sabha clearing delimitation Bills",
-      "summary_en": "An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says",
-      "analysis_hi": "संदर्भ: An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says...\n\nप्रमुख बिंदु:\n• An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says\n",
-      "analysis_en": "Reference: An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says...\n\nKey Points:\n• An increase in the number of lawmakers ‘would mean more work being done for the people’, the five-term Mokama MLA says\n",
-      "link": "https://www.thehindu.com/news/national/bihar/its-good-expelled-jdu-mla-anant-singh-on-lok-sabha-clearing-delimitation-bills/article71769127.ece"
-    },
-    {
-      "id": "665d3f0efe2f",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:26:37+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Madras High Court grants anticipatory bail to E.V. Velu but not his son in lakebed sand excavation case",
-      "title_hi": "Madras High Court grants anticipatory bail to E.V. Velu but not his son in lakebed sand excavation case",
-      "summary_en": "Justice V. Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V. Kumaran",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Justice V. Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V. Kumaran",
-      "analysis_hi": "संदर्भ: Justice V. Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V. Kumaran...\n\nप्रमुख बिंदु:\n• Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V\n",
-      "analysis_en": "Reference: Justice V. Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V. Kumaran...\n\nKey Points:\n• Lakshminarayanan allows the advance bail application of the 76-year-old former Minister considering his age, but dismisses a similar petition filed by his 48-year-old son E.V\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/madras-high-court-grants-anticipatory-bail-to-ev-velu-but-not-his-son-in-lakebed-sand-excavation-case/article71843828.ece"
-    },
-    {
-      "id": "93c3828079fa",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T06:10:29+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Opposition protests on tribal rights disrupt both Houses on the first day of the Winter Session",
-      "title_hi": "Opposition protests on tribal rights disrupt both Houses on the first day of the Winter Session",
-      "summary_en": "Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains",
-      "analysis_hi": "संदर्भ: Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains...\n\nप्रमुख बिंदु:\n• Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains\n",
-      "analysis_en": "Reference: Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains...\n\nKey Points:\n• Lok Sabha adjourned twice, Rajya Sabha thrice; Congress says Centre denied request for a debate on Adivasis’ ‘jal, jangal, zameen’ rights; Parliamentary Affairs Minister accuses Opposition of raising tribal issues for political gains\n",
-      "link": "https://www.thehindu.com/news/national/lok-sabha-adjourned-for-day-amid-opposition-protest-over-tribal-rights-issue/article71840714.ece"
-    },
-    {
-      "id": "19f781b336ed",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:39:51+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "Malayalam actor Sreenath Bhasi held for alleged drunken driving after car hits median",
-      "title_hi": "Malayalam actor Sreenath Bhasi held for alleged drunken driving after car hits median",
-      "summary_en": "Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received",
-      "analysis_hi": "संदर्भ: Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received...\n\nप्रमुख बिंदु:\n• Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received\n",
-      "analysis_en": "Reference: Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received...\n\nKey Points:\n• Motor Vehicles Department sources said steps will be taken to suspend the actor’s driving licence once the police report on the incident is received\n",
-      "link": "https://www.thehindu.com/news/national/kerala/malayalam-actor-sreenath-bhasi-held-for-alleged-drunken-driving-after-car-hits-median/article71843805.ece"
-    },
-    {
-      "id": "e78000c8f214",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:38:18+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "MBVV Police arrest two more from Rajasthan in ₹12.93-crore mephedrone seizure case",
-      "title_hi": "MBVV Police arrest two more from Rajasthan in ₹12.93-crore mephedrone seizure case",
-      "summary_en": "Four accused have been arrested so far in the interstate drug trafficking case, and the police are tracing the supply chain to identify the source of the narcotics",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Four accused have been arrested so far in the interstate drug trafficking case, and the police are tracing the supply chain to identify the source of the narcotics",
-      "analysis_hi": "संदर्भ: Four accused have been arrested so far in the interstate drug trafficking case, and the police are tracing the supply chain to identify the source of the narcotics...\n\nप्रमुख बिंदु:\n• Four accused have been arrested so far in the interstate drug trafficking case, and the police are tracing the supply chain to identify the source of the narcotics\n",
-      "analysis_en": "Reference: Four accused have been arrested so far in the interstate drug trafficking case, and the police are tracing the supply chain to identify the source of the narcotics...\n\nKey Points:\n• Four accused have been arrested so far in the interstate drug trafficking case, and the police are tracing the supply chain to identify the source of the narcotics\n",
-      "link": "https://www.thehindu.com/news/national/rajasthan/mbvv-police-arrest-two-more-from-rajasthan-in-1293-crore-mephedrone-seizure-case/article71843975.ece"
-    },
-    {
-      "id": "5ebd241c5b3f",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:37:42+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Karnataka 2026, a year in review",
-      "title_hi": "Karnataka 2026, a year in review",
-      "summary_en": "Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.",
-      "analysis_hi": "संदर्भ: Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru....\n\nप्रमुख बिंदु:\n• Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.\n",
-      "analysis_en": "Reference: Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru....\n\nKey Points:\n• Here is a collection of year ender stories that look back at how 2026 unfolded for Karnataka and Bengaluru.\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/karnataka-2026-a-year-in-review/article71835770.ece"
-    },
-    {
-      "id": "f2a788448d76",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:37:40+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "153 militants of KCP factions surrender with 122 firearms in Manipur",
-      "title_hi": "153 militants of KCP factions surrender with 122 firearms in Manipur",
-      "summary_en": "The \"homecoming ceremony\" was held at the 1st Manipur Rifles Parade Ground in Imphal in the presence of senior officers of police and central forces",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The \"homecoming ceremony\" was held at the 1st Manipur Rifles Parade Ground in Imphal in the presence of senior officers of police and central forces",
-      "analysis_hi": "संदर्भ: The \"homecoming ceremony\" was held at the 1st Manipur Rifles Parade Ground in Imphal in the presence of senior officers of police and central forces...\n\nप्रमुख बिंदु:\n• The \"homecoming ceremony\" was held at the 1st Manipur Rifles Parade Ground in Imphal in the presence of senior officers of police and central forces\n",
-      "analysis_en": "Reference: The \"homecoming ceremony\" was held at the 1st Manipur Rifles Parade Ground in Imphal in the presence of senior officers of police and central forces...\n\nKey Points:\n• The \"homecoming ceremony\" was held at the 1st Manipur Rifles Parade Ground in Imphal in the presence of senior officers of police and central forces\n",
-      "link": "https://www.thehindu.com/news/national/manipur/153-militants-of-kcp-factions-surrender-with-122-firearms-in-manipur/article71843959.ece"
-    },
-    {
-      "id": "7d53f2b196e1",
-      "date": "22 Dec 2026",
-      "iso_date": "2026-12-22T05:34:05+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Law and order has collapsed in Tamil Nadu under TVK rule: T.T.V. Dhinakaran",
-      "title_hi": "Law and order has collapsed in Tamil Nadu under TVK rule: T.T.V. Dhinakaran",
-      "summary_en": "He accused the govt. of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। He accused the govt. of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer",
-      "analysis_hi": "संदर्भ: He accused the govt. of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer...\n\nप्रमुख बिंदु:\n• of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer\n",
-      "analysis_en": "Reference: He accused the govt. of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer...\n\nKey Points:\n• of protecting the party’s MLA, who has been accused of sexual harassment by a woman IAS officer\n",
-      "link": "https://www.thehindu.com/news/national/tamil-nadu/law-and-order-has-collapsed-in-tamil-nadu-under-tvk-rule-ttv-dhinakaran/article71772284.ece"
     }
   ]
 }
