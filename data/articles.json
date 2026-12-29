@@ -1,65 +1,8 @@
 {
-  "last_updated": "2026-12-29T07:29:37.462038+00:00",
-  "last_updated_ist": "29 December 2026, 12:59 PM IST",
+  "last_updated": "2026-12-29T07:32:25.150504+00:00",
+  "last_updated_ist": "29 December 2026, 01:02 PM IST",
   "total_articles": 200,
   "articles": [
-    {
-      "id": "f8142b35bfa4",
-      "date": "29 Dec 2026",
-      "iso_date": "2026-12-29T07:26:16+00:00",
-      "category": "social",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-1",
-        "GS-2"
-      ],
-      "subjects": [
-        "Social Issues"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-1: Population and associated issues",
-        "GS-2: Issues relating to development and management of Social Sector/Services"
-      ],
-      "title_en": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
-      "title_hi": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
-      "summary_en": "Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
-      "analysis_hi": "संदर्भ: Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations...\n\nप्रमुख बिंदु:\n• Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations\n",
-      "analysis_en": "Reference: Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations...\n\nKey Points:\n• Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations\n",
-      "link": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece"
-    },
-    {
-      "id": "d66ca0b448f6",
-      "date": "29 Dec 2026",
-      "iso_date": "2026-12-29T07:25:16+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
-      "title_hi": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
-      "summary_en": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
-      "analysis_hi": "संदर्भ: The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai...\n\nप्रमुख बिंदु:\n• The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai\n",
-      "analysis_en": "Reference: The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai...\n\nKey Points:\n• The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai\n",
-      "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
-    },
     {
       "id": "e41d0e04bab9",
       "date": "29 Dec 2026",
@@ -174,6 +117,35 @@
       "analysis_hi": "संदर्भ: Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat...\n\nप्रमुख बिंदु:\n• Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat\n",
       "analysis_en": "Reference: Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat...\n\nKey Points:\n• Protests witnessed across multiple districts of West Bengal; several injured in Left BJP clashes in Rampurhat\n",
       "link": "https://www.thehindu.com/news/national/west-bengal/transport-services-begin-going-back-to-normal-in-west-bengal/article71867743.ece"
+    },
+    {
+      "id": "d66ca0b448f6",
+      "date": "29 Dec 2026",
+      "iso_date": "2026-12-29T07:13:28+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
+      "title_hi": "Winter Session of Parliament Day 6 LIVE updates: Prior notice required under rules before making allegations against any Minister, says Om Birla",
+      "summary_en": "The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai",
+      "analysis_hi": "संदर्भ: The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai...\n\nप्रमुख बिंदु:\n• The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai\n",
+      "analysis_en": "Reference: The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai...\n\nKey Points:\n• The number of deaths caused by disasters has declined significantly due to improved forecasting, early warning systems and quicker deployment of response teams, Minister of State for Home Nityanand Rai\n",
+      "link": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-29-2026/article71867365.ece"
     },
     {
       "id": "7fb46e832ba3",
@@ -1053,6 +1025,34 @@
       "analysis_hi": "संदर्भ: PMUY scheme presently has a total of 10.57 crore beneficiaries....\n\nप्रमुख बिंदु:\n• PMUY scheme presently has a total of 10.57 crore beneficiaries.\n",
       "analysis_en": "Reference: PMUY scheme presently has a total of 10.57 crore beneficiaries....\n\nKey Points:\n• PMUY scheme presently has a total of 10.57 crore beneficiaries.\n",
       "link": "https://www.thehindu.com/business/Economy/pmuy-lpg-refills-rise-65-to-4921-crore-in-fy26/article71841919.ece"
+    },
+    {
+      "id": "f8142b35bfa4",
+      "date": "29 Dec 2026",
+      "iso_date": "2026-12-29T07:26:16+00:00",
+      "category": "social",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-1",
+        "GS-2"
+      ],
+      "subjects": [
+        "Social Issues"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-1: Population and associated issues",
+        "GS-2: Issues relating to development and management of Social Sector/Services"
+      ],
+      "title_en": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
+      "title_hi": "UN human rights experts welcome repeal of Karnataka’s anti-conversion law, urge other States to follow",
+      "summary_en": "Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations",
+      "analysis_hi": "संदर्भ: Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations...\n\nप्रमुख बिंदु:\n• Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations\n",
+      "analysis_en": "Reference: Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations...\n\nKey Points:\n• Experts urge other States in India with similar legislation to bring their laws and practices into conformity with India’s international human rights obligations\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/un-human-rights-experts-welcome-repeal-of-karnatakas-anti-conversion-law-urge-other-states-to-follow/article71867512.ece"
     },
     {
       "id": "00e675128bbe",
