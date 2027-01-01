@@ -1,8 +1,149 @@
 {
-  "last_updated": "2027-01-01T07:22:32.844060+00:00",
-  "last_updated_ist": "01 January 2027, 12:52 PM IST",
+  "last_updated": "2027-01-01T07:26:58.524430+00:00",
+  "last_updated_ist": "01 January 2027, 12:56 PM IST",
   "total_articles": 200,
   "articles": [
+    {
+      "id": "c91a13eec2cf",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T07:24:35+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Praja Seve event in Tikota in Vijayapura on February 2",
+      "title_hi": "Praja Seve event in Tikota in Vijayapura on February 2",
+      "summary_en": "Deputy Commissioner Anand K. holds meeting to review preparations",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Deputy Commissioner Anand K. holds meeting to review preparations",
+      "analysis_hi": "संदर्भ: Deputy Commissioner Anand K. holds meeting to review preparations...\n\nप्रमुख बिंदु:\n• holds meeting to review preparations\n",
+      "analysis_en": "Reference: Deputy Commissioner Anand K. holds meeting to review preparations...\n\nKey Points:\n• holds meeting to review preparations\n",
+      "link": "https://www.thehindu.com/news/national/karnataka/praja-seve-event-in-tikota-in-vijayapura-on-february-2/article71877349.ece"
+    },
+    {
+      "id": "bf48457a9b8b",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T07:23:11+00:00",
+      "category": "polity",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-2"
+      ],
+      "subjects": [
+        "Polity",
+        "Governance"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-2: Functions and responsibilities of the Union and the States",
+        "GS-2: Parliament and State legislatures",
+        "GS-2: Separation of powers between various organs"
+      ],
+      "title_en": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+      "title_hi": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
+      "summary_en": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at सरकार initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
+      "analysis_hi": "संदर्भ: A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments...\n\nप्रमुख बिंदु:\n• A significant number of Keralites are affected by lifestyle diseases\n• Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments\n",
+      "analysis_en": "Reference: A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments...\n\nKey Points:\n• A significant number of Keralites are affected by lifestyle diseases\n• Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments\n",
+      "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece"
+    },
+    {
+      "id": "5e9ba6b5d12b",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T07:20:07+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works",
+      "title_hi": "Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works",
+      "summary_en": "Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works",
+      "analysis_hi": "संदर्भ: Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works...\n\nप्रमुख बिंदु:\n• Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works\n",
+      "analysis_en": "Reference: Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works...\n\nKey Points:\n• Cyberabad traffic police review traffic management amid Miyapur flyover, NH-65 works\n",
+      "link": "https://www.thehindu.com/news/national/telangana/cyberabad-traffic-police-review-traffic-management-amid-miyapur-flyover-nh-65-works/article71877487.ece"
+    },
+    {
+      "id": "0137ce1beae9",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T07:19:09+00:00",
+      "category": "scitech",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Science & Tech"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Science and Technology- developments and their applications",
+        "GS-3: Achievements of Indians in science & technology"
+      ],
+      "title_en": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
+      "title_hi": "Crimes in Bapatla district fall 29.23% in 2026 while cybercrime cases rise, says SP",
+      "summary_en": "Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases",
+      "analysis_hi": "संदर्भ: Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases...\n\nप्रमुख बिंदु:\n• Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases\n",
+      "analysis_en": "Reference: Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases...\n\nKey Points:\n• Crimes against women fell 22.6% and road deaths 13.97%, while the police seized 285.583 kg of ganja and arrested 81 persons in narcotics cases\n",
+      "link": "https://www.thehindu.com/news/national/andhra-pradesh/crimes-in-bapatla-district-fall-2923-in-2026-while-cybercrime-cases-rise-says-sp/article71876194.ece"
+    },
+    {
+      "id": "bab5d6284307",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T07:18:58+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "title_hi": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
+      "summary_en": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Jammu and Kashmir सरकार has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
+      "analysis_hi": "संदर्भ: Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials...\n\nप्रमुख बिंदु:\n• Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials\n",
+      "analysis_en": "Reference: Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials...\n\nKey Points:\n• Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials\n",
+      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
+    },
     {
       "id": "5f57056b031b",
       "date": "01 Jan 2027",
@@ -117,34 +258,6 @@
       "link": "https://www.thehindu.com/sci-tech/technology/why-is-the-government-seeking-citizens-inputs-on-online-safety-explained/article71879375.ece"
     },
     {
-      "id": "bab5d6284307",
-      "date": "01 Jan 2027",
-      "iso_date": "2027-01-01T07:06:04+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-      "title_hi": "New Year celebrations LIVE: India rings in 2027 as PM Modi wishes everyone a happy and successful life",
-      "summary_en": "Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Jammu and Kashmir सरकार has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials",
-      "analysis_hi": "संदर्भ: Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials...\n\nप्रमुख बिंदु:\n• Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials\n",
-      "analysis_en": "Reference: Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials...\n\nKey Points:\n• Jammu and Kashmir Government has cancelled all New Year celebration programmes scheduled across Kashmir in light of the avalanche in Gurez, according to officials\n",
-      "link": "https://www.thehindu.com/news/international/new-year-celebrations-across-world-2027/article71876204.ece"
-    },
-    {
       "id": "2a64c66330f4",
       "date": "01 Jan 2027",
       "iso_date": "2027-01-01T07:02:12+00:00",
@@ -172,35 +285,6 @@
       "analysis_hi": "संदर्भ: The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA....\n\nप्रमुख बिंदु:\n• The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.\n",
       "analysis_en": "Reference: The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA....\n\nKey Points:\n• The tiger deaths for the entire country in 2026 are lower than the 174 deaths recorded in 2025, according to the NTCA.\n",
       "link": "https://www.thehindu.com/news/national//article71875600.ece"
-    },
-    {
-      "id": "bf48457a9b8b",
-      "date": "01 Jan 2027",
-      "iso_date": "2027-01-01T07:00:24+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-      "title_hi": "The worrying lifestyle: Keralam’s NCD challenges continue despite public health efforts",
-      "summary_en": "A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at सरकार initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments",
-      "analysis_hi": "संदर्भ: A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments...\n\nप्रमुख बिंदु:\n• A significant number of Keralites are affected by lifestyle diseases\n• Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments\n",
-      "analysis_en": "Reference: A significant number of Keralites are affected by lifestyle diseases. C. Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments...\n\nKey Points:\n• A significant number of Keralites are affected by lifestyle diseases\n• Maya looks at government initiatives to tackle the non-communicable diseases burden, gaps in follow-up and continuity of care, and the need for supportive environments\n",
-      "link": "https://www.thehindu.com/news/national/kerala/the-worrying-lifestyle/article71870252.ece"
     },
     {
       "id": "d538b9e7b314",
@@ -483,90 +567,6 @@
       "analysis_hi": "संदर्भ: India had about 1.8 crore D-PNG connection households until October 31, 2026...\n\nप्रमुख बिंदु:\n• India had about 1.8 crore D-PNG connection households until October 31, 2026\n",
       "analysis_en": "Reference: India had about 1.8 crore D-PNG connection households until October 31, 2026...\n\nKey Points:\n• India had about 1.8 crore D-PNG connection households until October 31, 2026\n",
       "link": "https://www.thehindu.com/business/Industry/cgds-to-pay-750-penalty-for-every-domestic-piped-gas-connection-short-of-stipulated-target/article71879191.ece"
-    },
-    {
-      "id": "d97fc83e0426",
-      "date": "01 Jan 2027",
-      "iso_date": "2027-01-01T06:14:06+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
-      "title_hi": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
-      "summary_en": "This mixed-media picture book tells a story of conservation in Jammu and Kashmir",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। This mixed-media picture book tells a story of conservation in Jammu and Kashmir",
-      "analysis_hi": "संदर्भ: This mixed-media picture book tells a story of conservation in Jammu and Kashmir...\n\nप्रमुख बिंदु:\n• This mixed-media picture book tells a story of conservation in Jammu and Kashmir\n",
-      "analysis_en": "Reference: This mixed-media picture book tells a story of conservation in Jammu and Kashmir...\n\nKey Points:\n• This mixed-media picture book tells a story of conservation in Jammu and Kashmir\n",
-      "link": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece"
-    },
-    {
-      "id": "82baa29a5f3b",
-      "date": "01 Jan 2027",
-      "iso_date": "2027-01-01T06:13:11+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "NIUM, HYDRAA sign deal to protect heritage water structures",
-      "title_hi": "NIUM, HYDRAA sign deal to protect heritage water structures",
-      "summary_en": "The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures",
-      "analysis_hi": "संदर्भ: The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures...\n\nप्रमुख बिंदु:\n• The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures\n",
-      "analysis_en": "Reference: The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures...\n\nKey Points:\n• The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures\n",
-      "link": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece"
-    },
-    {
-      "id": "ec1727110b7e",
-      "date": "01 Jan 2027",
-      "iso_date": "2027-01-01T06:11:55+00:00",
-      "category": "economy",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3"
-      ],
-      "subjects": [
-        "Economy"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
-        "GS-3: Inclusive growth and issues arising from it",
-        "GS-3: Government budgeting"
-      ],
-      "title_en": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
-      "title_hi": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
-      "summary_en": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
-      "analysis_hi": "संदर्भ: These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices...\n\nप्रमुख बिंदु:\n• These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices\n",
-      "analysis_en": "Reference: These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices...\n\nKey Points:\n• These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices\n",
-      "link": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"
     },
     {
       "id": "de100ba36e0a",
@@ -1108,6 +1108,90 @@
       "analysis_hi": "संदर्भ: The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation...\n\nप्रमुख बिंदु:\n• The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation\n",
       "analysis_en": "Reference: The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation...\n\nKey Points:\n• The Fed hiked rates twice in 2026, with the most recent increase occurring earlier this month to 4.25%, citing persistent inflation\n",
       "link": "https://www.thehindu.com/news/international/donald-trump-calls-fed-the-biggest-us-enemy-over-china-or-russia/article71863778.ece"
+    },
+    {
+      "id": "d97fc83e0426",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T06:14:06+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+      "title_hi": "Review | ‘The Lost Snow Leopard’ will make you fall in love with the Himalayan landscape",
+      "summary_en": "This mixed-media picture book tells a story of conservation in Jammu and Kashmir",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। This mixed-media picture book tells a story of conservation in Jammu and Kashmir",
+      "analysis_hi": "संदर्भ: This mixed-media picture book tells a story of conservation in Jammu and Kashmir...\n\nप्रमुख बिंदु:\n• This mixed-media picture book tells a story of conservation in Jammu and Kashmir\n",
+      "analysis_en": "Reference: This mixed-media picture book tells a story of conservation in Jammu and Kashmir...\n\nKey Points:\n• This mixed-media picture book tells a story of conservation in Jammu and Kashmir\n",
+      "link": "https://www.thehindu.com/books/books-reviews/the-lost-snow-leopard-picture-book-kashmir-munib-khanyari/article71864796.ece"
+    },
+    {
+      "id": "82baa29a5f3b",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T06:13:11+00:00",
+      "category": "environment",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3",
+        "GS-1"
+      ],
+      "subjects": [
+        "Environment"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Conservation, environmental pollution and degradation",
+        "GS-3: Environmental impact assessment"
+      ],
+      "title_en": "NIUM, HYDRAA sign deal to protect heritage water structures",
+      "title_hi": "NIUM, HYDRAA sign deal to protect heritage water structures",
+      "summary_en": "The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures",
+      "analysis_hi": "संदर्भ: The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures...\n\nप्रमुख बिंदु:\n• The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures\n",
+      "analysis_en": "Reference: The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures...\n\nKey Points:\n• The collaboration will include identification, documentation, hydrological revival, and heritage conservation of old water structures\n",
+      "link": "https://www.thehindu.com/news/national/telangana/nium-hydraa-sign-deal-to-protect-heritage-water-structures/article71877162.ece"
+    },
+    {
+      "id": "ec1727110b7e",
+      "date": "01 Jan 2027",
+      "iso_date": "2027-01-01T06:11:55+00:00",
+      "category": "economy",
+      "source": "The Hindu",
+      "importance": "Medium",
+      "gs_papers": [
+        "GS-3"
+      ],
+      "subjects": [
+        "Economy"
+      ],
+      "prelims": true,
+      "mains": true,
+      "syllabus": [
+        "GS-3: Indian Economy and issues relating to planning, mobilization of resources",
+        "GS-3: Inclusive growth and issues arising from it",
+        "GS-3: Government budgeting"
+      ],
+      "title_en": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+      "title_hi": "GST legislation gets Presidential assent, scraps arrest powers of tax officers",
+      "summary_en": "These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices",
+      "analysis_hi": "संदर्भ: These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices...\n\nप्रमुख बिंदु:\n• These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices\n",
+      "analysis_en": "Reference: These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices...\n\nKey Points:\n• These three laws seek to scrap arrest powers of tax officers, raise the prosecution threshold to ₹5 crore and impose a minimum cap of ₹10,000 for issuance of show cause notices\n",
+      "link": "https://www.thehindu.com/news/national/gst-legislation-gets-presidential-assent-scraps-arrest-powers-of-tax-officers/article71879209.ece"
     },
     {
       "id": "3a60927ded44",
@@ -5606,91 +5690,6 @@
       "analysis_hi": "संदर्भ: The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day....\n\nप्रमुख बिंदु:\n• The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.\n",
       "analysis_en": "Reference: The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day....\n\nKey Points:\n• The event marks the birth anniversary of Rashtrakavi Kuvempu as well as Rationalist Day.\n",
       "link": "https://www.thehindu.com/news/national/karnataka/belagavi-to-host-state-level-scientific-conference-on-decemeber-28-29/article71856864.ece"
-    },
-    {
-      "id": "086636731056",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T06:18:31+00:00",
-      "category": "scitech",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Science & Tech"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Science and Technology- developments and their applications",
-        "GS-3: Achievements of Indians in science & technology"
-      ],
-      "title_en": "FIR against rehab centre operator, 2 employees for assaulting minor autistic boy in UP's Ballia",
-      "title_hi": "FIR against rehab centre operator, 2 employees for assaulting minor autistic boy in UP's Ballia",
-      "summary_en": "The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy",
-      "analysis_hi": "संदर्भ: The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy...\n\nप्रमुख बिंदु:\n• The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy\n",
-      "analysis_en": "Reference: The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy...\n\nKey Points:\n• The mother alleged that the centre operator and the two employees subjected her son to cruel treatment and physical and mental harassment under the pretext of providing treatment and therapy\n",
-      "link": "https://www.thehindu.com/news/national/uttar-pradesh/fir-against-rehab-centre-operator-2-employees-for-assaulting-minor-autistic-boy-in-ups-ballia/article71858478.ece"
-    },
-    {
-      "id": "aaa92c97ce7a",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T06:17:16+00:00",
-      "category": "polity",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-2"
-      ],
-      "subjects": [
-        "Polity",
-        "Governance"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-2: Functions and responsibilities of the Union and the States",
-        "GS-2: Parliament and State legislatures",
-        "GS-2: Separation of powers between various organs"
-      ],
-      "title_en": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
-      "title_hi": "Meghalaya rat-hole coal mine blast: NDRF, SDRF teams deployed as search on for those feared trapped",
-      "summary_en": "Meanwhile, Meghalaya police teams will visit Assam’s Darrang and Dhubri districts after reports that eight bodies of the mine blast victims reached their villages in these two districts",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। Meanwhile, Meghalaya police teams will visit Assam’s Darrang and Dhubri districts after reports that eight bodies of the mine blast victims reached their villages in these two districts",
-      "analysis_hi": "संदर्भ: Meanwhile, Meghalaya police teams will visit Assam’s Darrang and Dhubri districts after reports that eight bodies of the mine blast victims reached their villages in these two districts...\n\nप्रमुख बिंदु:\n• Meanwhile, Meghalaya police teams will visit Assam’s Darrang and Dhubri districts after reports that eight bodies of the mine blast victims reached their villages in these two districts\n",
-      "analysis_en": "Reference: Meanwhile, Meghalaya police teams will visit Assam’s Darrang and Dhubri districts after reports that eight bodies of the mine blast victims reached their villages in these two districts...\n\nKey Points:\n• Meanwhile, Meghalaya police teams will visit Assam’s Darrang and Dhubri districts after reports that eight bodies of the mine blast victims reached their villages in these two districts\n",
-      "link": "https://www.thehindu.com/news/national/meghalaya/sdrf-team-deployed-at-meghalaya-mine-blast-site-search-underway-for-those-feared-trapped/article71858445.ece"
-    },
-    {
-      "id": "3b0ab6e2f6e5",
-      "date": "26 Dec 2026",
-      "iso_date": "2026-12-26T06:14:49+00:00",
-      "category": "environment",
-      "source": "The Hindu",
-      "importance": "Medium",
-      "gs_papers": [
-        "GS-3",
-        "GS-1"
-      ],
-      "subjects": [
-        "Environment"
-      ],
-      "prelims": true,
-      "mains": true,
-      "syllabus": [
-        "GS-3: Conservation, environmental pollution and degradation",
-        "GS-3: Environmental impact assessment"
-      ],
-      "title_en": "Gondola services in Gulmarg suspended for second day amid snowfall",
-      "title_hi": "Gondola services in Gulmarg suspended for second day amid snowfall",
-      "summary_en": "‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said",
-      "summary_hi": "यह लेख UPSC के दृष्टिकोण से महत्वपूर्ण है। ‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said",
-      "analysis_hi": "संदर्भ: ‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said...\n\nप्रमुख बिंदु:\n• ‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said\n",
-      "analysis_en": "Reference: ‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said...\n\nKey Points:\n• ‘In view of the prevailing adverse weather conditions, both Phase-I and Phase-II of the Gulmarg Gondola will remain closed,’ officials said\n",
-      "link": "https://www.thehindu.com/news/national/jammu-and-kashmir/gondola-services-in-gulmarg-suspended-for-second-day-amid-snowfall/article71858493.ece"
     }
   ]
 }
